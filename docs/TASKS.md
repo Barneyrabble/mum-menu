@@ -16,7 +16,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   example + `images/placeholder.svg` (plate line illustration in `--line`/`--ink-2`) + a temporary
   `data/weeks/2026-W52.json` so A1 can start before B1.
   **AC:** all three scripts run clean; a corrupted file fails with file + field + reason.
-- [ ] **A1 Home + box bar.** Per DESIGN Home/Box bar. `index.html`, `styles.css` (tokens as CSS
+- [x] **A1 Home + box bar.** Per DESIGN Home/Box bar. `index.html`, `styles.css` (tokens as CSS
   vars), `app.js`, `strings.js` (all UI copy), `store.js` (localStorage), `router.js`.
   **AC:** ＋/− toggles with selected state; box bar appears/updates/persists on reload; filters work
   and hide empty sections; 3/2 columns; titles never truncated mid-word.
