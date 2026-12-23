@@ -16,6 +16,8 @@ const icon = {
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.5 1.1 4.6 2.7C13.1 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
 };
 
@@ -217,17 +219,187 @@ function renderError() {
     <button class="btn-primary" type="button" data-retry>${esc(S.retry)}</button></div>`;
 }
 
+
+// ---------- recipe sheet ----------
+const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('bg-BG') : q ?? '');
+function amount(i) {
+  if (i.unit === 'на вкус') return i.unit;
+  return `${fmtQty(i.qty)} ${i.unit}`.trim();
+}
+
+function ingRow(i) {
+  const name = i.ebag_product_url
+    ? `<a class="ing-link" href="${esc(i.ebag_product_url)}" target="_blank" rel="noopener" aria-label="${esc(S.inEbag(i.name))}">${esc(i.name)}${icon.link}</a>`
+    : esc(i.name);
+  return `<li class="ing"><span class="ing-name">${name}</span><span class="ing-qty">${esc(amount(i))}</span></li>`;
+}
+
+function sheetHTML(r) {
+  const c = card(r);
+  const fav = store.isFav(r.id);
+  const own = r.ingredients.filter((i) => !i.pantry);
+  const pantry = r.ingredients.filter((i) => i.pantry);
+  const pills = c.tags
+    .filter((t) => PILL_TONE[t])
+    .slice(0, 2)
+    .map((t) => `<span class="pill ${PILL_TONE[t]}">${esc(S.tagLabel[t])}</span>`)
+    .join('');
+  const credit = r.image?.credit
+    ? `<p class="credit">${
+        r.image.source_url
+          ? `<a href="${esc(r.image.source_url)}" target="_blank" rel="noopener">${esc(S.photo(r.image.credit, r.image.license))}</a>`
+          : esc(S.photo(r.image.credit, r.image.license))
+      }</p>`
+    : '';
+  return `<div class="sheet-scroll">
+    <div class="hero"><img src="${esc(c.img)}" alt=""></div>
+    <button class="chip chip-l" type="button" data-close aria-label="${esc(S.close)}">${icon.close}</button>
+    <button class="chip chip-r${fav ? ' on' : ''}" type="button" data-fav="${esc(r.id)}" aria-pressed="${fav}" aria-label="${esc(fav ? S.favRemove : S.favAdd)}">${icon.heart}</button>
+    <div class="sheet-body">
+      <h1 class="sheet-title" id="sheet-title">${esc(r.title)}</h1>
+      ${r.subtitle ? `<p class="sheet-sub">${esc(r.subtitle)}</p>` : ''}
+      <div class="meta"><span class="time">${icon.clock}${esc(S.minutes(c.time))}</span>${pills}</div>
+      <div class="ctas">
+        <button class="btn-primary btn-box" type="button" data-add="${esc(r.id)}" aria-pressed="false"></button>
+        <a class="btn-secondary" href="${router.href.cook(r.id, 1)}">${esc(S.cook)}</a>
+      </div>
+      <section class="block">
+        <div class="block-head"><h2>${esc(S.ingredients)}</h2><span>${esc(S.servings(r.servings))}</span></div>
+        <ul class="ings">${own.map(ingRow).join('')}</ul>
+        ${
+          pantry.length
+            ? `<details class="pantry"><summary>${esc(S.pantry)}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+              <ul class="ings">${pantry.map(ingRow).join('')}</ul></details>`
+            : ''
+        }
+      </section>
+      <section class="block">
+        <div class="block-head"><h2>${esc(S.steps)}</h2></div>
+        <ol class="steps">${r.steps.map((st) => `<li>${esc(st.text)}</li>`).join('')}</ol>
+      </section>
+      ${credit}
+    </div>
+  </div>`;
+}
+
+let sheet = null; // { id, el, opener }
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function syncSheet() {
+  if (!sheet) return;
+  const sel = store.inBox(sheet.id);
+  const b = sheet.el.querySelector('.btn-box');
+  b.classList.toggle('on', sel);
+  b.setAttribute('aria-pressed', sel);
+  b.innerHTML = sel ? `${icon.check}${esc(S.inBoxCta)}` : `${icon.plus.replace(' class="i-plus"', '')}${esc(S.addToBox)}`;
+  const f = sheet.el.querySelector('[data-fav]');
+  const fav = store.isFav(sheet.id);
+  f.classList.toggle('on', fav);
+  f.setAttribute('aria-pressed', fav);
+  f.setAttribute('aria-label', fav ? S.favRemove : S.favAdd);
+}
+
+async function openSheet(id) {
+  if (sheet?.id === id) return;
+  closeSheet(true);
+  let r;
+  try {
+    r = await getRecipe(id);
+  } catch {
+    location.replace(router.href.home());
+    return;
+  }
+  if (route.name !== 'recipe' || route.id !== id) return;
+  const el = document.createElement('div');
+  el.className = 'sheet';
+  el.setAttribute('role', 'dialog');
+  el.setAttribute('aria-modal', 'true');
+  el.setAttribute('aria-labelledby', 'sheet-title');
+  el.tabIndex = -1;
+  el.innerHTML = sheetHTML(r);
+  document.body.append(el);
+  sheet = { id, el, opener: document.activeElement };
+  syncSheet();
+  $app.inert = true;
+  $bar.inert = true;
+  document.body.classList.add('sheet-open');
+  bindSwipeDown(el);
+  el.getBoundingClientRect();
+  requestAnimationFrame(() => {
+    el.classList.add('open');
+    el.focus({ preventScroll: true });
+  });
+}
+
+function closeSheet(instant = false) {
+  if (!sheet) return;
+  const { el, opener } = sheet;
+  sheet = null;
+  $app.inert = false;
+  $bar.inert = false;
+  document.body.classList.remove('sheet-open');
+  el.style.transform = '';
+  if (instant || reduced()) el.remove();
+  else {
+    el.classList.remove('open');
+    el.addEventListener('transitionend', () => el.remove(), { once: true });
+    setTimeout(() => el.remove(), 400);
+  }
+  if (opener?.isConnected) opener.focus({ preventScroll: true });
+}
+
+/** Leave the sheet the way we came: history back if opened in-app, else go home. */
+function dismiss() {
+  if (cameInApp) history.back();
+  else location.replace(router.href.home());
+}
+
+function bindSwipeDown(el) {
+  const scroller = el.querySelector('.sheet-scroll');
+  let y0 = null;
+  let dy = 0;
+  el.addEventListener('touchstart', (e) => {
+    y0 = scroller.scrollTop <= 0 && e.touches.length === 1 ? e.touches[0].clientY : null;
+    dy = 0;
+  }, { passive: true });
+  el.addEventListener('touchmove', (e) => {
+    if (y0 === null) return;
+    dy = e.touches[0].clientY - y0;
+    if (dy <= 0) {
+      y0 = null;
+      el.style.transform = '';
+      return;
+    }
+    e.preventDefault();
+    el.classList.add('dragging');
+    el.style.transform = `translateY(${dy}px)`;
+  }, { passive: false });
+  el.addEventListener('touchend', () => {
+    if (y0 === null) return;
+    el.classList.remove('dragging');
+    y0 = null;
+    if (dy > 120) dismiss();
+    else el.style.transform = '';
+  });
+}
+
 // ---------- routing ----------
 let lastScreen = null;
+let cameInApp = false; // true once we've navigated within this session
+let routed = false;
 async function onRoute(r) {
+  cameInApp = routed;
+  routed = true;
   route = r;
-  const screen = r.name === 'favs' ? 'favs' : 'home';
+  const screen = r.name === 'favs' ? 'favs' : r.name === 'recipe' ? lastScreen || 'home' : 'home';
   if (screen !== lastScreen) {
     lastScreen = screen;
     if (screen === 'favs') await renderFavs();
     else renderHome();
     scrollTo(0, 0);
   }
+  if (r.name === 'recipe') openSheet(r.id);
+  else closeSheet();
   renderBar();
 }
 
@@ -250,7 +422,20 @@ document.addEventListener('click', (e) => {
     $app.querySelector('.filters').scrollLeft = x;
     return;
   }
+  const fav = e.target.closest('[data-fav]');
+  if (fav) {
+    store.toggleFav(fav.dataset.fav);
+    return;
+  }
+  if (e.target.closest('[data-close]')) {
+    dismiss();
+    return;
+  }
   if (e.target.closest('[data-retry]')) boot();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && sheet) dismiss();
 });
 
 // image fallback → placeholder
@@ -271,6 +456,7 @@ addEventListener(
 
 store.onChange(() => {
   syncCards();
+  syncSheet();
   renderBar();
 });
 

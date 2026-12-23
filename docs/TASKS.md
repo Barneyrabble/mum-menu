@@ -20,7 +20,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   vars), `app.js`, `strings.js` (all UI copy), `store.js` (localStorage), `router.js`.
   **AC:** ＋/− toggles with selected state; box bar appears/updates/persists on reload; filters work
   and hide empty sections; 3/2 columns; titles never truncated mid-word.
-- [ ] **A2 Recipe sheet.** Per DESIGN. Add/remove from box, ♥, Готвя!, ingredient product links when present.
+- [x] **A2 Recipe sheet.** Per DESIGN. Add/remove from box, ♥, Готвя!, ingredient product links when present.
   **AC:** opens via card and via URL; ✕, swipe-down and back-swipe all close it.
 - [ ] **A3 Order screen.** Per DESIGN. **AC:** tap → eBag opens in new tab and the row can be ticked ✓;
   null list → "Списъкът идва скоро"; done state; "изчисти" empties the box; demo recipe's real list opens.
