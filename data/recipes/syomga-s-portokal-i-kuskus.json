@@ -1,0 +1,138 @@
+{
+  "id": "syomga-s-portokal-i-kuskus",
+  "title": "Сьомга с портокалов сос, кус-кус с копър",
+  "subtitle": "Хрупкава кожа, сос от портокал и масло, кус-кус за 5 минути",
+  "time_min": 20,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "протеин",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Филе от сьомга с кожа",
+      "qty": 250,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кус-кус",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Портокал",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен копър",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 20,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен лук",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи чайника да заври. Настържи кората на половин портокал и изстискай сока от целия.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Изсипи кус-куса в купа, добави кората, щипка сол и 200 мл вряща вода. Покрий с чиния за 5 минути.",
+      "uses": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "text": "Подсуши сьомгата с кухненска хартия, посоли и попипери. Сложи я с кожата надолу в загрят тиган със зехтина.",
+      "uses": [
+        0,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Печи 5 минути, без да я местиш, докато кожата стане хрупкава. Обърни и дръж още 2 минути.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Извади рибата. В същия тиган сипи портокаловия сок и маслото и бъркай 1 минута до лъскав сос.",
+      "uses": [
+        2,
+        4
+      ]
+    },
+    {
+      "text": "Разрохкай кус-куса с вилица и вмъкни нарязаните копър и пресен лук. Сервирай със сьомгата и соса.",
+      "uses": [
+        1,
+        3,
+        7,
+        0
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Сьомга на тиган с цитрусов сос"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

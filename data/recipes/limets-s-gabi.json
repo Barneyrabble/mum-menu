@@ -1,0 +1,157 @@
+{
+  "id": "limets-s-gabi",
+  "title": "Лимец с гъби като ризото, кашкавал и магданоз",
+  "subtitle": "Пълнозърнест, кремообразен и пълен с препечени печурки",
+  "time_min": 50,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "фибри",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Лимец",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Печурки",
+      "qty": 300,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кромид лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 2,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зеленчуков бульон",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кашкавал",
+      "qty": 60,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен магданоз",
+      "qty": "1/2",
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 30,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Мащерка (суха)",
+      "qty": "1/2",
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Измий лимеца в цедка. Сложи го в тенджера с 700 мл вода и кубчето бульон и вари под капак 40 минути, докато омекне, но остане леко жилав.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Докато се вари, нарежи лука и чесъна ситно, а печурките на филийки.",
+      "uses": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "text": "Запържи печурките в зехтина и половината масло на силен огън 6–7 минути до кафяво. Добави лука, чесъна и мащерката и задушавай още 4 минути.",
+      "uses": [
+        1,
+        8,
+        7,
+        2,
+        3,
+        10
+      ]
+    },
+    {
+      "text": "Прехвърли лимеца с останалата течност при гъбите. Бъркай 2–3 минути, докато стане кремообразно.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Махни от огъня, вмъкни останалото масло и настъргания кашкавал. Посоли, попипери и поръси с нарязан магданоз.",
+      "uses": [
+        7,
+        5,
+        9,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Ризото с гъби, с лимец вместо ориз"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

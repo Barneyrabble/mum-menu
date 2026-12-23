@@ -1,0 +1,185 @@
+{
+  "id": "koreysko-svinsko-s-gochudzhang",
+  "title": "Корейско свинско с гочуджанг и бърза туршия",
+  "subtitle": "Сладко-люто месо, ориз и хрупкава краставица в оцет",
+  "time_min": 25,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "протеин",
+    "вдъхновение"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Свинско месо (бут)",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Паста гочуджанг",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Соев сос",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен джинджифил",
+      "qty": 15,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 2,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Мед",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ориз жасмин",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Краставица",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Оцет",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Захар",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен лук",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сусам",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи ориза да се вари в 300 мл вода под капак на слаб огън 12 минути.",
+      "uses": [
+        6
+      ]
+    },
+    {
+      "text": "Нарежи краставицата на тънки кръгчета и я залей с оцета, захарта и щипка сол. Това е туршията.",
+      "uses": [
+        7,
+        8,
+        9,
+        13
+      ]
+    },
+    {
+      "text": "Разбъркай гочуджанга, соевия сос, меда, настъргания джинджифил и пресования чесън в купичка.",
+      "uses": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Нарежи месото на много тънки ленти. Запържи го в олиото на много силен огън 4–5 минути, докато хване загар.",
+      "uses": [
+        0,
+        12
+      ]
+    },
+    {
+      "text": "Добави соса и бъркай 1–2 минути, докато залепне по месото.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Сервирай месото върху ориза с отцедената краставица, нарязания пресен лук и сусама.",
+      "uses": [
+        0,
+        6,
+        7,
+        10,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Корейско свинско с гочуджанг (джеюк бокъм)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

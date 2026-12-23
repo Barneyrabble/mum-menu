@@ -1,0 +1,144 @@
+{
+  "id": "krem-supa-ot-morkovi-s-dzhindzhifil",
+  "title": "Крем супа от моркови и джинджифил, тиквени семки",
+  "subtitle": "Кадифена, леко пикантна и с хрупкави семки отгоре",
+  "time_min": 25,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Моркови",
+      "qty": 500,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кромид лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен джинджифил",
+      "qty": 20,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Картоф",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зеленчуков бульон",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Готварска сметана",
+      "qty": 100,
+      "unit": "мл",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Тиквени семки, белени",
+      "qty": 30,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 20,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежи лука. Обели морковите и картофа и ги нарежи на тънки кръгчета, за да се сварят бързо.",
+      "uses": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "text": "Задуши лука в маслото 3 минути. Добави морковите, картофа и настъргания джинджифил и бъркай още 2 минути.",
+      "uses": [
+        1,
+        7,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "text": "Налей 800 мл вода, добави кубчето бульон и вари под капак 15 минути, докато морковите омекнат.",
+      "uses": [
+        4
+      ]
+    },
+    {
+      "text": "Междувременно препечи семките на сух тиган 2–3 минути, докато запукат.",
+      "uses": [
+        6
+      ]
+    },
+    {
+      "text": "Пасирай супата с пасатор до кадифено. Добави сметаната, посоли и попипери.",
+      "uses": [
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Сипи в купички и поръси със семките.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Крем супа от моркови с джинджифил"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

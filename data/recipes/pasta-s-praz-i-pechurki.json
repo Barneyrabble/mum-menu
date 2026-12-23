@@ -1,0 +1,139 @@
+{
+  "id": "pasta-s-praz-i-pechurki",
+  "title": "Паста с праз и печурки в крем от сирене",
+  "subtitle": "Сладък праз, препечени гъби и лимонова кора за свежест",
+  "time_min": 20,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Паста пене",
+      "qty": 250,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Праз",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Печурки",
+      "qty": 250,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Краве сирене",
+      "qty": 100,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Готварска сметана",
+      "qty": 200,
+      "unit": "мл",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 2,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 20,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лимон",
+      "qty": "1/2",
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи подсолена вода да заври и свари пастата според опаковката, около 10 минути. Запази чаша от водата.",
+      "uses": [
+        0,
+        7
+      ]
+    },
+    {
+      "text": "Разрежи праза надлъжно, измий пясъка и го нарежи на тънки полукръгчета. Нарежи печурките на филийки.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Запържи печурките в маслото на силен огън 5 минути, докато хванат цвят. Добави праза и нарязания чесън и задушавай 4 минути.",
+      "uses": [
+        2,
+        6,
+        1,
+        5
+      ]
+    },
+    {
+      "text": "Налей сметаната, натроши сиренето и бъркай, докато се стопи в гладък сос.",
+      "uses": [
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Прехвърли пастата в соса с малко от водата и разбъркай. Довърши с настъргана лимонова кора и много черен пипер.",
+      "uses": [
+        0,
+        8,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "original",
+    "notes": "Делнична паста със зимни зеленчуци"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

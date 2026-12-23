@@ -33,7 +33,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   **AC:** offline reload shows the current week with images.
 
 ## B: Content (`curator`)
-- [ ] **B1 20 demo recipes**, winter-seasonal, 2 servings, Bulgarian, own wording:
+- [x] **B1 20 demo recipes**, winter-seasonal, 2 servings, Bulgarian, own wording:
   - 1× `demo-studena-supa-ot-tsveklo` (cold beetroot soup) with eBag's real list (SPEC § Demo data)
   - 7× quick weeknight (≤ 25 мин), at least 3 of them `протеин`
   - 4× high-fibre (lentils, beans, chickpeas, whole grains)

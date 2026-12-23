@@ -1,0 +1,160 @@
+{
+  "id": "cherveno-kari-sas-skaridi",
+  "title": "Червено тайландско къри със скариди и сладък картоф",
+  "subtitle": "Кокосов сос, нежни скариди и лайм за финал",
+  "time_min": 35,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "протеин",
+    "вдъхновение"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Скариди, почистени (замразени)",
+      "qty": 300,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червена къри паста",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кокосово мляко",
+      "qty": 400,
+      "unit": "мл",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сладък картоф",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червена чушка",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ориз жасмин",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лайм",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен лук",
+      "qty": "1/2",
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Захар",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи скаридите в купа студена вода да се размразяват. Сложи ориза да се вари в 300 мл вода под капак, 12 минути.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Обели сладкия картоф и го нарежи на кубчета от 1,5 см. Нарежи чушката на ивици.",
+      "uses": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Запържи къри пастата в олиото 1 минута, докато замирише силно. Налей кокосовото мляко и 100 мл вода.",
+      "uses": [
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "text": "Пусни картофа и вари 12 минути, докато омекне. Добави чушката за последните 4 минути.",
+      "uses": [
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Отцеди скаридите и ги сложи в кърито за 3 минути, само докато порозовеят. Овкуси със захарта, щипка сол и сока на половин лайм.",
+      "uses": [
+        0,
+        9,
+        10,
+        6
+      ]
+    },
+    {
+      "text": "Сервирай с ориза, поръси с нарязан пресен лук и сложи резенче лайм отстрани.",
+      "uses": [
+        5,
+        7,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Тайландско червено къри"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "dal-ot-chervena-leshta",
+  "title": "Дал от червена леща със спанак и чесново масло",
+  "subtitle": "Кремообразна леща с подправки, ориз и хрупкав чесън отгоре",
+  "time_min": 35,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "фибри",
+    "вегетарианско",
+    "вдъхновение"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Червена леща",
+      "qty": 200,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кромид лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 3,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен джинджифил",
+      "qty": 15,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Нарязани домати (консерва)",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Бейби спанак",
+      "qty": 100,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Гарам масала",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Куркума",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кимион",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 30,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ориз басмати",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лимон",
+      "qty": "1/2",
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи ориза да се вари в 300 мл подсолена вода под капак на слаб огън 12 минути.",
+      "uses": [
+        10,
+        13
+      ]
+    },
+    {
+      "text": "Нарежи лука и го задуши в половината масло 5 минути. Добави 2 скилидки нарязан чесън, настъргания джинджифил, куркумата и гарам масалата и бъркай 1 минута.",
+      "uses": [
+        1,
+        9,
+        2,
+        3,
+        7,
+        6
+      ]
+    },
+    {
+      "text": "Измий лещата и я добави с доматите и 600 мл вода. Вари 20 минути, като бъркаш, докато се разпадне в гъста каша.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Вмъкни спанака, докато омекне, посоли и изстискай лимона.",
+      "uses": [
+        5,
+        13,
+        12
+      ]
+    },
+    {
+      "text": "Разтопи останалото масло и запържи последната скилидка чесън, нарязана на тънко, с кимиона 1 минута до златисто. Полей дала.",
+      "uses": [
+        9,
+        2,
+        8
+      ]
+    },
+    {
+      "text": "Сервирай дала с ориза и лъжица кисело мляко.",
+      "uses": [
+        10,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Индийски дал от червена леща"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

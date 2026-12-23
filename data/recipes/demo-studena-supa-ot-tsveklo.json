@@ -1,0 +1,148 @@
+{
+  "id": "demo-studena-supa-ot-tsveklo",
+  "title": "Студена супа от цвекло с кисело мляко и копър",
+  "subtitle": "Розова, свежа и готова за 15 минути, с препечени орехи отгоре",
+  "time_min": 15,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Варено цвекло",
+      "qty": 500,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Краставица",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен копър",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 1,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Орехови ядки",
+      "qty": 40,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Студена вода",
+      "qty": 200,
+      "unit": "мл",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Настържи цвеклото на едро ренде в голяма купа. Сложи ръкавици, ако не искаш розови пръсти.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Нарежи краставицата на дребни кубчета, а копъра ситно. Остави щипка копър за накрая.",
+      "uses": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Разбий киселото мляко с водата и пресования чесън до гладко. Посоли и попипери.",
+      "uses": [
+        1,
+        6,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Смеси млякото с цвеклото, краставицата и копъра. Ако ти се струва гъсто, добави още малко вода.",
+      "uses": [
+        1,
+        0,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Препечи орехите на сух тиган 2–3 минути, докато замирише, и ги натроши с ръце.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Сипи супата в купички, поръси с орехите и оставения копър и капни зехтин. Става още по-хубава, ако я охладиш 30 минути.",
+      "uses": [
+        5,
+        3,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": "https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm",
+  "source": {
+    "type": "adapted",
+    "ref": "Студена супа от цвекло (идея от публичния списък на eBag)",
+    "notes": "Текстът е наш. Списъкът в eBag е техен и може да съдържа малко по-различни продукти."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

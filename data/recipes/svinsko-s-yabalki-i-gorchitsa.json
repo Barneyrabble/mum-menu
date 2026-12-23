@@ -1,0 +1,163 @@
+{
+  "id": "svinsko-s-yabalki-i-gorchitsa",
+  "title": "Свинско филе с ябълки и горчица, салата от зеле",
+  "subtitle": "Медальони, карамелизирани ябълки и хрупкава зелева салата",
+  "time_min": 25,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "протеин",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Свинско филе",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ябълки",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Горчица",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Мед",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Бяло зеле",
+      "qty": 300,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Морков",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Масло",
+      "qty": 20,
+      "unit": "г",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Оцет",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Мащерка (суха)",
+      "qty": "1/2",
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежи зелето на тънко, настържи моркова и ги намачкай с щипка сол, оцета и 1 с.л. олио. Остави да омекне.",
+      "uses": [
+        4,
+        5,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "text": "Нарежи филето на медальони, дебели 2 см. Посоли, попипери и поръси с мащерката.",
+      "uses": [
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Запечи медальоните в 1 с.л. олио на силен огън по 3 минути от страна. Извади ги в чиния.",
+      "uses": [
+        0,
+        7
+      ]
+    },
+    {
+      "text": "Нарежи ябълките на резени без семките. Запържи ги в маслото в същия тиган 3–4 минути до златисто.",
+      "uses": [
+        1,
+        6
+      ]
+    },
+    {
+      "text": "Добави горчицата, меда и 4 с.л. вода и разбъркай до сос. Върни месото за 2 минути, за да се доизпече.",
+      "uses": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "text": "Сервирай медальоните с ябълките и соса, а зелевата салата отстрани.",
+      "uses": [
+        0,
+        1,
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Свинско с ябълки и горчица"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

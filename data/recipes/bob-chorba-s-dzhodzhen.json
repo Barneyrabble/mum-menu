@@ -1,0 +1,156 @@
+{
+  "id": "bob-chorba-s-dzhodzhen",
+  "title": "Боб чорба за 30 минути, с джоджен и чубрица",
+  "subtitle": "Вкусът на бавно варената, с боб от консерва",
+  "time_min": 30,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "класика",
+    "фибри",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Бял боб (консерва)",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кромид лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Морков",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Доматено пюре",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червен пипер (сладък)",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сух джоджен",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чубрица",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен магданоз",
+      "qty": "1/2",
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Суха люта чушка",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежи лука и моркова ситно.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Задуши ги в олиото 5 минути. Добави доматеното пюре и червения пипер и разбъркай 30 секунди.",
+      "uses": [
+        1,
+        2,
+        7,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Отцеди и изплакни боба. Сложи го в тенджерата с 800 мл вода, чубрицата и лютата чушка, ако обичаш люто.",
+      "uses": [
+        0,
+        6,
+        10
+      ]
+    },
+    {
+      "text": "Вари 15 минути. После смачкай с лъжица една шепа боб в тенджерата, така чорбата става гъста като бавно варена.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Изключи огъня, разбъркай джоджена, посоли и поръси с нарязан магданоз.",
+      "uses": [
+        5,
+        8,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Боб чорба, българска класика (бърза версия)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

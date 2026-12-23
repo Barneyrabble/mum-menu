@@ -1,0 +1,170 @@
+{
+  "id": "minestrone-s-byal-bob-i-zele",
+  "title": "Зимно минестроне с бял боб и чеснов хляб",
+  "subtitle": "Гъста зеленчукова супа с боб и зеле, хрупкав хляб за топене",
+  "time_min": 40,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "фибри",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Кромид лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Моркови",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Целина (корен)",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Бяло зеле",
+      "qty": 200,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Бял боб (консерва)",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Нарязани домати (консерва)",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Дребна паста (звездички или фиде)",
+      "qty": 50,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 2,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Багета",
+      "qty": "1/2",
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 3,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Риган (сух)",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежи лука, морковите и целината на дребни кубчета, а зелето на ивици.",
+      "uses": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Задуши лука, морковите и целината в 2 с.л. зехтин 6–7 минути, докато омекнат.",
+      "uses": [
+        0,
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Добави доматите, ригана, 1 л вода, сол и пипер. Вари 10 минути.",
+      "uses": [
+        5,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Сложи зелето, отцедения боб и пастата и вари още 10 минути, докато пастата омекне.",
+      "uses": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "text": "Междувременно нарежи багетата на филии, натрий ги с разрязан чесън, капни зехтин и ги препечи на тиган до хрупкаво.",
+      "uses": [
+        8,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Сипи супата в купи и сервирай с чесновия хляб.",
+      "uses": [
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Италианско минестроне със зимни зеленчуци"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

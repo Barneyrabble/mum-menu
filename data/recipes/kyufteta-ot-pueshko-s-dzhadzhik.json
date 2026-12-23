@@ -1,0 +1,155 @@
+{
+  "id": "kyufteta-ot-pueshko-s-dzhadzhik",
+  "title": "Кюфтенца от пуешко с джаджик и топла питка",
+  "subtitle": "Малки сочни кюфтенца, хладен джаджик и хрупкав червен лук",
+  "time_min": 25,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "протеин"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Пуешка кайма",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червен лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен магданоз",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кимион",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Краставица",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 1,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Питки",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Настържи половината лук в купа (сокът му прави кюфтенцата сочни). Нарежи ситно половината магданоз.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Добави каймата, кимиона, сол и пипер. Омеси с ръце и оформи 12 малки кюфтенца.",
+      "uses": [
+        0,
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Запържи ги в олиото на средно силен огън 8–10 минути, като ги обръщаш, докато са златисти и изпечени отвътре.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Междувременно настържи краставицата, изстискай я с ръце и я смеси с киселото мляко, пресования чесън и щипка сол.",
+      "uses": [
+        5,
+        4,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Нарежи останалия лук на тънки полукръгчета и откъсни листата от останалия магданоз.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Затопли питките на сух тиган по 30 секунди от страна. Сложи отгоре кюфтенцата, джаджика, лука и магданоза.",
+      "uses": [
+        7,
+        0,
+        4,
+        1,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Кюфтета с джаджик, балкански стил"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

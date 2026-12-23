@@ -1,0 +1,137 @@
+{
+  "id": "praz-s-oriz-i-maslini",
+  "title": "Праз с ориз и маслини, с лимонова свежест",
+  "subtitle": "Бабината рецепта на тиган, с лъжица кисело мляко отгоре",
+  "time_min": 35,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "класика",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Праз",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ориз (кръглозърнест)",
+      "qty": 100,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Черни маслини без костилка",
+      "qty": 80,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Доматено пюре",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червен пипер (сладък)",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 3,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лимон",
+      "qty": "1/2",
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 200,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Разрежи праза надлъжно, измий го добре и го нарежи на парчета от 2 см.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Задуши праза в олиото в широк тиган 8 минути, докато омекне и леко хване цвят.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Добави измития ориз, доматеното пюре и червения пипер и бъркай 1 минута.",
+      "uses": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Налей 350 мл гореща вода, посоли и попипери. Вари под капак на слаб огън 18 минути, докато оризът поеме водата. Пусни маслините за последните 5 минути.",
+      "uses": [
+        7,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Изстискай лимона отгоре и сервирай топло или на стайна температура, с лъжица кисело мляко.",
+      "uses": [
+        6,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Праз с ориз, българска класика"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

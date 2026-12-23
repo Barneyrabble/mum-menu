@@ -1,0 +1,170 @@
+{
+  "id": "takos-s-kayma-i-cheren-bob",
+  "title": "Такос с кайма и черен боб, бърза салса с лайм",
+  "subtitle": "Пикантна кайма, свежа салса и лъжица кисело мляко",
+  "time_min": 25,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо",
+    "протеин",
+    "вдъхновение"
+  ],
+  "season_months": [
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Телешка кайма",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Черен боб (консерва)",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пшенични тортили",
+      "qty": 6,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Домати",
+      "qty": 2,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червен лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лайм",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кимион",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пушен червен пипер",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Олио",
+      "qty": 1,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кашкавал",
+      "qty": 60,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Нарежи доматите и половината лук ситно и ги смеси със сока на половин лайм и щипка сол. Това е салсата.",
+      "uses": [
+        3,
+        4,
+        5,
+        10
+      ]
+    },
+    {
+      "text": "Запържи каймата в олиото на силен огън 5–6 минути, като я разбиваш с лъжица, докато се разпадне и хване цвят.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Добави останалия лук, нарязан ситно, кимиона и пушения пипер. Бъркай 1 минута.",
+      "uses": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Отцеди боба, добави го с 4 с.л. вода и го намачкай леко в тигана. Вари 3 минути, посоли и попипери.",
+      "uses": [
+        1,
+        10
+      ]
+    },
+    {
+      "text": "Затопли тортилите на сух тиган по 20 секунди от страна.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Напълни тортилите с каймата, салсата, настъргания кашкавал и лъжица кисело мляко. Изстискай още лайм отгоре.",
+      "uses": [
+        2,
+        0,
+        3,
+        11,
+        8,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Мексикански такос с кайма и боб"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

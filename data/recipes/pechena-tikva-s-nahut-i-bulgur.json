@@ -1,0 +1,165 @@
+{
+  "id": "pechena-tikva-s-nahut-i-bulgur",
+  "title": "Печена тиква и нахут с булгур, йогурт с лимон",
+  "subtitle": "Карамелизирана тиква, хрупкав нахут и свеж лимонов йогурт",
+  "time_min": 45,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "фибри",
+    "вегетарианско",
+    "сезонно"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Тиква (мускатна)",
+      "qty": 500,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Нахут (консерва)",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Булгур",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кисело мляко",
+      "qty": 200,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лимон",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен магданоз",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Червен лук",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 3,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Кимион",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пушен червен пипер",
+      "qty": 1,
+      "unit": "ч.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Загрей фурната на 220°C. Обели тиквата, махни семките и я нарежи на кубчета 2 см.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Отцеди и подсуши нахута. Разстели го в тава с тиквата и лука, нарязан на резени.",
+      "uses": [
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Полей с 2 с.л. зехтин, поръси с кимиона, пушения пипер, сол и пипер и разбъркай. Печи 25–30 минути, докато тиквата се карамелизира по краищата.",
+      "uses": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Сложи булгура в тенджера с 300 мл вода и щипка сол. Вари под капак на слаб огън 12 минути, после остави да почине.",
+      "uses": [
+        2,
+        10
+      ]
+    },
+    {
+      "text": "Смеси киселото мляко с настърганата кора и сока на половин лимон и щипка сол.",
+      "uses": [
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "Разбъркай булгура с нарязания магданоз, останалия зехтин и малко лимонов сок. Сложи отгоре тиквата, нахута и лъжица йогурт.",
+      "uses": [
+        2,
+        5,
+        7,
+        4,
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Печена тиква с нахут, средиземноморски стил"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}
