@@ -1,13 +1,13 @@
 {
   "id": "kyufteta-ot-pueshko-s-dzhadzhik",
-  "title": "Кюфтенца от пуешко с джаджик и топла питка",
-  "subtitle": "Малки сочни кюфтенца, хладен джаджик и хрупкав червен лук",
+  "title": "Turkey meatballs with tzatziki and warm flatbread",
+  "subtitle": "Little juicy meatballs, cool tzatziki and crunchy red onion",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин"
+    "quick",
+    "protein"
   ],
   "season_months": [
     11,
@@ -24,86 +24,93 @@
   },
   "ingredients": [
     {
-      "name": "Пуешка кайма",
+      "name": "Turkey mince",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "пуешка кайма",
       "ebag_product_url": null
     },
     {
-      "name": "Червен лук",
+      "name": "Red onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     },
     {
-      "name": "Кимион",
+      "name": "Ground cumin",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Краставица",
+      "name": "Cucumber",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "краставица",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 1,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Питки",
+      "name": "Flatbreads",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "питки",
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Настържи половината лук в купа (сокът му прави кюфтенцата сочни). Нарежи ситно половината магданоз.",
+      "text": "Grate half the onion into a bowl (its juice keeps the meatballs moist). Finely chop half the parsley.",
       "uses": [
         1,
         2
       ]
     },
     {
-      "text": "Добави каймата, кимиона, сол и пипер. Омеси с ръце и оформи 12 малки кюфтенца.",
+      "text": "Add the mince, cumin, salt and pepper. Mix with your hands and shape into 12 small meatballs.",
       "uses": [
         0,
         3,
@@ -111,14 +118,14 @@
       ]
     },
     {
-      "text": "Запържи ги в олиото на средно силен огън 8–10 минути, като ги обръщаш, докато са златисти и изпечени отвътре.",
+      "text": "Fry them in the oil over a medium-high heat for 8–10 minutes, turning, until golden and cooked through.",
       "uses": [
         0,
         8
       ]
     },
     {
-      "text": "Междувременно настържи краставицата, изстискай я с ръце и я смеси с киселото мляко, пресования чесън и щипка сол.",
+      "text": "Meanwhile, grate the cucumber, squeeze it dry with your hands and mix it with the yoghurt, crushed garlic and a pinch of salt.",
       "uses": [
         5,
         4,
@@ -127,14 +134,14 @@
       ]
     },
     {
-      "text": "Нарежи останалия лук на тънки полукръгчета и откъсни листата от останалия магданоз.",
+      "text": "Thinly slice the rest of the onion and pick the leaves from the remaining parsley.",
       "uses": [
         1,
         2
       ]
     },
     {
-      "text": "Затопли питките на сух тиган по 30 секунди от страна. Сложи отгоре кюфтенцата, джаджика, лука и магданоза.",
+      "text": "Warm the flatbreads in a dry pan for 30 seconds a side. Top with the meatballs, tzatziki, onion and parsley.",
       "uses": [
         7,
         0,
@@ -147,7 +154,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Кюфтета с джаджик, балкански стил"
+    "ref": "Meatballs with tzatziki, Balkan style"
   },
   "status": "live",
   "added_by": "claude",

@@ -1,13 +1,13 @@
 {
   "id": "shaurma-ot-pile-v-tava",
-  "title": "Пилешка шаурма в тава с чеснов сос и питка",
-  "subtitle": "Ароматно пиле с подправки, печено с лук и чушка",
+  "title": "Chicken shawarma traybake with garlic sauce",
+  "subtitle": "Spiced chicken roasted with onion and pepper, on warm flatbread",
   "time_min": 35,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "протеин",
-    "вдъхновение"
+    "protein",
+    "inspiration"
   ],
   "season_months": [
     11,
@@ -24,107 +24,115 @@
   },
   "ingredients": [
     {
-      "name": "Пилешко месо от бут, без кост",
+      "name": "Boneless chicken thigh",
       "qty": 500,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "пилешко бутче без кост",
       "ebag_product_url": null
     },
     {
-      "name": "Червен лук",
+      "name": "Red onions",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Червена чушка",
+      "name": "Red pepper",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червена чушка",
       "ebag_product_url": null
     },
     {
-      "name": "Кимион",
+      "name": "Ground cumin",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пушен червен пипер",
+      "name": "Smoked paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Канела",
+      "name": "Ground cinnamon",
       "qty": "1/4",
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Куркума",
+      "name": "Ground turmeric",
       "qty": "1/2",
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 200,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Питки",
+      "name": "Flatbreads",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "питки",
       "ebag_product_url": null
     },
     {
-      "name": "Краставица",
+      "name": "Cucumber",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "краставица",
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Загрей фурната на 220°C. Нарежи пилешкото на ленти, а лука и чушката на резени.",
+      "text": "Heat the oven to 220°C. Slice the chicken into strips and the onions and pepper into wedges.",
       "uses": [
         0,
         1,
@@ -132,7 +140,7 @@
       ]
     },
     {
-      "text": "Разбъркай ги в тава със зехтина, кимиона, пушения пипер, канелата, куркумата, сока на половин лимон, сол и пипер.",
+      "text": "Toss them in a roasting tin with the olive oil, cumin, smoked paprika, cinnamon, turmeric, the juice of half the lemon, salt and pepper.",
       "uses": [
         0,
         1,
@@ -147,7 +155,7 @@
       ]
     },
     {
-      "text": "Разстели всичко в един слой и печи 25 минути, докато пилето стане хрупкаво по краищата. Разбъркай веднъж по средата.",
+      "text": "Spread everything out in one layer and roast for 25 minutes, until the chicken is crisp at the edges. Stir once halfway.",
       "uses": [
         0,
         1,
@@ -155,7 +163,7 @@
       ]
     },
     {
-      "text": "Смеси киселото мляко с пресования чесън, щипка сол и малко лимонов сок. Нарежи краставицата на кубчета.",
+      "text": "Mix the yoghurt with the crushed garlic, a pinch of salt and a squeeze of lemon. Dice the cucumber.",
       "uses": [
         8,
         9,
@@ -165,13 +173,13 @@
       ]
     },
     {
-      "text": "Сложи питките във фурната за последните 2 минути да се затоплят.",
+      "text": "Pop the flatbreads in the oven for the last 2 minutes to warm through.",
       "uses": [
         10
       ]
     },
     {
-      "text": "Сложи пилето и зеленчуците върху питките, с краставицата и обилно чеснов сос.",
+      "text": "Pile the chicken and veg onto the flatbreads with the cucumber and plenty of garlic sauce.",
       "uses": [
         10,
         0,
@@ -183,7 +191,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Шаурма от Близкия изток, печена в тава"
+    "ref": "Middle Eastern shawarma, roasted in a tray"
   },
   "status": "live",
   "added_by": "claude",

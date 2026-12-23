@@ -1,12 +1,22 @@
 {
   "id": "pileshko-s-limon-i-oriz",
-  "title": "Пилешко с лимон и ориз",
-  "subtitle": "Сочно филе, лимонов сос и пухкав ориз за 25 минути",
+  "title": "Lemon and garlic chicken with parsley rice",
+  "subtitle": "Juicy chicken, a glossy lemon sauce and fluffy rice in 25 minutes",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
-  "tags": ["бързо", "протеин"],
-  "season_months": [1, 2, 3, 10, 11, 12],
+  "tags": [
+    "quick",
+    "protein"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
   "image": {
     "src": "images/placeholder.svg",
     "credit": null,
@@ -14,24 +24,114 @@
     "source_url": null
   },
   "ingredients": [
-    { "name": "Пилешко филе", "qty": 400, "unit": "г", "pantry": false, "ebag_product_url": null },
-    { "name": "Ориз басмати", "qty": 150, "unit": "г", "pantry": false, "ebag_product_url": null },
-    { "name": "Лимон", "qty": 1, "unit": "бр.", "pantry": false, "ebag_product_url": null },
-    { "name": "Чесън", "qty": 2, "unit": "скилидка", "pantry": false, "ebag_product_url": null },
-    { "name": "Пресен магданоз", "qty": 1, "unit": "връзка", "pantry": false, "ebag_product_url": null },
-    { "name": "Зехтин", "qty": 2, "unit": "с.л.", "pantry": true, "ebag_product_url": null },
-    { "name": "Сол и черен пипер", "qty": null, "unit": "на вкус", "pantry": true, "ebag_product_url": null }
+    {
+      "name": "Chicken breast fillet",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 15,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
   ],
   "steps": [
-    { "text": "Сложи ориза да се вари в 300 мл подсолена вода под капак, на слаб огън, 12 минути.", "uses": [1] },
-    { "text": "Нарежи филето на ленти, посоли и попипери. Запържи в зехтина на силен огън по 3–4 минути от всяка страна.", "uses": [0, 5, 6] },
-    { "text": "Добави нарязания чесън, сока и настъргана кора от лимона. Разбъркай 1 минута, докато сосът леко се сгъсти.", "uses": [2, 3] },
-    { "text": "Сервирай пилешкото върху ориза, полей със соса и поръси с нарязан магданоз.", "uses": [4] }
+    {
+      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Then let it rest.",
+      "uses": [
+        1,
+        7
+      ]
+    },
+    {
+      "text": "Slice the chicken into strips and season with salt and pepper. Fry in the olive oil over a high heat for 6–7 minutes until golden and cooked through.",
+      "uses": [
+        0,
+        5,
+        7
+      ]
+    },
+    {
+      "text": "Add the chopped garlic, the lemon zest and juice, and the butter. Stir for 1 minute until the sauce turns glossy.",
+      "uses": [
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "text": "Chop the parsley and stir it through the rice. Serve the chicken on top and spoon over the sauce.",
+      "uses": [
+        4,
+        1,
+        0
+      ]
+    }
   ],
   "ebag_list_url": null,
-  "nutrition_estimate": { "kcal": 560, "protein_g": 48, "fiber_g": 2 },
-  "source": { "type": "original", "notes": "Example recipe for schema testing" },
+  "source": {
+    "type": "original",
+    "notes": "Example recipe for schema testing"
+  },
   "status": "live",
   "added_by": "claude",
-  "created": "2026-12-23"
+  "created": "2026-12-23",
+  "nutrition_estimate": {
+    "kcal": 710,
+    "protein_g": 51,
+    "carbs_g": 64,
+    "fat_g": 26,
+    "fiber_g": 2
+  }
 }

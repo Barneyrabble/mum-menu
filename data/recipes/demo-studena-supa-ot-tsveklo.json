@@ -1,14 +1,14 @@
 {
   "id": "demo-studena-supa-ot-tsveklo",
-  "title": "Студена супа от цвекло с кисело мляко и копър",
-  "subtitle": "Розова, свежа и готова за 15 минути, с препечени орехи отгоре",
+  "title": "Cold beetroot soup with yoghurt and dill",
+  "subtitle": "Pink, fresh and ready in 15 minutes, with toasted walnuts on top",
   "time_min": 15,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "вегетарианско",
-    "сезонно"
+    "quick",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,85 +25,91 @@
   },
   "ingredients": [
     {
-      "name": "Варено цвекло",
+      "name": "Cooked beetroot",
       "qty": 500,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "варено цвекло",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Краставица",
+      "name": "Cucumber",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "краставица",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен копър",
+      "name": "Fresh dill",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "копър",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 1,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Орехови ядки",
+      "name": "Walnuts",
       "qty": 40,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "орехи",
       "ebag_product_url": null
     },
     {
-      "name": "Студена вода",
+      "name": "Cold water",
       "qty": 200,
-      "unit": "мл",
+      "unit": "ml",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Настържи цвеклото на едро ренде в голяма купа. Сложи ръкавици, ако не искаш розови пръсти.",
+      "text": "Coarsely grate the beetroot into a large bowl. Wear gloves unless you fancy pink fingers.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Нарежи краставицата на дребни кубчета, а копъра ситно. Остави щипка копър за накрая.",
+      "text": "Finely dice the cucumber and finely chop the dill. Save a pinch of dill for the end.",
       "uses": [
         2,
         3
       ]
     },
     {
-      "text": "Разбий киселото мляко с водата и пресования чесън до гладко. Посоли и попипери.",
+      "text": "Whisk the yoghurt with the water and crushed garlic until smooth. Season with salt and pepper.",
       "uses": [
         1,
         6,
@@ -112,7 +118,7 @@
       ]
     },
     {
-      "text": "Смеси млякото с цвеклото, краставицата и копъра. Ако ти се струва гъсто, добави още малко вода.",
+      "text": "Stir the yoghurt into the beetroot with the cucumber and dill. If it feels too thick, add a splash more water.",
       "uses": [
         1,
         0,
@@ -122,13 +128,13 @@
       ]
     },
     {
-      "text": "Препечи орехите на сух тиган 2–3 минути, докато замирише, и ги натроши с ръце.",
+      "text": "Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then crumble them with your hands.",
       "uses": [
         5
       ]
     },
     {
-      "text": "Сипи супата в купички, поръси с орехите и оставения копър и капни зехтин. Става още по-хубава, ако я охладиш 30 минути.",
+      "text": "Ladle the soup into bowls, scatter over the walnuts and the saved dill, and drizzle with olive oil. It's even better chilled for 30 minutes.",
       "uses": [
         5,
         3,
@@ -139,8 +145,8 @@
   "ebag_list_url": "https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm",
   "source": {
     "type": "adapted",
-    "ref": "Студена супа от цвекло (идея от публичния списък на eBag)",
-    "notes": "Текстът е наш. Списъкът в eBag е техен и може да съдържа малко по-различни продукти."
+    "ref": "Cold beetroot soup (idea from eBag's public list)",
+    "notes": "Our own wording. The eBag list is theirs and may contain slightly different products."
   },
   "status": "live",
   "added_by": "claude",

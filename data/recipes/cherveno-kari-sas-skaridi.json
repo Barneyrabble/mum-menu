@@ -1,13 +1,13 @@
 {
   "id": "cherveno-kari-sas-skaridi",
-  "title": "Червено тайландско къри със скариди и сладък картоф",
-  "subtitle": "Кокосов сос, нежни скариди и лайм за финал",
+  "title": "Thai red prawn curry with sweet potato",
+  "subtitle": "Coconut sauce, tender prawns and a squeeze of lime to finish",
   "time_min": 35,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "протеин",
-    "вдъхновение"
+    "protein",
+    "inspiration"
   ],
   "season_months": [
     11,
@@ -24,100 +24,108 @@
   },
   "ingredients": [
     {
-      "name": "Скариди, почистени (замразени)",
+      "name": "Peeled prawns (frozen)",
       "qty": 300,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "скариди",
       "ebag_product_url": null
     },
     {
-      "name": "Червена къри паста",
+      "name": "Red curry paste",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "червена къри паста",
       "ebag_product_url": null
     },
     {
-      "name": "Кокосово мляко",
+      "name": "Coconut milk",
       "qty": 400,
-      "unit": "мл",
+      "unit": "ml",
       "pantry": false,
+      "ebag_query": "кокосово мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Сладък картоф",
+      "name": "Sweet potato",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "сладък картоф",
       "ebag_product_url": null
     },
     {
-      "name": "Червена чушка",
+      "name": "Red pepper",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червена чушка",
       "ebag_product_url": null
     },
     {
-      "name": "Ориз жасмин",
+      "name": "Jasmine rice",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "ориз жасмин",
       "ebag_product_url": null
     },
     {
-      "name": "Лайм",
+      "name": "Lime",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лайм",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен лук",
+      "name": "Spring onions",
       "qty": "1/2",
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "пресен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Захар",
+      "name": "Sugar",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол",
+      "name": "Salt",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи скаридите в купа студена вода да се размразяват. Сложи ориза да се вари в 300 мл вода под капак, 12 минути.",
+      "text": "Put the prawns in a bowl of cold water to defrost. Put the rice on in 300 ml water with a lid on, for 12 minutes.",
       "uses": [
         0,
         5
       ]
     },
     {
-      "text": "Обели сладкия картоф и го нарежи на кубчета от 1,5 см. Нарежи чушката на ивици.",
+      "text": "Peel the sweet potato and cut it into 1.5 cm cubes. Slice the pepper into strips.",
       "uses": [
         3,
         4
       ]
     },
     {
-      "text": "Запържи къри пастата в олиото 1 минута, докато замирише силно. Налей кокосовото мляко и 100 мл вода.",
+      "text": "Fry the curry paste in the oil for 1 minute until really fragrant. Pour in the coconut milk and 100 ml water.",
       "uses": [
         1,
         8,
@@ -125,14 +133,14 @@
       ]
     },
     {
-      "text": "Пусни картофа и вари 12 минути, докато омекне. Добави чушката за последните 4 минути.",
+      "text": "Add the sweet potato and simmer for 12 minutes until tender. Add the pepper for the last 4 minutes.",
       "uses": [
         3,
         4
       ]
     },
     {
-      "text": "Отцеди скаридите и ги сложи в кърито за 3 минути, само докато порозовеят. Овкуси със захарта, щипка сол и сока на половин лайм.",
+      "text": "Drain the prawns and add them to the curry for 3 minutes, just until they turn pink. Season with the sugar, a pinch of salt and the juice of half the lime.",
       "uses": [
         0,
         9,
@@ -141,7 +149,7 @@
       ]
     },
     {
-      "text": "Сервирай с ориза, поръси с нарязан пресен лук и сложи резенче лайм отстрани.",
+      "text": "Serve with the rice, scatter with sliced spring onions and add a lime wedge on the side.",
       "uses": [
         5,
         7,
@@ -152,7 +160,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Тайландско червено къри"
+    "ref": "Thai red curry"
   },
   "status": "live",
   "added_by": "claude",

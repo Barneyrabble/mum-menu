@@ -1,15 +1,15 @@
 {
   "id": "bob-chorba-s-dzhodzhen",
-  "title": "Боб чорба за 30 минути, с джоджен и чубрица",
-  "subtitle": "Вкусът на бавно варената, с боб от консерва",
+  "title": "Bulgarian bean soup in 30 minutes, with mint",
+  "subtitle": "All the flavour of the slow-cooked version, using tinned beans",
   "time_min": 30,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "класика",
-    "фибри",
-    "вегетарианско",
-    "сезонно"
+    "classic",
+    "fibre",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     10,
@@ -27,93 +27,98 @@
   },
   "ingredients": [
     {
-      "name": "Бял боб (консерва)",
+      "name": "Tinned white beans",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "бял боб консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Кромид лук",
+      "name": "Brown onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "кромид лук",
       "ebag_product_url": null
     },
     {
-      "name": "Морков",
+      "name": "Carrot",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "моркови",
       "ebag_product_url": null
     },
     {
-      "name": "Доматено пюре",
+      "name": "Tomato purée",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "доматено пюре",
       "ebag_product_url": null
     },
     {
-      "name": "Червен пипер (сладък)",
+      "name": "Sweet paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сух джоджен",
+      "name": "Dried mint",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Чубрица",
+      "name": "Dried savory",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол",
+      "name": "Salt",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": "1/2",
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     },
     {
-      "name": "Суха люта чушка",
+      "name": "Dried chilli",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Нарежи лука и моркова ситно.",
+      "text": "Finely chop the onion and carrot.",
       "uses": [
         1,
         2
       ]
     },
     {
-      "text": "Задуши ги в олиото 5 минути. Добави доматеното пюре и червения пипер и разбъркай 30 секунди.",
+      "text": "Soften them in the oil for 5 minutes. Add the tomato purée and paprika and stir for 30 seconds.",
       "uses": [
         1,
         2,
@@ -123,7 +128,7 @@
       ]
     },
     {
-      "text": "Отцеди и изплакни боба. Сложи го в тенджерата с 800 мл вода, чубрицата и лютата чушка, ако обичаш люто.",
+      "text": "Drain and rinse the beans. Add them to the pan with 800 ml water, the savory, and the chilli if you like heat.",
       "uses": [
         0,
         6,
@@ -131,13 +136,13 @@
       ]
     },
     {
-      "text": "Вари 15 минути. После смачкай с лъжица една шепа боб в тенджерата, така чорбата става гъста като бавно варена.",
+      "text": "Simmer for 15 minutes. Then mash a handful of beans against the side of the pan: that's what makes it thick, like the slow-cooked version.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Изключи огъня, разбъркай джоджена, посоли и поръси с нарязан магданоз.",
+      "text": "Turn off the heat, stir in the mint, season with salt and scatter with chopped parsley.",
       "uses": [
         5,
         8,
@@ -148,7 +153,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Боб чорба, българска класика (бърза версия)"
+    "ref": "Bob chorba (bean soup), a Bulgarian classic (quick version)"
   },
   "status": "live",
   "added_by": "claude",

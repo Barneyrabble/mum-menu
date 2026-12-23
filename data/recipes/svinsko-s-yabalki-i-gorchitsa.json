@@ -1,14 +1,14 @@
 {
   "id": "svinsko-s-yabalki-i-gorchitsa",
-  "title": "Свинско филе с ябълки и горчица, салата от зеле",
-  "subtitle": "Медальони, карамелизирани ябълки и хрупкава зелева салата",
+  "title": "Pork medallions with apple and mustard, crunchy slaw",
+  "subtitle": "Seared pork, caramelised apples and a quick cabbage salad",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин",
-    "сезонно"
+    "quick",
+    "protein",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,86 +25,92 @@
   },
   "ingredients": [
     {
-      "name": "Свинско филе",
+      "name": "Pork tenderloin",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "свинско филе",
       "ebag_product_url": null
     },
     {
-      "name": "Ябълки",
+      "name": "Apples",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "ябълки",
       "ebag_product_url": null
     },
     {
-      "name": "Горчица",
+      "name": "Mustard",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "горчица",
       "ebag_product_url": null
     },
     {
-      "name": "Мед",
+      "name": "Honey",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": false,
+      "ebag_query": "мед",
       "ebag_product_url": null
     },
     {
-      "name": "Бяло зеле",
+      "name": "White cabbage",
       "qty": 300,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "бяло зеле",
       "ebag_product_url": null
     },
     {
-      "name": "Морков",
+      "name": "Carrot",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "моркови",
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 20,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Оцет",
+      "name": "Vinegar",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Мащерка (суха)",
+      "name": "Dried thyme",
       "qty": "1/2",
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Нарежи зелето на тънко, настържи моркова и ги намачкай с щипка сол, оцета и 1 с.л. олио. Остави да омекне.",
+      "text": "Finely shred the cabbage, grate the carrot and scrunch them with a pinch of salt, the vinegar and 1 tbsp oil. Leave to soften.",
       "uses": [
         4,
         5,
@@ -114,7 +120,7 @@
       ]
     },
     {
-      "text": "Нарежи филето на медальони, дебели 2 см. Посоли, попипери и поръси с мащерката.",
+      "text": "Cut the pork into 2 cm thick medallions. Season with salt, pepper and the thyme.",
       "uses": [
         0,
         9,
@@ -122,21 +128,21 @@
       ]
     },
     {
-      "text": "Запечи медальоните в 1 с.л. олио на силен огън по 3 минути от страна. Извади ги в чиния.",
+      "text": "Sear the medallions in 1 tbsp oil over a high heat for 3 minutes a side. Set aside on a plate.",
       "uses": [
         0,
         7
       ]
     },
     {
-      "text": "Нарежи ябълките на резени без семките. Запържи ги в маслото в същия тиган 3–4 минути до златисто.",
+      "text": "Core the apples and cut them into slices. Fry them in the butter in the same pan for 3–4 minutes until golden.",
       "uses": [
         1,
         6
       ]
     },
     {
-      "text": "Добави горчицата, меда и 4 с.л. вода и разбъркай до сос. Върни месото за 2 минути, за да се доизпече.",
+      "text": "Add the mustard, honey and 4 tbsp water and stir into a sauce. Return the pork for 2 minutes to finish cooking.",
       "uses": [
         2,
         3,
@@ -144,7 +150,7 @@
       ]
     },
     {
-      "text": "Сервирай медальоните с ябълките и соса, а зелевата салата отстрани.",
+      "text": "Serve the medallions with the apples and sauce, with the slaw on the side.",
       "uses": [
         0,
         1,
@@ -155,7 +161,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Свинско с ябълки и горчица"
+    "ref": "Pork with apples and mustard"
   },
   "status": "live",
   "added_by": "claude",

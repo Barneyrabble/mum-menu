@@ -1,14 +1,14 @@
 {
   "id": "dal-ot-chervena-leshta",
-  "title": "Дал от червена леща със спанак и чесново масло",
-  "subtitle": "Кремообразна леща с подправки, ориз и хрупкав чесън отгоре",
+  "title": "Red lentil dal with spinach and garlic butter",
+  "subtitle": "Creamy spiced lentils, rice and crispy garlic on top",
   "time_min": 35,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "фибри",
-    "вегетарианско",
-    "вдъхновение"
+    "fibre",
+    "vegetarian",
+    "inspiration"
   ],
   "season_months": [
     11,
@@ -25,114 +25,124 @@
   },
   "ingredients": [
     {
-      "name": "Червена леща",
+      "name": "Red lentils",
       "qty": 200,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "червена леща",
       "ebag_product_url": null
     },
     {
-      "name": "Кромид лук",
+      "name": "Brown onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "кромид лук",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 3,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен джинджифил",
+      "name": "Fresh ginger",
       "qty": 15,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "джинджифил",
       "ebag_product_url": null
     },
     {
-      "name": "Нарязани домати (консерва)",
+      "name": "Tinned chopped tomatoes",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "домати консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Бейби спанак",
+      "name": "Baby spinach",
       "qty": 100,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "бейби спанак",
       "ebag_product_url": null
     },
     {
-      "name": "Гарам масала",
+      "name": "Garam masala",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": false,
+      "ebag_query": "гарам масала",
       "ebag_product_url": null
     },
     {
-      "name": "Куркума",
+      "name": "Ground turmeric",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Кимион",
+      "name": "Ground cumin",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 30,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Ориз басмати",
+      "name": "Basmati rice",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "ориз басмати",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": "1/2",
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     },
     {
-      "name": "Сол",
+      "name": "Salt",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи ориза да се вари в 300 мл подсолена вода под капак на слаб огън 12 минути.",
+      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes.",
       "uses": [
         10,
         13
       ]
     },
     {
-      "text": "Нарежи лука и го задуши в половината масло 5 минути. Добави 2 скилидки нарязан чесън, настъргания джинджифил, куркумата и гарам масалата и бъркай 1 минута.",
+      "text": "Chop the onion and soften it in half the butter for 5 minutes. Add 2 chopped garlic cloves, the grated ginger, turmeric and garam masala and stir for 1 minute.",
       "uses": [
         1,
         9,
@@ -143,14 +153,14 @@
       ]
     },
     {
-      "text": "Измий лещата и я добави с доматите и 600 мл вода. Вари 20 минути, като бъркаш, докато се разпадне в гъста каша.",
+      "text": "Rinse the lentils and add them with the tomatoes and 600 ml water. Simmer for 20 minutes, stirring, until they collapse into a thick purée.",
       "uses": [
         0,
         4
       ]
     },
     {
-      "text": "Вмъкни спанака, докато омекне, посоли и изстискай лимона.",
+      "text": "Stir in the spinach until it wilts, season with salt and squeeze in the lemon.",
       "uses": [
         5,
         13,
@@ -158,7 +168,7 @@
       ]
     },
     {
-      "text": "Разтопи останалото масло и запържи последната скилидка чесън, нарязана на тънко, с кимиона 1 минута до златисто. Полей дала.",
+      "text": "Melt the rest of the butter and fry the last garlic clove, thinly sliced, with the cumin for 1 minute until golden. Pour over the dal.",
       "uses": [
         9,
         2,
@@ -166,7 +176,7 @@
       ]
     },
     {
-      "text": "Сервирай дала с ориза и лъжица кисело мляко.",
+      "text": "Serve the dal with the rice and a spoonful of yoghurt.",
       "uses": [
         10,
         11
@@ -176,7 +186,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Индийски дал от червена леща"
+    "ref": "Indian red lentil dal"
   },
   "status": "live",
   "added_by": "claude",

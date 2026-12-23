@@ -1,13 +1,13 @@
 {
   "id": "pileshko-s-limon-i-oriz",
-  "title": "Пилешко с лимон и чесън, ориз с магданоз",
-  "subtitle": "Сочно филе, лъскав лимонов сос и пухкав ориз за 25 минути",
+  "title": "Lemon and garlic chicken with parsley rice",
+  "subtitle": "Juicy chicken, a glossy lemon sauce and fluffy rice in 25 minutes",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин"
+    "quick",
+    "protein"
   ],
   "season_months": [
     1,
@@ -25,72 +25,77 @@
   },
   "ingredients": [
     {
-      "name": "Пилешко филе",
+      "name": "Chicken breast fillet",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "пилешко филе",
       "ebag_product_url": null
     },
     {
-      "name": "Ориз басмати",
+      "name": "Basmati rice",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "ориз басмати",
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 15,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи ориза да се вари в 300 мл подсолена вода под капак, на слаб огън, 12 минути. После го остави да почине.",
+      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Then let it rest.",
       "uses": [
         1,
         7
       ]
     },
     {
-      "text": "Нарежи филето на ленти, посоли и попипери. Запържи в зехтина на силен огън 6–7 минути, докато хване цвят и се изпече.",
+      "text": "Slice the chicken into strips and season with salt and pepper. Fry in the olive oil over a high heat for 6–7 minutes until golden and cooked through.",
       "uses": [
         0,
         5,
@@ -98,7 +103,7 @@
       ]
     },
     {
-      "text": "Добави нарязания чесън, настърганата кора и сока от лимона и маслото. Разбъркай 1 минута, докато сосът стане лъскав.",
+      "text": "Add the chopped garlic, the lemon zest and juice, and the butter. Stir for 1 minute until the sauce turns glossy.",
       "uses": [
         3,
         2,
@@ -106,7 +111,7 @@
       ]
     },
     {
-      "text": "Нарежи магданоза и го разбъркай в ориза. Сервирай пилешкото отгоре и полей със соса.",
+      "text": "Chop the parsley and stir it through the rice. Serve the chicken on top and spoon over the sauce.",
       "uses": [
         4,
         1,
@@ -117,7 +122,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "original",
-    "notes": "Лесно пилешко за делничен ден"
+    "notes": "Easy weeknight chicken"
   },
   "status": "live",
   "added_by": "claude",

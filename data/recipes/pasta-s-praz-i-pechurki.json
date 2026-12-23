@@ -1,14 +1,14 @@
 {
   "id": "pasta-s-praz-i-pechurki",
-  "title": "Паста с праз и печурки в крем от сирене",
-  "subtitle": "Сладък праз, препечени гъби и лимонова кора за свежест",
+  "title": "Leek and mushroom pasta in a creamy cheese sauce",
+  "subtitle": "Sweet leeks, browned mushrooms and lemon zest to lift it",
   "time_min": 20,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "вегетарианско",
-    "сезонно"
+    "quick",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,86 +25,93 @@
   },
   "ingredients": [
     {
-      "name": "Паста пене",
+      "name": "Penne pasta",
       "qty": 250,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "паста пене",
       "ebag_product_url": null
     },
     {
-      "name": "Праз",
+      "name": "Leek",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "праз",
       "ebag_product_url": null
     },
     {
-      "name": "Печурки",
+      "name": "Mushrooms",
       "qty": 250,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "печурки",
       "ebag_product_url": null
     },
     {
-      "name": "Краве сирене",
+      "name": "Bulgarian white cheese",
       "qty": 100,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "краве сирене",
       "ebag_product_url": null
     },
     {
-      "name": "Готварска сметана",
+      "name": "Cooking cream",
       "qty": 200,
-      "unit": "мл",
+      "unit": "ml",
       "pantry": false,
+      "ebag_query": "готварска сметана",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 20,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": "1/2",
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи подсолена вода да заври и свари пастата според опаковката, около 10 минути. Запази чаша от водата.",
+      "text": "Bring a pan of salted water to the boil and cook the pasta as the pack says, about 10 minutes. Save a mug of the water.",
       "uses": [
         0,
         7
       ]
     },
     {
-      "text": "Разрежи праза надлъжно, измий пясъка и го нарежи на тънки полукръгчета. Нарежи печурките на филийки.",
+      "text": "Halve the leek lengthways, rinse out any grit and slice it thinly. Slice the mushrooms.",
       "uses": [
         1,
         2
       ]
     },
     {
-      "text": "Запържи печурките в маслото на силен огън 5 минути, докато хванат цвят. Добави праза и нарязания чесън и задушавай 4 минути.",
+      "text": "Fry the mushrooms in the butter over a high heat for 5 minutes until browned. Add the leek and chopped garlic and soften for 4 minutes.",
       "uses": [
         2,
         6,
@@ -113,14 +120,14 @@
       ]
     },
     {
-      "text": "Налей сметаната, натроши сиренето и бъркай, докато се стопи в гладък сос.",
+      "text": "Pour in the cream, crumble in the cheese and stir until it melts into a smooth sauce.",
       "uses": [
         4,
         3
       ]
     },
     {
-      "text": "Прехвърли пастата в соса с малко от водата и разбъркай. Довърши с настъргана лимонова кора и много черен пипер.",
+      "text": "Toss the pasta into the sauce with a splash of the water. Finish with grated lemon zest and plenty of black pepper.",
       "uses": [
         0,
         8,
@@ -131,7 +138,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "original",
-    "notes": "Делнична паста със зимни зеленчуци"
+    "notes": "Weeknight pasta with winter veg"
   },
   "status": "live",
   "added_by": "claude",

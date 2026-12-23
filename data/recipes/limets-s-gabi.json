@@ -1,14 +1,14 @@
 {
   "id": "limets-s-gabi",
-  "title": "Лимец с гъби като ризото, кашкавал и магданоз",
-  "subtitle": "Пълнозърнест, кремообразен и пълен с препечени печурки",
+  "title": "Einkorn mushroom risotto with cheese and parsley",
+  "subtitle": "Wholegrain, creamy and packed with browned mushrooms",
   "time_min": 50,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "фибри",
-    "вегетарианско",
-    "сезонно"
+    "fibre",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,93 +25,100 @@
   },
   "ingredients": [
     {
-      "name": "Лимец",
+      "name": "Einkorn (limets)",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "лимец",
       "ebag_product_url": null
     },
     {
-      "name": "Печурки",
+      "name": "Mushrooms",
       "qty": 300,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "печурки",
       "ebag_product_url": null
     },
     {
-      "name": "Кромид лук",
+      "name": "Brown onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "кромид лук",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Зеленчуков бульон",
+      "name": "Vegetable stock cube",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "зеленчуков бульон",
       "ebag_product_url": null
     },
     {
-      "name": "Кашкавал",
+      "name": "Kashkaval cheese",
       "qty": 60,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": "1/2",
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 30,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Мащерка (суха)",
+      "name": "Dried thyme",
       "qty": "1/2",
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Измий лимеца в цедка. Сложи го в тенджера с 700 мл вода и кубчето бульон и вари под капак 40 минути, докато омекне, но остане леко жилав.",
+      "text": "Rinse the einkorn in a sieve. Put it in a pan with 700 ml water and the stock cube and simmer with a lid on for 40 minutes, until tender but still a little chewy.",
       "uses": [
         0,
         4
       ]
     },
     {
-      "text": "Докато се вари, нарежи лука и чесъна ситно, а печурките на филийки.",
+      "text": "While it cooks, finely chop the onion and garlic and slice the mushrooms.",
       "uses": [
         2,
         3,
@@ -119,7 +126,7 @@
       ]
     },
     {
-      "text": "Запържи печурките в зехтина и половината масло на силен огън 6–7 минути до кафяво. Добави лука, чесъна и мащерката и задушавай още 4 минути.",
+      "text": "Fry the mushrooms in the olive oil and half the butter over a high heat for 6–7 minutes until browned. Add the onion, garlic and thyme and cook for 4 more minutes.",
       "uses": [
         1,
         8,
@@ -130,14 +137,14 @@
       ]
     },
     {
-      "text": "Прехвърли лимеца с останалата течност при гъбите. Бъркай 2–3 минути, докато стане кремообразно.",
+      "text": "Tip the einkorn and any remaining liquid into the mushrooms. Stir for 2–3 minutes until creamy.",
       "uses": [
         0,
         1
       ]
     },
     {
-      "text": "Махни от огъня, вмъкни останалото масло и настъргания кашкавал. Посоли, попипери и поръси с нарязан магданоз.",
+      "text": "Take off the heat and stir in the rest of the butter and the grated cheese. Season and scatter with chopped parsley.",
       "uses": [
         7,
         5,
@@ -149,7 +156,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Ризото с гъби, с лимец вместо ориз"
+    "ref": "Mushroom risotto, made with einkorn instead of rice"
   },
   "status": "live",
   "added_by": "claude",

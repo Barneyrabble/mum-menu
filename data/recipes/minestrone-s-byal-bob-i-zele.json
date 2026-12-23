@@ -1,14 +1,14 @@
 {
   "id": "minestrone-s-byal-bob-i-zele",
-  "title": "Зимно минестроне с бял боб и чеснов хляб",
-  "subtitle": "Гъста зеленчукова супа с боб и зеле, хрупкав хляб за топене",
+  "title": "Winter minestrone with white beans and garlic bread",
+  "subtitle": "A hearty veg soup with beans and cabbage, crisp bread for dunking",
   "time_min": 40,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "фибри",
-    "вегетарианско",
-    "сезонно"
+    "fibre",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,93 +25,102 @@
   },
   "ingredients": [
     {
-      "name": "Кромид лук",
+      "name": "Brown onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "кромид лук",
       "ebag_product_url": null
     },
     {
-      "name": "Моркови",
+      "name": "Carrots",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "моркови",
       "ebag_product_url": null
     },
     {
-      "name": "Целина (корен)",
+      "name": "Celeriac",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "целина",
       "ebag_product_url": null
     },
     {
-      "name": "Бяло зеле",
+      "name": "White cabbage",
       "qty": 200,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "бяло зеле",
       "ebag_product_url": null
     },
     {
-      "name": "Бял боб (консерва)",
+      "name": "Tinned white beans",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "бял боб консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Нарязани домати (консерва)",
+      "name": "Tinned chopped tomatoes",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "домати консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Дребна паста (звездички или фиде)",
+      "name": "Small soup pasta",
       "qty": 50,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "фиде",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Багета",
+      "name": "Baguette",
       "qty": "1/2",
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "багета",
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 3,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Риган (сух)",
+      "name": "Dried oregano",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Нарежи лука, морковите и целината на дребни кубчета, а зелето на ивици.",
+      "text": "Finely dice the onion, carrots and celeriac, and shred the cabbage.",
       "uses": [
         0,
         1,
@@ -120,7 +129,7 @@
       ]
     },
     {
-      "text": "Задуши лука, морковите и целината в 2 с.л. зехтин 6–7 минути, докато омекнат.",
+      "text": "Soften the onion, carrots and celeriac in 2 tbsp olive oil for 6–7 minutes.",
       "uses": [
         0,
         1,
@@ -129,7 +138,7 @@
       ]
     },
     {
-      "text": "Добави доматите, ригана, 1 л вода, сол и пипер. Вари 10 минути.",
+      "text": "Add the tomatoes, oregano, 1 litre of water, salt and pepper. Simmer for 10 minutes.",
       "uses": [
         5,
         10,
@@ -137,7 +146,7 @@
       ]
     },
     {
-      "text": "Сложи зелето, отцедения боб и пастата и вари още 10 минути, докато пастата омекне.",
+      "text": "Add the cabbage, drained beans and pasta and simmer for 10 more minutes, until the pasta is tender.",
       "uses": [
         3,
         4,
@@ -145,7 +154,7 @@
       ]
     },
     {
-      "text": "Междувременно нарежи багетата на филии, натрий ги с разрязан чесън, капни зехтин и ги препечи на тиган до хрупкаво.",
+      "text": "Meanwhile, slice the baguette, rub the slices with a cut garlic clove, drizzle with olive oil and toast in a pan until crisp.",
       "uses": [
         8,
         7,
@@ -153,7 +162,7 @@
       ]
     },
     {
-      "text": "Сипи супата в купи и сервирай с чесновия хляб.",
+      "text": "Ladle the soup into bowls and serve with the garlic bread.",
       "uses": [
         8
       ]
@@ -162,7 +171,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Италианско минестроне със зимни зеленчуци"
+    "ref": "Italian minestrone with winter veg"
   },
   "status": "live",
   "added_by": "claude",

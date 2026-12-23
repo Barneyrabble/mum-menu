@@ -6,218 +6,218 @@
   "recipes": [
     {
       "id": "bob-chorba-s-dzhodzhen",
-      "title": "Боб чорба за 30 минути, с джоджен и чубрица",
-      "image": "images/placeholder.svg",
+      "title": "Bulgarian bean soup in 30 minutes, with mint",
+      "image": "images/bob-chorba-s-dzhodzhen.jpg",
       "tags": [
-        "класика",
-        "фибри",
-        "вегетарианско",
-        "сезонно"
+        "classic",
+        "fibre",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 30
     },
     {
       "id": "cherveno-kari-sas-skaridi",
-      "title": "Червено тайландско къри със скариди и сладък картоф",
-      "image": "images/placeholder.svg",
+      "title": "Thai red prawn curry with sweet potato",
+      "image": "images/cherveno-kari-sas-skaridi.jpg",
       "tags": [
-        "протеин",
-        "вдъхновение"
+        "protein",
+        "inspiration"
       ],
       "time_min": 35
     },
     {
       "id": "dal-ot-chervena-leshta",
-      "title": "Дал от червена леща със спанак и чесново масло",
-      "image": "images/placeholder.svg",
+      "title": "Red lentil dal with spinach and garlic butter",
+      "image": "images/dal-ot-chervena-leshta.jpg",
       "tags": [
-        "фибри",
-        "вегетарианско",
-        "вдъхновение"
+        "fibre",
+        "vegetarian",
+        "inspiration"
       ],
       "time_min": 35
     },
     {
       "id": "demo-studena-supa-ot-tsveklo",
-      "title": "Студена супа от цвекло с кисело мляко и копър",
-      "image": "images/placeholder.svg",
+      "title": "Cold beetroot soup with yoghurt and dill",
+      "image": "images/demo-studena-supa-ot-tsveklo.jpg",
       "tags": [
-        "бързо",
-        "вегетарианско",
-        "сезонно"
+        "quick",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 15
     },
     {
       "id": "koreysko-svinsko-s-gochudzhang",
-      "title": "Корейско свинско с гочуджанг и бърза туршия",
-      "image": "images/placeholder.svg",
+      "title": "Korean gochujang pork with quick-pickled cucumber",
+      "image": "images/koreysko-svinsko-s-gochudzhang.jpg",
       "tags": [
-        "бързо",
-        "протеин",
-        "вдъхновение"
+        "quick",
+        "protein",
+        "inspiration"
       ],
       "time_min": 25
     },
     {
       "id": "krem-supa-ot-morkovi-s-dzhindzhifil",
-      "title": "Крем супа от моркови и джинджифил, тиквени семки",
-      "image": "images/placeholder.svg",
+      "title": "Carrot and ginger soup with toasted pumpkin seeds",
+      "image": "images/krem-supa-ot-morkovi-s-dzhindzhifil.jpg",
       "tags": [
-        "бързо",
-        "вегетарианско",
-        "сезонно"
+        "quick",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 25
     },
     {
       "id": "kyufteta-ot-pueshko-s-dzhadzhik",
-      "title": "Кюфтенца от пуешко с джаджик и топла питка",
+      "title": "Turkey meatballs with tzatziki and warm flatbread",
       "image": "images/placeholder.svg",
       "tags": [
-        "бързо",
-        "протеин"
+        "quick",
+        "protein"
       ],
       "time_min": 25
     },
     {
       "id": "limets-s-gabi",
-      "title": "Лимец с гъби като ризото, кашкавал и магданоз",
-      "image": "images/placeholder.svg",
+      "title": "Einkorn mushroom risotto with cheese and parsley",
+      "image": "images/limets-s-gabi.jpg",
       "tags": [
-        "фибри",
-        "вегетарианско",
-        "сезонно"
+        "fibre",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 50
     },
     {
       "id": "minestrone-s-byal-bob-i-zele",
-      "title": "Зимно минестроне с бял боб и чеснов хляб",
-      "image": "images/placeholder.svg",
+      "title": "Winter minestrone with white beans and garlic bread",
+      "image": "images/minestrone-s-byal-bob-i-zele.jpg",
       "tags": [
-        "фибри",
-        "вегетарианско",
-        "сезонно"
+        "fibre",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 40
     },
     {
       "id": "pasta-s-praz-i-pechurki",
-      "title": "Паста с праз и печурки в крем от сирене",
-      "image": "images/placeholder.svg",
+      "title": "Leek and mushroom pasta in a creamy cheese sauce",
+      "image": "images/pasta-s-praz-i-pechurki.jpg",
       "tags": [
-        "бързо",
-        "вегетарианско",
-        "сезонно"
+        "quick",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 20
     },
     {
       "id": "pechena-tikva-s-nahut-i-bulgur",
-      "title": "Печена тиква и нахут с булгур, йогурт с лимон",
-      "image": "images/placeholder.svg",
+      "title": "Roast squash and chickpeas with bulgur, lemon yoghurt",
+      "image": "images/pechena-tikva-s-nahut-i-bulgur.jpg",
       "tags": [
-        "фибри",
-        "вегетарианско",
-        "сезонно"
+        "fibre",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 45
     },
     {
       "id": "pileshki-butcheta-s-byal-bob",
-      "title": "Пилешки бутчета с бял боб и розмарин в тава",
+      "title": "Chicken thigh traybake with white beans and rosemary",
       "image": "images/placeholder.svg",
       "tags": [
-        "протеин",
-        "фибри"
+        "protein",
+        "fibre"
       ],
       "time_min": 50
     },
     {
       "id": "pileshko-s-limon-i-oriz",
-      "title": "Пилешко с лимон и чесън, ориз с магданоз",
-      "image": "images/placeholder.svg",
+      "title": "Lemon and garlic chicken with parsley rice",
+      "image": "images/pileshko-s-limon-i-oriz.jpg",
       "tags": [
-        "бързо",
-        "протеин"
+        "quick",
+        "protein"
       ],
       "time_min": 25
     },
     {
       "id": "praz-s-oriz-i-maslini",
-      "title": "Праз с ориз и маслини, с лимонова свежест",
+      "title": "Leeks with rice and olives, finished with lemon",
       "image": "images/placeholder.svg",
       "tags": [
-        "класика",
-        "вегетарианско",
-        "сезонно"
+        "classic",
+        "vegetarian",
+        "seasonal"
       ],
       "time_min": 35
     },
     {
       "id": "shaurma-ot-pile-v-tava",
-      "title": "Пилешка шаурма в тава с чеснов сос и питка",
-      "image": "images/placeholder.svg",
+      "title": "Chicken shawarma traybake with garlic sauce",
+      "image": "images/shaurma-ot-pile-v-tava.jpg",
       "tags": [
-        "протеин",
-        "вдъхновение"
+        "protein",
+        "inspiration"
       ],
       "time_min": 35
     },
     {
       "id": "svinsko-s-kiselo-zele",
-      "title": "Свинско с кисело зеле, бързо на котлон",
-      "image": "images/placeholder.svg",
+      "title": "Pork with sauerkraut, done quickly on the hob",
+      "image": "images/svinsko-s-kiselo-zele.jpg",
       "tags": [
-        "класика",
-        "протеин",
-        "сезонно"
+        "classic",
+        "protein",
+        "seasonal"
       ],
       "time_min": 55
     },
     {
       "id": "svinsko-s-yabalki-i-gorchitsa",
-      "title": "Свинско филе с ябълки и горчица, салата от зеле",
+      "title": "Pork medallions with apple and mustard, crunchy slaw",
       "image": "images/placeholder.svg",
       "tags": [
-        "бързо",
-        "протеин",
-        "сезонно"
+        "quick",
+        "protein",
+        "seasonal"
       ],
       "time_min": 25
     },
     {
       "id": "syomga-s-portokal-i-kuskus",
-      "title": "Сьомга с портокалов сос, кус-кус с копър",
-      "image": "images/placeholder.svg",
+      "title": "Salmon with orange butter sauce and dill couscous",
+      "image": "images/syomga-s-portokal-i-kuskus.jpg",
       "tags": [
-        "бързо",
-        "протеин",
-        "сезонно"
+        "quick",
+        "protein",
+        "seasonal"
       ],
       "time_min": 20
     },
     {
       "id": "takos-s-kayma-i-cheren-bob",
-      "title": "Такос с кайма и черен боб, бърза салса с лайм",
-      "image": "images/placeholder.svg",
+      "title": "Beef and black bean tacos with quick lime salsa",
+      "image": "images/takos-s-kayma-i-cheren-bob.jpg",
       "tags": [
-        "бързо",
-        "протеин",
-        "вдъхновение"
+        "quick",
+        "protein",
+        "inspiration"
       ],
       "time_min": 25
     },
     {
       "id": "yaytsa-po-panagyurski",
-      "title": "Яйца по панагюрски с чеснов йогурт и паприка",
-      "image": "images/placeholder.svg",
+      "title": "Panagyurishte eggs with garlic yoghurt and paprika",
+      "image": "images/yaytsa-po-panagyurski.jpg",
       "tags": [
-        "бързо",
-        "протеин",
-        "вегетарианско",
-        "класика"
+        "quick",
+        "protein",
+        "vegetarian",
+        "classic"
       ],
       "time_min": 15
     }

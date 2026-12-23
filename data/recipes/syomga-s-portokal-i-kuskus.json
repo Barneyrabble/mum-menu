@@ -1,14 +1,14 @@
 {
   "id": "syomga-s-portokal-i-kuskus",
-  "title": "Сьомга с портокалов сос, кус-кус с копър",
-  "subtitle": "Хрупкава кожа, сос от портокал и масло, кус-кус за 5 минути",
+  "title": "Salmon with orange butter sauce and dill couscous",
+  "subtitle": "Crispy skin, an orange and butter sauce, couscous in 5 minutes",
   "time_min": 20,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин",
-    "сезонно"
+    "quick",
+    "protein",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -25,71 +25,76 @@
   },
   "ingredients": [
     {
-      "name": "Филе от сьомга с кожа",
+      "name": "Salmon fillets, skin on",
       "qty": 250,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "сьомга филе",
       "ebag_product_url": null
     },
     {
-      "name": "Кус-кус",
+      "name": "Couscous",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кус-кус",
       "ebag_product_url": null
     },
     {
-      "name": "Портокал",
+      "name": "Orange",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "портокал",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен копър",
+      "name": "Fresh dill",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "копър",
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 20,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пресен лук",
+      "name": "Spring onions",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "пресен лук",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи чайника да заври. Настържи кората на половин портокал и изстискай сока от целия.",
+      "text": "Put the kettle on. Zest half the orange and squeeze the juice from the whole thing.",
       "uses": [
         2
       ]
     },
     {
-      "text": "Изсипи кус-куса в купа, добави кората, щипка сол и 200 мл вряща вода. Покрий с чиния за 5 минути.",
+      "text": "Tip the couscous into a bowl, add the zest, a pinch of salt and 200 ml boiling water. Cover with a plate for 5 minutes.",
       "uses": [
         1,
         2,
@@ -97,7 +102,7 @@
       ]
     },
     {
-      "text": "Подсуши сьомгата с кухненска хартия, посоли и попипери. Сложи я с кожата надолу в загрят тиган със зехтина.",
+      "text": "Pat the salmon dry with kitchen paper and season. Lay it skin-side down in a hot pan with the olive oil.",
       "uses": [
         0,
         5,
@@ -105,20 +110,20 @@
       ]
     },
     {
-      "text": "Печи 5 минути, без да я местиш, докато кожата стане хрупкава. Обърни и дръж още 2 минути.",
+      "text": "Cook for 5 minutes without moving it, until the skin is crisp. Flip and give it 2 more minutes.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Извади рибата. В същия тиган сипи портокаловия сок и маслото и бъркай 1 минута до лъскав сос.",
+      "text": "Lift out the fish. Pour the orange juice and butter into the same pan and stir for 1 minute into a glossy sauce.",
       "uses": [
         2,
         4
       ]
     },
     {
-      "text": "Разрохкай кус-куса с вилица и вмъкни нарязаните копър и пресен лук. Сервирай със сьомгата и соса.",
+      "text": "Fluff up the couscous with a fork and stir in the chopped dill and spring onions. Serve with the salmon and sauce.",
       "uses": [
         1,
         3,
@@ -130,7 +135,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Сьомга на тиган с цитрусов сос"
+    "ref": "Pan-fried salmon with citrus sauce"
   },
   "status": "live",
   "added_by": "claude",

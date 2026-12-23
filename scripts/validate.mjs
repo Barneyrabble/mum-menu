@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Validates data/: recipe + week schemas, id = filename, week → recipe refs,
-// 'бързо' ⇔ time_min ≤ 25, step `uses` in range, image file exists.
+// 'quick' ⇔ time_min ≤ 25, step `uses` in range, non-pantry ingredients have ebag_query, image file exists.
 // Usage: node scripts/validate.mjs   (exit 1 on any error)
 import { existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
@@ -29,8 +29,14 @@ for (const file of listJson(join(DATA, 'recipes'))) {
   if (r.id !== stem(file)) fail(file, 'id', `"${r.id}" must equal filename "${stem(file)}"`);
   if (Array.isArray(r.tags) && typeof r.time_min === 'number') {
     const quick = r.time_min <= 25;
-    if (quick && !r.tags.includes('бързо')) fail(file, 'tags', `time_min ${r.time_min} ≤ 25 so "бързо" is required`);
-    if (!quick && r.tags.includes('бързо')) fail(file, 'tags', `"бързо" requires time_min ≤ 25 (is ${r.time_min})`);
+    if (quick && !r.tags.includes('quick')) fail(file, 'tags', `time_min ${r.time_min} ≤ 25 so "quick" is required`);
+    if (!quick && r.tags.includes('quick')) fail(file, 'tags', `"quick" requires time_min ≤ 25 (is ${r.time_min})`);
+  }
+  if (Array.isArray(r.ingredients)) {
+    r.ingredients.forEach((ing, i) => {
+      if (ing && ing.pantry === false && !(typeof ing.ebag_query === 'string' && ing.ebag_query.trim()))
+        fail(file, `ingredients[${i}].ebag_query`, `required for non-pantry ingredient "${ing.name}"`);
+    });
   }
   if (Array.isArray(r.steps) && Array.isArray(r.ingredients)) {
     r.steps.forEach((s, i) =>

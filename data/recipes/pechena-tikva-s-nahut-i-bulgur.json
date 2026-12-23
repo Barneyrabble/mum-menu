@@ -1,14 +1,14 @@
 {
   "id": "pechena-tikva-s-nahut-i-bulgur",
-  "title": "Печена тиква и нахут с булгур, йогурт с лимон",
-  "subtitle": "Карамелизирана тиква, хрупкав нахут и свеж лимонов йогурт",
+  "title": "Roast squash and chickpeas with bulgur, lemon yoghurt",
+  "subtitle": "Caramelised squash, crispy chickpeas and a zingy lemon yoghurt",
   "time_min": 45,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "фибри",
-    "вегетарианско",
-    "сезонно"
+    "fibre",
+    "vegetarian",
+    "seasonal"
   ],
   "season_months": [
     10,
@@ -25,92 +25,99 @@
   },
   "ingredients": [
     {
-      "name": "Тиква (мускатна)",
+      "name": "Butternut squash",
       "qty": 500,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "тиква",
       "ebag_product_url": null
     },
     {
-      "name": "Нахут (консерва)",
+      "name": "Tinned chickpeas",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "нахут консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Булгур",
+      "name": "Bulgur wheat",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "булгур",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 200,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     },
     {
-      "name": "Червен лук",
+      "name": "Red onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 3,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Кимион",
+      "name": "Ground cumin",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пушен червен пипер",
+      "name": "Smoked paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Загрей фурната на 220°C. Обели тиквата, махни семките и я нарежи на кубчета 2 см.",
+      "text": "Heat the oven to 220°C. Peel the squash, scoop out the seeds and cut it into 2 cm cubes.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Отцеди и подсуши нахута. Разстели го в тава с тиквата и лука, нарязан на резени.",
+      "text": "Drain and pat the chickpeas dry. Spread them in a roasting tin with the squash and the onion, cut into wedges.",
       "uses": [
         1,
         0,
@@ -118,7 +125,7 @@
       ]
     },
     {
-      "text": "Полей с 2 с.л. зехтин, поръси с кимиона, пушения пипер, сол и пипер и разбъркай. Печи 25–30 минути, докато тиквата се карамелизира по краищата.",
+      "text": "Drizzle with 2 tbsp olive oil, sprinkle with the cumin, smoked paprika, salt and pepper and toss. Roast for 25–30 minutes, until the squash caramelises at the edges.",
       "uses": [
         7,
         8,
@@ -127,14 +134,14 @@
       ]
     },
     {
-      "text": "Сложи булгура в тенджера с 300 мл вода и щипка сол. Вари под капак на слаб огън 12 минути, после остави да почине.",
+      "text": "Put the bulgur in a pan with 300 ml water and a pinch of salt. Simmer with a lid on over a low heat for 12 minutes, then let it rest.",
       "uses": [
         2,
         10
       ]
     },
     {
-      "text": "Смеси киселото мляко с настърганата кора и сока на половин лимон и щипка сол.",
+      "text": "Mix the yoghurt with the zest and juice of half the lemon and a pinch of salt.",
       "uses": [
         3,
         4,
@@ -142,7 +149,7 @@
       ]
     },
     {
-      "text": "Разбъркай булгура с нарязания магданоз, останалия зехтин и малко лимонов сок. Сложи отгоре тиквата, нахута и лъжица йогурт.",
+      "text": "Stir the chopped parsley, the rest of the olive oil and a squeeze of lemon through the bulgur. Top with the squash, chickpeas and a spoonful of yoghurt.",
       "uses": [
         2,
         5,
@@ -157,7 +164,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Печена тиква с нахут, средиземноморски стил"
+    "ref": "Roast squash with chickpeas, Mediterranean style"
   },
   "status": "live",
   "added_by": "claude",

@@ -1,14 +1,14 @@
 {
   "id": "svinsko-s-kiselo-zele",
-  "title": "Свинско с кисело зеле, бързо на котлон",
-  "subtitle": "Класиката за час вместо за три, без да палиш фурната",
+  "title": "Pork with sauerkraut, done quickly on the hob",
+  "subtitle": "The classic in an hour instead of three, no oven needed",
   "time_min": 55,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "класика",
-    "протеин",
-    "сезонно"
+    "classic",
+    "protein",
+    "seasonal"
   ],
   "season_months": [
     11,
@@ -24,86 +24,90 @@
   },
   "ingredients": [
     {
-      "name": "Свинска плешка без кост",
+      "name": "Boneless pork shoulder",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "свинска плешка",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело зеле",
+      "name": "Sauerkraut",
       "qty": 600,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело зеле",
       "ebag_product_url": null
     },
     {
-      "name": "Кромид лук",
+      "name": "Brown onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "кромид лук",
       "ebag_product_url": null
     },
     {
-      "name": "Червен пипер (сладък)",
+      "name": "Sweet paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Дафинов лист",
+      "name": "Bay leaf",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Черен пипер",
+      "name": "Black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Хляб",
+      "name": "Bread",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "хляб",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Нарежи месото на кубчета от 2 см. По-малките парчета омекват за половин час. Нарежи лука.",
+      "text": "Cut the pork into 2 cm cubes. Smaller pieces go tender in half an hour. Chop the onion.",
       "uses": [
         0,
         2
       ]
     },
     {
-      "text": "Запържи месото в олиото в дълбок тиган или тенджера на силен огън 6–7 минути, докато хване цвят от всички страни.",
+      "text": "Brown the pork in the oil in a deep frying pan or casserole over a high heat for 6–7 minutes, until coloured all over.",
       "uses": [
         0,
         5
       ]
     },
     {
-      "text": "Добави лука и задушавай 3 минути. Махни за миг от огъня и разбъркай червения пипер, за да не загорчи.",
+      "text": "Add the onion and cook for 3 minutes. Take the pan off the heat for a moment and stir in the paprika so it doesn't turn bitter.",
       "uses": [
         2,
         3
       ]
     },
     {
-      "text": "Нарежи зелето на ивици. Ако е много кисело, го изплакни. Сложи го при месото с дафиновия лист, черния пипер и 200 мл вода.",
+      "text": "Cut the sauerkraut into strips. If it's very sour, rinse it. Add it to the pork with the bay leaf, black pepper and 200 ml water.",
       "uses": [
         1,
         4,
@@ -111,14 +115,14 @@
       ]
     },
     {
-      "text": "Задушавай под капак на слаб огън 35 минути, като бъркаш от време на време, докато месото омекне напълно.",
+      "text": "Simmer with a lid on over a low heat for 35 minutes, stirring now and then, until the pork is completely tender.",
       "uses": [
         0,
         1
       ]
     },
     {
-      "text": "Махни капака за последните 5 минути, за да се сгъсти сосът. Сервирай с пресен хляб.",
+      "text": "Take the lid off for the last 5 minutes to thicken the sauce. Serve with fresh bread.",
       "uses": [
         7
       ]
@@ -127,7 +131,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Свинско с кисело зеле, българска класика (на котлон вместо във фурна)"
+    "ref": "Pork with sauerkraut, a Bulgarian classic (on the hob instead of in the oven)"
   },
   "status": "live",
   "added_by": "claude",

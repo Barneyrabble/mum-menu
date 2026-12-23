@@ -1,14 +1,14 @@
 {
   "id": "koreysko-svinsko-s-gochudzhang",
-  "title": "Корейско свинско с гочуджанг и бърза туршия",
-  "subtitle": "Сладко-люто месо, ориз и хрупкава краставица в оцет",
+  "title": "Korean gochujang pork with quick-pickled cucumber",
+  "subtitle": "Sweet and spicy pork, rice and crunchy vinegar cucumber",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин",
-    "вдъхновение"
+    "quick",
+    "protein",
+    "inspiration"
   ],
   "season_months": [
     11,
@@ -25,113 +25,123 @@
   },
   "ingredients": [
     {
-      "name": "Свинско месо (бут)",
+      "name": "Pork leg",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "свинско бут",
       "ebag_product_url": null
     },
     {
-      "name": "Паста гочуджанг",
+      "name": "Gochujang paste",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "гочуджанг",
       "ebag_product_url": null
     },
     {
-      "name": "Соев сос",
+      "name": "Soy sauce",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "соев сос",
       "ebag_product_url": null
     },
     {
-      "name": "Пресен джинджифил",
+      "name": "Fresh ginger",
       "qty": 15,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "джинджифил",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 2,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Мед",
+      "name": "Honey",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "мед",
       "ebag_product_url": null
     },
     {
-      "name": "Ориз жасмин",
+      "name": "Jasmine rice",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "ориз жасмин",
       "ebag_product_url": null
     },
     {
-      "name": "Краставица",
+      "name": "Cucumber",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "краставица",
       "ebag_product_url": null
     },
     {
-      "name": "Оцет",
+      "name": "Vinegar",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Захар",
+      "name": "Sugar",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пресен лук",
+      "name": "Spring onions",
       "qty": 1,
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "пресен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Сусам",
+      "name": "Sesame seeds",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": false,
+      "ebag_query": "сусам",
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол",
+      "name": "Salt",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Сложи ориза да се вари в 300 мл вода под капак на слаб огън 12 минути.",
+      "text": "Put the rice on in 300 ml water with a lid on, over a low heat, for 12 minutes.",
       "uses": [
         6
       ]
     },
     {
-      "text": "Нарежи краставицата на тънки кръгчета и я залей с оцета, захарта и щипка сол. Това е туршията.",
+      "text": "Thinly slice the cucumber and cover it with the vinegar, sugar and a pinch of salt. That's your pickle.",
       "uses": [
         7,
         8,
@@ -140,7 +150,7 @@
       ]
     },
     {
-      "text": "Разбъркай гочуджанга, соевия сос, меда, настъргания джинджифил и пресования чесън в купичка.",
+      "text": "Mix the gochujang, soy sauce, honey, grated ginger and crushed garlic in a small bowl.",
       "uses": [
         1,
         2,
@@ -150,21 +160,21 @@
       ]
     },
     {
-      "text": "Нарежи месото на много тънки ленти. Запържи го в олиото на много силен огън 4–5 минути, докато хване загар.",
+      "text": "Slice the pork into very thin strips. Fry in the oil over a very high heat for 4–5 minutes until browned.",
       "uses": [
         0,
         12
       ]
     },
     {
-      "text": "Добави соса и бъркай 1–2 минути, докато залепне по месото.",
+      "text": "Add the sauce and stir for 1–2 minutes until it clings to the pork.",
       "uses": [
         0,
         1
       ]
     },
     {
-      "text": "Сервирай месото върху ориза с отцедената краставица, нарязания пресен лук и сусама.",
+      "text": "Serve the pork on the rice with the drained cucumber, sliced spring onions and sesame seeds.",
       "uses": [
         0,
         6,
@@ -177,7 +187,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Корейско свинско с гочуджанг (джеюк бокъм)"
+    "ref": "Korean gochujang pork (jeyuk bokkeum)"
   },
   "status": "live",
   "added_by": "claude",

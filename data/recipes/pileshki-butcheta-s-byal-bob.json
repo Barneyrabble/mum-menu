@@ -1,13 +1,13 @@
 {
   "id": "pileshki-butcheta-s-byal-bob",
-  "title": "Пилешки бутчета с бял боб и розмарин в тава",
-  "subtitle": "Хрупкава кожа, печен чесън и боб, попил соковете",
+  "title": "Chicken thigh traybake with white beans and rosemary",
+  "subtitle": "Crispy skin, roasted garlic and beans that soak up the juices",
   "time_min": 50,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "протеин",
-    "фибри"
+    "protein",
+    "fibre"
   ],
   "season_months": [
     11,
@@ -24,86 +24,93 @@
   },
   "ingredients": [
     {
-      "name": "Пилешки горни бутчета",
+      "name": "Chicken thighs, bone in",
       "qty": 4,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "пилешки бутчета",
       "ebag_product_url": null
     },
     {
-      "name": "Бял боб (консерва)",
+      "name": "Tinned white beans",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "бял боб консерва",
       "ebag_product_url": null
     },
     {
-      "name": "Чери домати",
+      "name": "Cherry tomatoes",
       "qty": 250,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "чери домати",
       "ebag_product_url": null
     },
     {
-      "name": "Червен лук",
+      "name": "Red onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 4,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Розмарин (сух)",
+      "name": "Dried rosemary",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Лимон",
+      "name": "Lemon",
       "qty": "1/2",
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лимон",
       "ebag_product_url": null
     },
     {
-      "name": "Зехтин",
+      "name": "Olive oil",
       "qty": 2,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пушен червен пипер",
+      "name": "Smoked paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пресен магданоз",
+      "name": "Fresh parsley",
       "qty": "1/2",
-      "unit": "връзка",
+      "unit": "bunch",
       "pantry": false,
+      "ebag_query": "магданоз",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Загрей фурната на 220°C. Подсуши бутчетата и ги натрий със зехтина, пушения пипер, розмарина, сол и пипер.",
+      "text": "Heat the oven to 220°C. Pat the chicken dry and rub it with the olive oil, smoked paprika, rosemary, salt and pepper.",
       "uses": [
         0,
         7,
@@ -113,7 +120,7 @@
       ]
     },
     {
-      "text": "Нарежи лука на резени. Сложи го в тава с бутчетата с кожата нагоре и целите необелени скилидки чесън. Печи 25 минути.",
+      "text": "Cut the onion into wedges. Put it in a roasting tin with the chicken, skin-side up, and the whole unpeeled garlic cloves. Roast for 25 minutes.",
       "uses": [
         3,
         0,
@@ -121,7 +128,7 @@
       ]
     },
     {
-      "text": "Отцеди боба. Разбъркай го с доматите около пилето и печи още 15 минути, докато кожата стане хрупкава и доматите се спукат.",
+      "text": "Drain the beans. Stir them and the tomatoes around the chicken and roast for 15 more minutes, until the skin is crisp and the tomatoes burst.",
       "uses": [
         1,
         2,
@@ -129,7 +136,7 @@
       ]
     },
     {
-      "text": "Изстискай лимона над тавата, обели печения чесън, намачкай го с вилица в соса и поръси с нарязан магданоз.",
+      "text": "Squeeze the lemon over the tin, peel the roasted garlic, mash it into the juices with a fork and scatter with chopped parsley.",
       "uses": [
         6,
         4,
@@ -140,7 +147,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Пиле с бял боб в една тава, тоскански стил"
+    "ref": "One-tray chicken with white beans, Tuscan style"
   },
   "status": "live",
   "added_by": "claude",

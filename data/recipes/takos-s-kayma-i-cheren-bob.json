@@ -1,14 +1,14 @@
 {
   "id": "takos-s-kayma-i-cheren-bob",
-  "title": "Такос с кайма и черен боб, бърза салса с лайм",
-  "subtitle": "Пикантна кайма, свежа салса и лъжица кисело мляко",
+  "title": "Beef and black bean tacos with quick lime salsa",
+  "subtitle": "Spiced mince, fresh salsa and a spoonful of yoghurt",
   "time_min": 25,
-  "difficulty": "лесна",
+  "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин",
-    "вдъхновение"
+    "quick",
+    "protein",
+    "inspiration"
   ],
   "season_months": [
     11,
@@ -25,93 +25,101 @@
   },
   "ingredients": [
     {
-      "name": "Телешка кайма",
+      "name": "Beef mince",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "телешка кайма",
       "ebag_product_url": null
     },
     {
-      "name": "Черен боб (консерва)",
+      "name": "Tinned black beans",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "черен боб",
       "ebag_product_url": null
     },
     {
-      "name": "Пшенични тортили",
+      "name": "Wheat tortillas",
       "qty": 6,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "тортили",
       "ebag_product_url": null
     },
     {
-      "name": "Домати",
+      "name": "Tomatoes",
       "qty": 2,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "домати",
       "ebag_product_url": null
     },
     {
-      "name": "Червен лук",
+      "name": "Red onion",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "червен лук",
       "ebag_product_url": null
     },
     {
-      "name": "Лайм",
+      "name": "Lime",
       "qty": 1,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "лайм",
       "ebag_product_url": null
     },
     {
-      "name": "Кимион",
+      "name": "Ground cumin",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Пушен червен пипер",
+      "name": "Smoked paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 150,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Олио",
+      "name": "Sunflower oil",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Сол и черен пипер",
+      "name": "Salt and black pepper",
       "qty": null,
-      "unit": "на вкус",
+      "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Кашкавал",
+      "name": "Kashkaval cheese",
       "qty": 60,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Нарежи доматите и половината лук ситно и ги смеси със сока на половин лайм и щипка сол. Това е салсата.",
+      "text": "Finely chop the tomatoes and half the onion and mix with the juice of half the lime and a pinch of salt. That's your salsa.",
       "uses": [
         3,
         4,
@@ -120,14 +128,14 @@
       ]
     },
     {
-      "text": "Запържи каймата в олиото на силен огън 5–6 минути, като я разбиваш с лъжица, докато се разпадне и хване цвят.",
+      "text": "Fry the mince in the oil over a high heat for 5–6 minutes, breaking it up with a spoon, until browned.",
       "uses": [
         0,
         9
       ]
     },
     {
-      "text": "Добави останалия лук, нарязан ситно, кимиона и пушения пипер. Бъркай 1 минута.",
+      "text": "Add the rest of the onion, finely chopped, plus the cumin and smoked paprika. Stir for 1 minute.",
       "uses": [
         4,
         6,
@@ -135,20 +143,20 @@
       ]
     },
     {
-      "text": "Отцеди боба, добави го с 4 с.л. вода и го намачкай леко в тигана. Вари 3 минути, посоли и попипери.",
+      "text": "Drain the beans, add them with 4 tbsp water and lightly mash them in the pan. Cook for 3 minutes and season.",
       "uses": [
         1,
         10
       ]
     },
     {
-      "text": "Затопли тортилите на сух тиган по 20 секунди от страна.",
+      "text": "Warm the tortillas in a dry pan for 20 seconds a side.",
       "uses": [
         2
       ]
     },
     {
-      "text": "Напълни тортилите с каймата, салсата, настъргания кашкавал и лъжица кисело мляко. Изстискай още лайм отгоре.",
+      "text": "Fill the tortillas with the mince, salsa, grated cheese and a spoonful of yoghurt. Squeeze over more lime.",
       "uses": [
         2,
         0,
@@ -162,7 +170,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Мексикански такос с кайма и боб"
+    "ref": "Mexican beef and bean tacos"
   },
   "status": "live",
   "added_by": "claude",

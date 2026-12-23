@@ -4,6 +4,7 @@
 (сол, пипер, олио, зехтин, масло, брашно, захар, оцет и сухи подправки ги няма). Количеството е
 ориентировъчната опаковка, която да търсиш. След това постави линка в `data/ebag_lists.csv`.
 
+**Cold beetroot soup with yoghurt and dill**
 ## Студена супа от цвекло с кисело мляко и копър
 `demo-studena-supa-ot-tsveklo` · вече има списък (демо, на eBag): https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm
 
@@ -14,6 +15,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Орехови ядки ~100 г пакет
 
+**Lemon and garlic chicken with parsley rice**
 ## Пилешко с лимон и чесън, ориз с магданоз
 `pileshko-s-limon-i-oriz`
 
@@ -23,6 +25,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Пресен магданоз ~1 връзка
 
+**Turkey meatballs with tzatziki and warm flatbread**
 ## Кюфтенца от пуешко с джаджик и топла питка
 `kyufteta-ot-pueshko-s-dzhadzhik`
 
@@ -34,6 +37,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Питки ~пакет питки (4–6 бр.)
 
+**Salmon with orange butter sauce and dill couscous**
 ## Сьомга с портокалов сос, кус-кус с копър
 `syomga-s-portokal-i-kuskus`
 
@@ -43,6 +47,7 @@
 - [ ] Пресен копър ~1 връзка
 - [ ] Пресен лук ~1 връзка
 
+**Panagyurishte eggs with garlic yoghurt and paprika**
 ## Яйца по панагюрски с чеснов йогурт и паприка
 `yaytsa-po-panagyurski`
 
@@ -52,6 +57,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Хляб (филии) ~1 хляб (за 4 филии)
 
+**Leek and mushroom pasta in a creamy cheese sauce**
 ## Паста с праз и печурки в крем от сирене
 `pasta-s-praz-i-pechurki`
 
@@ -63,6 +69,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Лимон ~1 бр.
 
+**Pork medallions with apple and mustard, crunchy slaw**
 ## Свинско филе с ябълки и горчица, салата от зеле
 `svinsko-s-yabalki-i-gorchitsa`
 
@@ -73,6 +80,7 @@
 - [ ] Бяло зеле ~1 малка глава
 - [ ] Морков ~1 кг плик
 
+**Carrot and ginger soup with toasted pumpkin seeds**
 ## Крем супа от моркови и джинджифил, тиквени семки
 `krem-supa-ot-morkovi-s-dzhindzhifil`
 
@@ -84,6 +92,7 @@
 - [ ] Готварска сметана ~200 мл кутия
 - [ ] Тиквени семки, белени ~100 г пакет
 
+**Roast squash and chickpeas with bulgur, lemon yoghurt**
 ## Печена тиква и нахут с булгур, йогурт с лимон
 `pechena-tikva-s-nahut-i-bulgur`
 
@@ -95,6 +104,7 @@
 - [ ] Пресен магданоз ~1 връзка
 - [ ] Червен лук ~1 бр.
 
+**Winter minestrone with white beans and garlic bread**
 ## Зимно минестроне с бял боб и чеснов хляб
 `minestrone-s-byal-bob-i-zele`
 
@@ -108,6 +118,7 @@
 - [ ] Чесън ~1 глава
 - [ ] Багета ~1 бр.
 
+**Einkorn mushroom risotto with cheese and parsley**
 ## Лимец с гъби като ризото, кашкавал и магданоз
 `limets-s-gabi`
 
@@ -119,6 +130,7 @@
 - [ ] Кашкавал ~200–400 г пакет
 - [ ] Пресен магданоз ~1 връзка
 
+**Chicken thigh traybake with white beans and rosemary**
 ## Пилешки бутчета с бял боб и розмарин в тава
 `pileshki-butcheta-s-byal-bob`
 
@@ -130,6 +142,7 @@
 - [ ] Лимон ~1 бр.
 - [ ] Пресен магданоз ~1 връзка
 
+**Pork with sauerkraut, done quickly on the hob**
 ## Свинско с кисело зеле, бързо на котлон
 `svinsko-s-kiselo-zele`
 
@@ -138,6 +151,7 @@
 - [ ] Кромид лук ~1 кг плик
 - [ ] Хляб ~1 хляб
 
+**Leeks with rice and olives, finished with lemon**
 ## Праз с ориз и маслини, с лимонова свежест
 `praz-s-oriz-i-maslini`
 
@@ -148,6 +162,7 @@
 - [ ] Лимон ~1 бр.
 - [ ] Кисело мляко ~400 г кофичка
 
+**Bulgarian bean soup in 30 minutes, with mint**
 ## Боб чорба за 30 минути, с джоджен и чубрица
 `bob-chorba-s-dzhodzhen`
 
@@ -157,6 +172,7 @@
 - [ ] Доматено пюре ~малък буркан
 - [ ] Пресен магданоз ~1 връзка
 
+**Korean gochujang pork with quick-pickled cucumber**
 ## Корейско свинско с гочуджанг и бърза туршия
 `koreysko-svinsko-s-gochudzhang`
 
@@ -171,6 +187,7 @@
 - [ ] Пресен лук ~1 връзка
 - [ ] Сусам ~100 г пакет
 
+**Thai red prawn curry with sweet potato**
 ## Червено тайландско къри със скариди и сладък картоф
 `cherveno-kari-sas-skaridi`
 
@@ -183,6 +200,7 @@
 - [ ] Лайм ~1 бр.
 - [ ] Пресен лук ~1 връзка
 
+**Beef and black bean tacos with quick lime salsa**
 ## Такос с кайма и черен боб, бърза салса с лайм
 `takos-s-kayma-i-cheren-bob`
 
@@ -195,6 +213,7 @@
 - [ ] Кисело мляко ~400 г кофичка
 - [ ] Кашкавал ~200–400 г пакет
 
+**Chicken shawarma traybake with garlic sauce**
 ## Пилешка шаурма в тава с чеснов сос и питка
 `shaurma-ot-pile-v-tava`
 
@@ -207,6 +226,7 @@
 - [ ] Питки ~пакет питки (4–6 бр.)
 - [ ] Краставица ~1 бр.
 
+**Red lentil dal with spinach and garlic butter**
 ## Дал от червена леща със спанак и чесново масло
 `dal-ot-chervena-leshta`
 

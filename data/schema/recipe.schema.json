@@ -7,15 +7,15 @@
   "additionalProperties": false,
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Transliterated kebab-case; equals filename stem" },
-    "title": { "type": "string", "minLength": 3, "maxLength": 60, "description": "Bulgarian" },
+    "title": { "type": "string", "minLength": 3, "maxLength": 60, "description": "English" },
     "subtitle": { "type": "string", "maxLength": 90 },
     "time_min": { "type": "integer", "minimum": 5, "maximum": 240, "description": "Total hands-on + cooking time" },
-    "difficulty": { "enum": ["лесна", "средна", "трудна"] },
+    "difficulty": { "enum": ["easy", "medium", "hard"] },
     "servings": { "const": 2 },
     "tags": {
       "type": "array", "uniqueItems": true,
-      "items": { "enum": ["бързо", "протеин", "фибри", "сезонно", "вегетарианско", "вдъхновение", "класика"] },
-      "description": "'бързо' iff time_min <= 25"
+      "items": { "enum": ["quick", "protein", "fibre", "seasonal", "vegetarian", "inspiration", "classic"] },
+      "description": "'quick' iff time_min <= 25"
     },
     "season_months": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 12 }, "uniqueItems": true },
     "image": {
@@ -36,10 +36,11 @@
         "required": ["name", "qty", "unit", "pantry"],
         "additionalProperties": false,
         "properties": {
-          "name": { "type": "string" },
-          "qty": { "type": ["number", "string", "null"], "description": "Number, or string like '1/2'; null for 'на вкус'" },
-          "unit": { "enum": ["г", "кг", "мл", "л", "ч.л.", "с.л.", "ч.ч.", "бр.", "скилидка", "щипка", "връзка", "на вкус"] },
+          "name": { "type": "string", "description": "English" },
+          "qty": { "type": ["number", "string", "null"], "description": "Number, or string like '1/2'; null for 'to taste'" },
+          "unit": { "enum": ["g", "kg", "ml", "l", "tsp", "tbsp", "cup", "pc", "clove", "pinch", "bunch", "to taste"] },
           "pantry": { "type": "boolean" },
+          "ebag_query": { "type": "string", "minLength": 2, "description": "Short Bulgarian eBag search term, e.g. \"кисело мляко\"; required when pantry is false" },
           "ebag_product_url": { "type": ["string", "null"], "pattern": "^https://(www\\.)?ebag\\.bg/[a-z0-9-]+/[0-9]+$" }
         }
       }

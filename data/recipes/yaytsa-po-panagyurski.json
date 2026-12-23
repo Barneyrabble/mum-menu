@@ -1,15 +1,15 @@
 {
   "id": "yaytsa-po-panagyurski",
-  "title": "Яйца по панагюрски с чеснов йогурт и паприка",
-  "subtitle": "Поширани яйца върху кисело мляко със сирене, червено масло отгоре",
+  "title": "Panagyurishte eggs with garlic yoghurt and paprika",
+  "subtitle": "Poached eggs on yoghurt with white cheese and a red butter drizzle",
   "time_min": 15,
-  "difficulty": "средна",
+  "difficulty": "medium",
   "servings": 2,
   "tags": [
-    "бързо",
-    "протеин",
-    "вегетарианско",
-    "класика"
+    "quick",
+    "protein",
+    "vegetarian",
+    "classic"
   ],
   "season_months": [
     11,
@@ -26,65 +26,70 @@
   },
   "ingredients": [
     {
-      "name": "Яйца",
+      "name": "Eggs",
       "qty": 4,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "яйца",
       "ebag_product_url": null
     },
     {
-      "name": "Кисело мляко",
+      "name": "Bulgarian yoghurt",
       "qty": 400,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "кисело мляко",
       "ebag_product_url": null
     },
     {
-      "name": "Краве сирене",
+      "name": "Bulgarian white cheese",
       "qty": 100,
-      "unit": "г",
+      "unit": "g",
       "pantry": false,
+      "ebag_query": "краве сирене",
       "ebag_product_url": null
     },
     {
-      "name": "Чесън",
+      "name": "Garlic",
       "qty": 1,
-      "unit": "скилидка",
+      "unit": "clove",
       "pantry": false,
+      "ebag_query": "чесън",
       "ebag_product_url": null
     },
     {
-      "name": "Масло",
+      "name": "Butter",
       "qty": 30,
-      "unit": "г",
+      "unit": "g",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Червен пипер (сладък)",
+      "name": "Sweet paprika",
       "qty": 1,
-      "unit": "ч.л.",
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Оцет",
+      "name": "Vinegar",
       "qty": 1,
-      "unit": "с.л.",
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
     {
-      "name": "Хляб (филии)",
+      "name": "Bread (slices)",
       "qty": 4,
-      "unit": "бр.",
+      "unit": "pc",
       "pantry": false,
+      "ebag_query": "хляб",
       "ebag_product_url": null
     }
   ],
   "steps": [
     {
-      "text": "Смеси киселото мляко с натрошеното сирене и пресования чесън. Остави го на стайна температура, докато работиш.",
+      "text": "Mix the yoghurt with the crumbled cheese and crushed garlic. Leave it at room temperature while you work.",
       "uses": [
         1,
         2,
@@ -92,33 +97,33 @@
       ]
     },
     {
-      "text": "Кипни широка тенджера вода с оцета, после намали огъня, докато едва ври.",
+      "text": "Bring a wide pan of water to the boil with the vinegar, then turn the heat down until it barely simmers.",
       "uses": [
         6
       ]
     },
     {
-      "text": "Счупи всяко яйце в чашка. Завърти водата с лъжица и пускай яйцата едно по едно. Вари 3 минути за течен жълтък.",
+      "text": "Crack each egg into a cup. Swirl the water with a spoon and slide the eggs in one by one. Poach for 3 minutes for runny yolks.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Извади яйцата с решетъчна лъжица и ги подсуши върху кухненска хартия. Междувременно препечи хляба.",
+      "text": "Lift the eggs out with a slotted spoon and drain on kitchen paper. Meanwhile, toast the bread.",
       "uses": [
         0,
         7
       ]
     },
     {
-      "text": "Разтопи маслото в малък тиган, махни от огъня и разбъркай червения пипер вътре. Не го пържи, за да не загорчи.",
+      "text": "Melt the butter in a small pan, take it off the heat and stir in the paprika. Don't fry it or it turns bitter.",
       "uses": [
         4,
         5
       ]
     },
     {
-      "text": "Разпредели млякото в две дълбоки чинии, сложи по 2 яйца и полей с червеното масло. Топвай с хляба.",
+      "text": "Spread the yoghurt across two shallow bowls, add 2 eggs each and drizzle with the red butter. Dunk the toast.",
       "uses": [
         1,
         0,
@@ -130,7 +135,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Яйца по панагюрски, българска класика"
+    "ref": "Eggs Panagyurishte style, a Bulgarian classic"
   },
   "status": "live",
   "added_by": "claude",
