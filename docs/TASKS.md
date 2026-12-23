@@ -53,8 +53,8 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   ≤ 300 KB), credit/licence/source filled. No match → placeholder. **AC:** zero unlicensed images.
 
 ## Q: QA (`qa`)
-- [ ] **Q1** Full walkthrough per `.claude/agents/qa.md` → `docs/qa-report.md` + screenshots.
-- [ ] **Q2** Re-run after fixes. **AC:** zero blockers, zero should-fix on the core loop.
+- [x] **Q1** Full walkthrough per `.claude/agents/qa.md` → `docs/qa-report.md` + screenshots.
+- [x] **Q2** Re-run after fixes. **AC:** zero blockers, zero should-fix on the core loop.
 
 ## H: Ryan
 - [ ] **H2** Make a public eBag list per recipe from `docs/ebag-list-checklist.md` → paste into
