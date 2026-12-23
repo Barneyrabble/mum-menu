@@ -60,7 +60,7 @@
     "nutrition_estimate": {
       "type": "object",
       "additionalProperties": false,
-      "properties": { "kcal": { "type": "number" }, "protein_g": { "type": "number" }, "fiber_g": { "type": "number" } },
+      "properties": { "kcal": { "type": "number" }, "protein_g": { "type": "number" }, "carbs_g": { "type": "number" }, "fat_g": { "type": "number" }, "fiber_g": { "type": "number" } },
       "description": "Per serving, rough estimate; optional"
     },
     "source": {

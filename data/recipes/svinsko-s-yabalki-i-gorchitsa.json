@@ -159,5 +159,12 @@
   },
   "status": "live",
   "added_by": "claude",
-  "created": "2026-12-23"
+  "created": "2026-12-23",
+  "nutrition_estimate": {
+    "kcal": 600,
+    "protein_g": 45,
+    "carbs_g": 41,
+    "fat_g": 30,
+    "fiber_g": 10
+  }
 }
