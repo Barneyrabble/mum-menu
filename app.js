@@ -233,7 +233,8 @@ async function renderOrder() {
   if (route.name !== 'order') return;
   const done = store.ordered();
   const withList = rs.filter((r) => r.ebag_list_url);
-  const allDone = withList.length > 0 && withList.every((r) => done.includes(r.id));
+  // A row without a list can't be bought yet, so it keeps the week from being "done".
+  const allDone = withList.length > 0 && withList.length === rs.length && withList.every((r) => done.includes(r.id));
   const rows = rs
     .map((r, n) => {
       const c = card(r);
@@ -404,7 +405,7 @@ function sheetHTML(r) {
       }</p>`
     : '';
   return `<div class="sheet-scroll">
-    <div class="hero"><img src="${esc(c.img)}" alt=""></div>
+    <div class="hero">${c.img === PLACEHOLDER ? '' : `<img class="hero-bg" src="${esc(c.img)}" alt="">`}<img class="hero-img" src="${esc(c.img)}" alt=""></div>
     <button class="chip chip-l" type="button" data-close aria-label="${esc(S.close)}">${icon.close}</button>
     <button class="chip chip-r${fav ? ' on' : ''}" type="button" data-fav="${esc(r.id)}" aria-pressed="${fav}" aria-label="${esc(fav ? S.favRemove : S.favAdd)}">${icon.heart}</button>
     <div class="sheet-body">

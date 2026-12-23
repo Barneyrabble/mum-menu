@@ -1,9 +1,11 @@
 // Offline support. Shell: precached, served from cache and refreshed in the
-// background. data/: network first, cache fallback. images/: cache first.
-const VERSION = 'v1';
+// background. data/: network first, cache fallback. images/: stale-while-revalidate.
+// Bump VERSION to drop every old cache (shell, data and images) on activate.
+const VERSION = 'v2';
 const SHELL = `kg-shell-${VERSION}`;
-const DATA = 'kg-data';
-const IMG = 'kg-img';
+const DATA = `kg-data-${VERSION}`;
+const IMG = `kg-img-${VERSION}`;
+const CURRENT = [SHELL, DATA, IMG];
 const SHELL_FILES = [
   './',
   'index.html',
@@ -27,7 +29,7 @@ self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('kg-shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('kg-') && !CURRENT.includes(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -45,13 +47,21 @@ async function networkFirst(req) {
   }
 }
 
-async function cacheFirst(req) {
+/** Serve the cached photo at once, refresh it in the background (replaced photos update next time). */
+async function staleWhileRevalidate(req, event) {
   const cache = await caches.open(IMG);
   const hit = await cache.match(req);
-  if (hit) return hit;
-  const res = await fetch(req);
-  if (res.ok) cache.put(req, res.clone());
-  return res;
+  const refresh = fetch(req)
+    .then((res) => {
+      if (res.ok) cache.put(req, res.clone());
+      return res;
+    })
+    .catch(() => null);
+  if (hit) {
+    event.waitUntil(refresh);
+    return hit;
+  }
+  return (await refresh) || Response.error();
 }
 
 async function shell(req, event) {
@@ -78,6 +88,6 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin) return;
   const path = url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (path.startsWith('data/')) e.respondWith(networkFirst(req));
-  else if (path.startsWith('images/')) e.respondWith(cacheFirst(req));
+  else if (path.startsWith('images/')) e.respondWith(staleWhileRevalidate(req, e));
   else e.respondWith(shell(req, e));
 });
