@@ -26,8 +26,8 @@ Context: read CLAUDE.md and docs/SPEC.md §5, §7, §8 in this repo first.
      within 6 weeks.
    - Aim for ~8–12 new recipes per month in total, "neighbours" of favourites (same cuisine
      or main ingredient, different dish) plus some genuinely new directions.
-3. **Write recipes** following `.claude/agents/recipe-curator.md` rules. Delegate images
-   to the `image-sourcer` agent.
+3. **Write recipes** following `.claude/agents/curator.md` rules. Delegate images
+   to the `photos` agent.
 4. **Validate**: `node scripts/validate.mjs && node scripts/build-index.mjs`.
 5. **Checklist for Ryan**: regenerate `docs/ebag-list-checklist.md` (new recipes needing lists) and
    append a "Check these lists still work" section with every live list used in the next 4 weeks.
