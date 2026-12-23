@@ -24,6 +24,8 @@ screen needs explaining, it's wrong. Bulgarian UI and content only.
 ## Hard constraints
 - Static site on GitHub Pages. Vanilla HTML/CSS/JS, ES modules. **No build step, no
   framework, no runtime deps.** `scripts/*.mjs` are dev-only, Node ≥ 20, zero deps.
+- Served at `https://barneyrabble.github.io/mum-menu/` (a sub-path). **All URLs relative**
+  (`data/...`, `./sw.js`); manifest `start_url` and `scope` = `"./"`. Never a leading `/`.
 - Content = JSON in `data/`, validated by `data/schema/`. Changing the menu = editing JSON only.
 - Picks, ticks, favourites → `localStorage` (home-screen web apps keep it; it's isolated from Safari).
 - eBag integration = **plain links only** (public lists `https://ebag.bg/lists/public/<token>`,
