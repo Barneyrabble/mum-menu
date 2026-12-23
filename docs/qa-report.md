@@ -1,91 +1,86 @@
-# QA report Q3: zero-tech walk of pick → shopping list → eBag → cook
+# QA report Q4: re-QA on the live GitHub Pages deploy
 
 Persona: a 60-year-old with no technical experience, on an iPad, who has never seen the app.
-Run: 2026-12-23, `python3 -m http.server 8704`, Playwright 1.66.1 WebKit, `hasTouch`, 1024×1366 and
-1366×1024. All `https://ebag.bg/**` requests were aborted, so eBag was never contacted; popups and their URLs were captured.
-Picks: `demo-studena-supa-ot-tsveklo` (real eBag list) plus `pileshko-s-limon-i-oriz` and
-`kyufteta-ot-pueshko-s-dzhadzhik` (no list).
+Run: 2026-12-23 against **https://barneyrabble.github.io/mum-menu/** (live `app.js`/`strings.js` match
+commit 75e2a3c; SW `v5`). Playwright 1.66.1 WebKit, `hasTouch`, 1024×1366 and 1366×1024.
+All `https://ebag.bg/**` requests were aborted, so eBag was never contacted; every popup URL was captured.
+Picks: `demo-studena-supa-ot-tsveklo` (real eBag list), `pileshko-s-limon-i-oriz`, `kyufteta-ot-pueshko-s-dzhadzhik`.
 
-**What passed**
-- Home: the "Tap ＋ on the dinners you'd like this week." hint and the ＋ buttons make the first step clear. The box bar reads "3 recipes · Shopping list →" and opens `#/order`.
-- List card: "Open on eBag →" opened exactly `https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm` (`target=_blank`) and the card ticked itself. Progress went 0 → 1 of 11.
-- Item rows: all 10 opened `https://ebag.bg/search/?products%5Bquery%5D=…`. Each decoded term matched the ingredient's `ebag_query` (пилешко филе, ориз басмати, лимон, чесън, магданоз, пуешка кайма, червен лук, кисело мляко, краставица, питки). Each row ticked and progress counted up to 11 of 11. Untick and retick work.
-- Done state shows. Ticks survive a reload. "Start a new week" empties the box, hides the bar and returns home.
-- Cook mode: "Let's cook!" leads through 6 steps to "Enjoy your meal!". ✕ returns to the sheet. ✕ on the sheet, browser back and Esc all close it.
-- Persistence and offline: the box survives a reload. With the SW active, an offline reload shows all 15 cards with photos, and the offline list works.
-- Stale-cache healing, tested on a copy served on :8705:
-  - A shell-only edit appeared after 1 reload.
-  - Bumping `sw.js` from v4 to v5 (plus a string and CSS edit) showed the new version after 1 reload, through the automatic `controllerchange` reload. Caches became `kg-*-v5` only, and the new version also showed offline and in a new tab.
-- Console errors: none. No other external requests. No page overflow, no truncated titles, no text under 14px.
-- Language: no Cyrillic in the UI except the deliberate `Купи всички` hint.
+## Sub-path check (/mum-menu/)
+- Every request got a status below 400: shell, data, images, icons and manifest, in both sizes. Nothing was requested outside `/mum-menu/`, and nothing went to a third-party origin other than eBag (blocked).
+- SW scope: `https://barneyrabble.github.io/mum-menu/`; script: `…/mum-menu/sw.js`.
+- Manifest: `start_url` and `scope` both resolve to `…/mum-menu/`. Icons 192 and 512, `icon-180.png` and `icon.svg` all return 200.
+- Caches after a warm load: `kg-shell-v5` (13), `kg-data-v5` (16), `kg-img-v5` (14). No v4 caches are left.
 
-**Not testable here:** swipe-down to close the sheet. WebKit in Playwright has no `Touch` constructor, so it needs a check on the iPad.
+## Q3 items re-verified
+| Q3 item | Q4 result |
+|---|---|
+| B1: circles reach "All done" without eBag | **Fixed.** An unticked row circle sits inside the link: tapping it opened the right eBag search and ticked the row (5/5 rows tapped by circle). A ticked circle only undoes the tick and opens nothing (0 eBag requests). |
+| S2: iPad app hand-off unverified | Still open (Ryan/H4, below). |
+| S3: done banner had no button | **Fixed.** "Go to my eBag basket →" opens `https://ebag.bg/cart/`. |
+| S4: "Start a new week" wiped everything at once | **Fixed.** A quiet text button, shown only when done. First tap → "Tap again to clear your list"; it resets after 4 s; the second tap clears and goes home. |
+| S5: "✓ Added" shown too early | **Fixed.** Now "✓ Done". |
+| S6: hint too small | **Fixed.** 16px, ink colour, bold label. |
+| S7: Bulgarian-style letter shapes | **Fixed.** The label is inside `<span lang="ru">` and renders "Купи всички" in standard letter shapes (`qa-shots/q4-hint-crop.jpg`). |
+| S8: 10 eBag searches for recipes without lists | Still open (Ryan/H2, below). |
+| S9: ingredient links on the sheet | **Fixed.** Ingredients are plain text; the sheet has 0 eBag links. |
+| S10: placeholder photos | Accepted. 2 remain on this week's menu (kyufteta, praz-s-oriz). |
+| N11–N14 | Still open (below). |
+
+## Cold loop (both sizes, live)
+1. Home: the hint "Tap ＋ on the dinners you'd like this week." is shown. 3 picks → the bar reads "3 recipes · Shopping list →" and opens the list.
+2. List card: "Open on eBag →" opened `https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm`. The card shows "✓ Done" and progress reads 1 of 11.
+3. Rows: 10 of 10 opened `https://ebag.bg/search/?products%5Bquery%5D=…`. Each decoded term equalled the ingredient's `ebag_query` (пилешко филе, ориз басмати, лимон, чесън, магданоз, пуешка кайма, червен лук, кисело мляко, краставица, питки). Each ticked and progress climbed to 11 of 11. Undo, then re-open, re-ticks.
+4. Done state appears. The basket link opens `https://ebag.bg/cart/`. A reload keeps the done state. The two-tap clear works.
+5. Cook: "Let's cook!" leads through 6 steps to "Enjoy your meal!". ✕ returns to the sheet. ✕, browser back and Esc close the sheet.
+6. Reload keeps the 3 picks. Offline reload shows all 15 cards with 0 broken images, plus the shopping list (1 card, 10 rows) and cook mode.
+- Console errors: 0. Tap targets under 44px: none in the flow (only the photo-credit link). No page overflow. The only Cyrillic is the `lang="ru"` hint.
+
+Not testable here:
+- Swipe-down to close the sheet: WebKit in Playwright has no `Touch` constructor.
+- A live v4→v5 cache upgrade. Q3 proved this on a local copy (1 reload, automatic).
 
 ## Blockers
-
-1. **The tick circles look like a checklist. Tapping them gives "All done!" without ever opening eBag.**
-   - Repro: pick 3 dinners → Shopping list → tap the 11 circles. Result: "All done! 🎉 Now open the eBag app and check out", 0 eBag requests, empty basket.
-   - Why it blocks: a first-time user's instinct on a list of circles is to tick them.
-   - Suggested fix: make the circle open eBag like the rest of the row. Undo only on an already-ticked circle.
-   - Shot: `qa-shots/q3-13-circles-only-done-1024x1366.jpg`. Owner: **builder**.
+None.
 
 ## Should-fix
 
-2. **The hand-off to the eBag app on a real iPad is unverified (SPEC H4).**
-   - Repro: from the home-screen web app, tap "Open on eBag →".
-   - Risk: it may open an in-app Safari sheet where she isn't logged in, instead of the eBag app. Playwright can't check this, and Ryan's brief ("actually route to eBag") depends on it.
-   - Shot: `qa-shots/q3-03-list-1024x1366.jpg`. Owner: **builder** (verify on device with Ryan).
-3. **The done banner says "Now open the eBag app and check out" but has no button.**
-   - Repro: tick everything.
-   - Problem: at the moment that matters most, the only eBag mention on screen can't be tapped.
-   - Suggested fix: add an "Open eBag" button to the banner.
-   - Shot: `qa-shots/q3-06-done-1024x1366.jpg`. Owner: **builder**.
-4. **"Start a new week" sits in the done banner and wipes everything at once.**
-   - Repro: finish the list → tap "Start a new week". The box and all ticks are cleared with no confirmation, while she still has these dinners to cook this week.
-   - Suggested fix: move it out of the banner or ask "Are you sure?".
-   - Shot: `qa-shots/q3-06-done-1024x1366.jpg`. Owner: **builder**.
-5. **"✓ Added" appears before anything has been added.**
-   - Repro: tap "Open on eBag →". After 300 ms the card says "✓ Added", before she has tapped "Купи всички" on eBag.
-   - Suggested fix: change the copy to "Opened on eBag".
-   - Shot: `qa-shots/q3-04-list-card-ticked-1366x1024.jpg`. Owner: **builder**.
-6. **The most important instruction is the smallest text on the screen.**
-   - Repro: open the shopping list. 'On eBag, tap the green "Купи всички" button.' is 14px, ink-2 and centred under a big button, so it's easy to miss.
-   - Suggested fix: 18px ink, above the button.
-   - Shot: `qa-shots/q3-hint-crop.jpg`. Owner: **builder**.
-7. **Yes, `Купи всички` renders in Bulgarian-style letterforms.**
-   - Repro: open the shopping list. With `lang="en"` or `"bg"`, the system font draws the Bulgarian cursive-style shapes ("Кuпu 8сuчкu"). eBag's green button uses its own web font with standard shapes, so the two may not look like the same words.
-   - Suggested fix: wrap it in `<span lang="ru">`, which gives the standard shapes (see test grid).
-   - Shots: `qa-shots/q3-hint-crop.jpg`, `qa-shots/q3-cyr-test.jpg`. Owner: **builder**.
-8. **Recipes without a list mean 10 trips to eBag.**
-   - Repro: two recipes without a list → 10 separate eBag round-trips. Each lands on a search results page where she has to choose a product and pack size herself ("3 cloves", "2 bunches" don't map to packs).
-   - This is the opposite of "brutally simple". Making public lists for every weekly recipe (H2) is the real fix.
-   - Shot: `qa-shots/q3-03-list-full-1024x1366.jpg`. Owner: **curator**.
-9. **Ingredient names on the recipe sheet are hidden eBag links with small tap targets.**
-   - Repro: open the soup sheet → tap "Garlic". Each link is 21px tall (46–142 × 21) and opens eBag unexpectedly while she is reading or cooking.
-   - The photo credit link is 311×16.
-   - Shot: `qa-shots/q3-08-sheet-1024x1366.jpg`. Owner: **builder**.
-10. **Two weekly recipes show the plate placeholder instead of a photo.**
-    - Repro: home → "Turkey meatballs…" (`kyufteta-ot-pueshko-s-dzhadzhik`) and `praz-s-oriz-i-maslini`.
-    - Shot: `qa-shots/q3-01-home-1024x1366.jpg`. Owner: **curator**.
+1. **The list card's empty circle looks tappable but does nothing.**
+   - Repro: Shopping list → tap the circle left of "Cold beetroot soup…". Nothing happens: no eBag, no tick.
+   - The row circles open eBag, so the card circle should too: put it inside the card's link, or make it open the list.
+   - Shot: `qa-shots/q4-03-list-1024x1366.jpg`. Owner: **builder**.
 
 ## Nits
 
-11. **"One-tap recipes" is jargon.**
-    - Repro: open the shopping list. Something like "Whole recipe in one go" would be clearer.
-    - Shot: `qa-shots/q3-03-list-1024x1366.jpg`. Owner: **builder**.
-12. **The cook-mode end screen has no clear way out.**
-    - Repro: go to the last step → next. There is no "Done" button, only ✕ top-left and a lone ‹.
-    - Shot: `qa-shots/q3-10-cook-end-1024x1366.jpg`. Owner: **builder**.
-13. **The progress bar stays paprika when everything is done.**
-    - Repro: in the done state, all ticks and the banner turn herb green but the progress bar stays paprika, which is a mixed signal.
-    - Shot: `qa-shots/q3-06-done-1024x1366.jpg`. Owner: **builder**.
-14. **Some styles drift from the DESIGN tokens.**
-    - Hard-coded colours `#B44A34`, `#335A41`, `#E3B3A6`.
-    - Radii of 12, 14, 22 and 28px, outside the 20/16/999 token set (sthumb, thumbs, cook buttons, sheet).
-    - The `--accent-text` token isn't documented in DESIGN.md.
-    - Shot: `qa-shots/q3-09-cook-1-1366x1024.jpg`. Owner: **builder**.
+2. **"One-tap recipes" is jargon.**
+   - Repro: Shopping list heading. "Whole recipe in one go" would be clearer.
+   - Shot: `qa-shots/q4-03-list-full-1366x1024.jpg`. Owner: **builder**.
+3. **The progress bar stays paprika in the done state.**
+   - Repro: tick everything. The banner and ticks are herb green but the bar stays paprika.
+   - Shot: `qa-shots/q4-06-done-1024x1366.jpg`. Owner: **builder**.
+4. **The cook-mode end screen has no clear way out.**
+   - Repro: go to the last step → next. There's no "Done" button, only ✕ top-left and a lone ‹.
+   - Shot: `qa-shots/q4-10-cook-end-1366x1024.jpg`. Owner: **builder**.
+5. **Some styles drift from the DESIGN tokens.**
+   - Hard-coded `#B44A34`, `#335A41`, `#E3B3A6`.
+   - Radii of 12, 14, 22 and 28px, outside the 20/16/999 set.
+   - Shot: `qa-shots/q4-09-cook-1-1024x1366.jpg`. Owner: **builder**.
+6. **The photo-credit link on the sheet is 311×16, under 44px.**
+   - Repro: recipe sheet → scroll to the bottom.
+   - Shot: `qa-shots/q4-08-sheet-1366x1024.jpg`. Owner: **builder**.
 
-Context shots: `qa-shots/q3-02-picked-1366x1024.jpg` (box bar), `qa-shots/q3-12b-offline-list-1024x1366.jpg` (offline list).
+## Open, depends on Ryan (H tasks). Not counted as blockers
+
+7. **The hand-off to the eBag app on a real iPad is unverified (H4).**
+   - Do `https://ebag.bg/...` links from the home-screen web app open the eBag app where she's logged in, or an in-app Safari sheet where she's logged out?
+   - Also check that `https://ebag.bg/cart/` is her basket in that context.
+   - Shot: `qa-shots/q4-06-done-1024x1366.jpg`. Owner: **Ryan/H4**.
+8. **Most recipes have no eBag public list (H2).**
+   - Repro: pick 2 recipes without a list → 10 separate eBag searches, where she picks the product and pack size herself.
+   - Shot: `qa-shots/q4-05-rows-midway-1024x1366.jpg`. Owner: **Ryan/H2**.
+
+Context shots: `q4-01-home-1024x1366`, `q4-02-picked-1366x1024`, `q4-04-card-ticked-1366x1024`,
+`q4-07-clear-armed-1366x1024`, `q4-11-offline-home-1024x1366`, `q4-12-offline-list-1366x1024` (all `.jpg` in `qa-shots/`).
 
 ## Verdict
-**Could a zero-tech user complete pick → shop on eBag → cook without help? No.** Picking and cooking are effortless and every eBag link goes to the right place. But the checklist circles let her reach "All done!" without ever opening eBag, and the final "check out" step gives her nothing to tap.
+**Could a zero-tech user complete pick → shop on eBag → cook without help? Yes.** Every tick now has to go through a real eBag link, the done state hands her straight to her basket, and pick and cook are obvious. The remaining risk is outside the app: whether eBag links open the eBag app on her iPad (H4) and how many searches she faces until the lists exist (H2).
