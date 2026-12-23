@@ -13,7 +13,9 @@ few taps. Gousto's browse-and-pick feel, with eBag as the shop.
 ## User
 Ryan's mum. Sofia. Cooks for 2, no restrictions. Orders in the **eBag iOS app** on an
 **iPad Pro (latest iPadOS)**. **Cooks with the iPad on the counter.** Not tech-savvy: if a
-screen needs explaining, it's wrong. Bulgarian UI and content only.
+screen needs explaining, it's wrong. **English UI and content** (Ryan's decision, 2026-12-23,
+supersedes the Bulgarian copy in DESIGN.md: translate it). Each non-pantry ingredient keeps a
+Bulgarian `ebag_query` because eBag's catalogue is Bulgarian.
 
 ## Read before working
 - `docs/DESIGN.md`: visual + interaction spec. **The UI must match it.**
@@ -29,7 +31,8 @@ screen needs explaining, it's wrong. Bulgarian UI and content only.
 - Content = JSON in `data/`, validated by `data/schema/`. Changing the menu = editing JSON only.
 - Picks, ticks, favourites → `localStorage` (home-screen web apps keep it; it's isolated from Safari).
 - eBag integration = **plain links only** (public lists `https://ebag.bg/lists/public/<token>`,
-  products `https://ebag.bg/<slug>/<id>`).
+  products `https://ebag.bg/<slug>/<id>`, search `https://ebag.bg/search/?products%5Bquery%5D=<urlencoded ebag_query>`
+  as the fallback for recipes without a list).
 
 ## Never
 - Scrape eBag, automate its cart, call its private endpoints, or log into it.
