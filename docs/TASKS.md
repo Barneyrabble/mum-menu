@@ -44,7 +44,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   Then generate `docs/ebag-list-checklist.md` (per recipe: checkbox list of non-pantry products with pack size).
   **AC:** validates; honest times; every step's ingredients are listed; Gousto-style titles: dish name
   plus one hook ("Пилешко с лимон и чесън, ориз с магданоз"), ≤ 60 chars.
-- [ ] **B2 Weeks.** `2026-W52` (starts 2026-12-21) and `2027-W01` (starts 2026-12-28): 10 weekly +
+- [x] **B2 Weeks.** `2026-W52` (starts 2026-12-21) and `2027-W01` (starts 2026-12-28): 10 weekly +
   5 inspiration each, demo soup in both, balanced per week (≥ 4 бързо, ≥ 3 протеин, ≥ 2 фибри, ≥ 2 вег).
   Replace A0's temporary week. **AC:** validates; no duplicates within a week.
 

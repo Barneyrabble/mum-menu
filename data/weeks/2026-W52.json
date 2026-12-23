@@ -2,17 +2,23 @@
   "id": "2026-W52",
   "starts": "2026-12-21",
   "weekly": [
+    "demo-studena-supa-ot-tsveklo",
     "pileshko-s-limon-i-oriz",
-    "seed-1",
-    "seed-2",
-    "seed-3",
-    "seed-4",
-    "seed-5"
+    "kyufteta-ot-pueshko-s-dzhadzhik",
+    "yaytsa-po-panagyurski",
+    "pasta-s-praz-i-pechurki",
+    "pechena-tikva-s-nahut-i-bulgur",
+    "limets-s-gabi",
+    "svinsko-s-kiselo-zele",
+    "praz-s-oriz-i-maslini",
+    "bob-chorba-s-dzhodzhen"
   ],
   "inspiration": [
-    "seed-6",
-    "seed-7",
-    "seed-8"
+    "koreysko-svinsko-s-gochudzhang",
+    "cherveno-kari-sas-skaridi",
+    "takos-s-kayma-i-cheren-bob",
+    "shaurma-ot-pile-v-tava",
+    "dal-ot-chervena-leshta"
   ],
-  "note": "Временна седмица (A0), заменя се в B2"
+  "note": "Коледна седмица: топли класики и нещо бързо между празниците"
 }
