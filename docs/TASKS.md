@@ -49,7 +49,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   Replace A0's temporary week. **AC:** validates; no duplicates within a week.
 
 ## P: Photos (`photos`)
-- [ ] **P1** One honest, permissively licensed photo per recipe → `images/<id>.jpg` (4:3, ≤ 1600px,
+- [x] **P1** One honest, permissively licensed photo per recipe → `images/<id>.jpg` (4:3, ≤ 1600px,
   ≤ 300 KB), credit/licence/source filled. No match → placeholder. **AC:** zero unlicensed images.
 
 ## Q: QA (`qa`)
