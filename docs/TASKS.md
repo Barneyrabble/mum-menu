@@ -10,7 +10,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
 ```
 
 ## A: App (`builder`)
-- [ ] **A0 Foundation.** `scripts/validate.mjs` (schemas + week→recipe refs + `бързо`↔time rule +
+- [x] **A0 Foundation.** `scripts/validate.mjs` (schemas + week→recipe refs + `бързо`↔time rule +
   step `uses` in range), `scripts/build-index.mjs`, `scripts/merge-ebag-lists.mjs` (idempotent,
   validates URL pattern, prints recipes still missing a list). Seed `data/recipes/` with the
   example + `images/placeholder.svg` (plate line illustration in `--line`/`--ink-2`) + a temporary

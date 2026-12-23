@@ -1,0 +1,118 @@
+{
+  "id": "seed-1",
+  "title": "Леща с моркови и кимион, хрупкав хляб",
+  "subtitle": "Сочно филе, лимонов сос и пухкав ориз за 25 минути",
+  "time_min": 20,
+  "difficulty": "лесна",
+  "servings": 2,
+  "tags": [
+    "бързо"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Пилешко филе",
+      "qty": 400,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ориз басмати",
+      "qty": 150,
+      "unit": "г",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Лимон",
+      "qty": 1,
+      "unit": "бр.",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Чесън",
+      "qty": 2,
+      "unit": "скилидка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Пресен магданоз",
+      "qty": 1,
+      "unit": "връзка",
+      "pantry": false,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Зехтин",
+      "qty": 2,
+      "unit": "с.л.",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Сол и черен пипер",
+      "qty": null,
+      "unit": "на вкус",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Сложи ориза да се вари в 300 мл подсолена вода под капак, на слаб огън, 12 минути.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Нарежи филето на ленти, посоли и попипери. Запържи в зехтина на силен огън по 3–4 минути от всяка страна.",
+      "uses": [
+        0,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Добави нарязания чесън, сока и настъргана кора от лимона. Разбъркай 1 минута, докато сосът леко се сгъсти.",
+      "uses": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Сервирай пилешкото върху ориза, полей със соса и поръси с нарязан магданоз.",
+      "uses": [
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 48,
+    "fiber_g": 2
+  },
+  "source": {
+    "type": "original",
+    "notes": "A0 temporary seed so A1 can start before B1. Delete in B1."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-23"
+}

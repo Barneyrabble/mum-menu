@@ -1,0 +1,89 @@
+{
+  "weeks": [
+    "2026-W52"
+  ],
+  "recipes": [
+    {
+      "id": "pileshko-s-limon-i-oriz",
+      "title": "Пилешко с лимон и ориз",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "бързо",
+        "протеин"
+      ],
+      "time_min": 25
+    },
+    {
+      "id": "seed-1",
+      "title": "Леща с моркови и кимион, хрупкав хляб",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "бързо"
+      ],
+      "time_min": 20
+    },
+    {
+      "id": "seed-2",
+      "title": "Паста с тиква и салвия",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "бързо"
+      ],
+      "time_min": 25
+    },
+    {
+      "id": "seed-3",
+      "title": "Свинско със зеле, бърза версия",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "фибри"
+      ],
+      "time_min": 40
+    },
+    {
+      "id": "seed-4",
+      "title": "Нахут с къри и спанак, ориз басмати",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "фибри"
+      ],
+      "time_min": 30
+    },
+    {
+      "id": "seed-5",
+      "title": "Пиле терияки с хрупкави зеленчуци",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "бързо"
+      ],
+      "time_min": 25
+    },
+    {
+      "id": "seed-6",
+      "title": "Супа от праз с картофи",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "фибри"
+      ],
+      "time_min": 35
+    },
+    {
+      "id": "seed-7",
+      "title": "Кесадиля с боб и чедър",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "бързо"
+      ],
+      "time_min": 15
+    },
+    {
+      "id": "seed-8",
+      "title": "Боул с киноа, печено цвекло и сирене",
+      "image": "images/placeholder.svg",
+      "tags": [
+        "фибри"
+      ],
+      "time_min": 45
+    }
+  ]
+}
