@@ -111,10 +111,10 @@ let week = null; // { id, starts, weekly:[card], inspiration:[card] }
 let filter = 'all';
 let route = { name: 'home' };
 
-const matches = (c) => filter === 'all' || (filter === 'бързо' ? c.time <= 25 : c.tags.includes(filter));
+const matches = (c) => filter === 'all' || (filter === 'quick' ? c.time <= 25 : c.tags.includes(filter));
 
 // ---------- views ----------
-const PILL_TONE = { 'бързо': 'warm', 'протеин': 'warm', 'фибри': 'herb', 'сезонно': 'herb', 'вегетарианско': 'herb' };
+const PILL_TONE = { quick: 'warm', protein: 'warm', fibre: 'herb', seasonal: 'herb', vegetarian: 'herb' };
 
 function cardHTML(c) {
   const sel = store.inBox(c.id);
@@ -232,17 +232,24 @@ async function renderOrder() {
   const rs = (await Promise.all(ids.map((id) => getRecipe(id).catch(() => null)))).filter(Boolean);
   if (route.name !== 'order') return;
   const done = store.ordered();
-  const withList = rs.filter((r) => r.ebag_list_url);
-  // A row without a list can't be bought yet, so it keeps the week from being "done".
-  const allDone = withList.length > 0 && withList.length === rs.length && withList.every((r) => done.includes(r.id));
+  const allDone = rs.length > 0 && rs.every((r) => done.includes(r.id));
   const rows = rs
     .map((r, n) => {
       const c = card(r);
       const ticked = done.includes(r.id);
       let act;
-      if (!r.ebag_list_url) act = `<p class="soon">${esc(S.listSoon)}</p>`;
-      else if (ticked)
+      let find = '';
+      if (!r.ebag_list_url && !ticked) {
+        const chips = r.ingredients
+          .filter((i) => !i.pantry)
+          .map((i) => `<li><a class="find-chip" href="${esc(searchUrl(i.ebag_query || i.name))}" target="_blank" rel="noopener" aria-label="${esc(S.searchEbag(i.name))}">${esc(i.name)}${icon.link}</a></li>`)
+          .join('');
+        find = `<div class="ofind"><span class="ofind-label">${esc(S.findOnEbag)}</span><ul>${chips}</ul></div>`;
+      }
+      if (ticked)
         act = `<button class="btn-done" type="button" data-untick="${esc(r.id)}" aria-label="${esc(S.addedLabel(r.title))}">${icon.check}${esc(S.added)}</button>`;
+      else if (!r.ebag_list_url)
+        act = `<button class="btn-secondary btn-mark" type="button" data-mark="${esc(r.id)}">${esc(S.markAdded)}</button>`;
       else
         act = `<a class="btn-primary btn-ebag" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-tick="${esc(r.id)}">${esc(S.buyAll)}</a>
           <a class="app-link" href="${esc(appLink(r.ebag_list_url))}" data-tick="${esc(r.id)}">${esc(S.openInApp)}</a>`;
@@ -251,6 +258,7 @@ async function renderOrder() {
         <a class="othumb" href="${router.href.recipe(r.id)}" tabindex="-1" aria-hidden="true"><img src="${esc(c.img)}" alt=""></a>
         <h2 class="otitle"><a href="${router.href.recipe(r.id)}">${esc(r.title)}</a></h2>
         <div class="oact">${act}</div>
+        ${find}
       </li>`;
     })
     .join('');
@@ -326,7 +334,7 @@ async function renderCook(r) {
     const chips = (st.uses || [])
       .map((i) => rec.ingredients[i])
       .filter(Boolean)
-      .map((i) => `<li class="ichip">${esc(i.name)}${i.unit === 'на вкус' ? '' : ` <span>${esc(amount(i))}</span>`}</li>`)
+      .map((i) => `<li class="ichip">${esc(i.name)}${i.unit === 'to taste' ? '' : ` <span>${esc(amount(i))}</span>`}</li>`)
       .join('');
     centre = `${chips ? `<ul class="ichips">${chips}</ul>` : ''}<p class="cook-step">${esc(st.text)}</p>`;
   }
@@ -374,17 +382,31 @@ document.addEventListener('touchend', (e) => {
 });
 
 // ---------- recipe sheet ----------
-const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('bg-BG') : q ?? '');
+const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('en-GB') : q ?? '');
+/** "400 g", "2 tbsp", "2 cloves", "1" (pieces), "to taste". */
 function amount(i) {
-  if (i.unit === 'на вкус') return i.unit;
-  return `${fmtQty(i.qty)} ${i.unit}`.trim();
+  if (i.unit === 'to taste' || i.qty == null) return S.toTaste;
+  const unit = S.units[i.unit]?.(typeof i.qty === 'number' && i.qty > 1) ?? i.unit;
+  return `${fmtQty(i.qty)} ${unit}`.trim();
 }
+const searchUrl = (q) => `https://ebag.bg/search/?products%5Bquery%5D=${encodeURIComponent(q)}`;
 
 function ingRow(i) {
   const name = i.ebag_product_url
     ? `<a class="ing-link" href="${esc(i.ebag_product_url)}" target="_blank" rel="noopener" aria-label="${esc(S.inEbag(i.name))}">${esc(i.name)}${icon.link}</a>`
-    : esc(i.name);
+    : i.ebag_query
+      ? `<a class="ing-search" href="${esc(searchUrl(i.ebag_query))}" target="_blank" rel="noopener" aria-label="${esc(S.searchEbag(i.name))}">${esc(i.name)}</a>`
+      : esc(i.name);
   return `<li class="ing"><span class="ing-name">${name}</span><span class="ing-qty">${esc(amount(i))}</span></li>`;
+}
+
+function macrosHTML(n) {
+  if (!n) return '';
+  const items = Object.keys(S.macros)
+    .filter((k) => typeof n[k] === 'number')
+    .map((k) => `<li>${esc(S.macros[k](Math.round(n[k])))}</li>`)
+    .join('');
+  return items ? `<div class="macros"><span class="macros-label">${esc(S.macrosLabel)}</span><ul>${items}</ul></div>` : '';
 }
 
 function sheetHTML(r) {
@@ -412,6 +434,7 @@ function sheetHTML(r) {
       <h1 class="sheet-title" id="sheet-title">${esc(r.title)}</h1>
       ${r.subtitle ? `<p class="sheet-sub">${esc(r.subtitle)}</p>` : ''}
       <div class="meta"><span class="time">${icon.clock}${esc(S.minutes(c.time))}</span>${pills}</div>
+      ${macrosHTML(r.nutrition_estimate)}
       <div class="ctas">
         <button class="btn-primary btn-box" type="button" data-add="${esc(r.id)}" aria-pressed="false"></button>
         <a class="btn-secondary" href="${router.href.cook(r.id, 1)}">${esc(S.cook)}</a>
@@ -586,6 +609,11 @@ document.addEventListener('click', (e) => {
   if (tick) {
     // let the link open eBag, then mark the row (we can't see her real cart)
     setTimeout(() => store.setOrdered(tick.dataset.tick, true), 300);
+    return;
+  }
+  const mark = e.target.closest('[data-mark]');
+  if (mark) {
+    store.setOrdered(mark.dataset.mark, true);
     return;
   }
   const untick = e.target.closest('[data-untick]');

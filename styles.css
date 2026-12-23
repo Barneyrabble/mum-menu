@@ -1,4 +1,4 @@
-/* Какво готвим? — tokens from docs/DESIGN.md */
+/* What's for dinner? — tokens from docs/DESIGN.md */
 :root {
   --bg: #FBF7F1;
   --surface: #FFFFFF;
@@ -448,7 +448,6 @@ body.sheet-open { overflow: hidden; }
 }
 .btn-done:active { transform: scale(.97); }
 .btn-done svg { width: 22px; height: 22px; }
-.soon { margin: 0; text-align: center; color: var(--ink-2); font-size: 1rem; }
 .done {
   margin-top: 32px; padding: 32px;
   display: flex; flex-direction: column; align-items: center; gap: 20px;
@@ -533,6 +532,37 @@ body.sheet-open { overflow: hidden; }
 .cook-btn.next { flex: 2; background: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 2px rgba(31, 27, 22, .10), 0 8px 20px rgba(200, 85, 61, .28); }
 .cook-btn.next svg { transform: scaleX(-1); }
 .cook-btn.prev:only-child { flex: 0 1 calc((100% - 16px) / 3); }
+
+.macros {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px;
+  margin-top: 16px;
+  color: var(--ink-2); font-size: .9375rem; line-height: 1.375rem;
+  font-variant-numeric: tabular-nums;
+}
+.macros ul { display: contents; }
+.macros-label { font-size: .875rem; font-style: italic; }
+.ing-search {
+  text-decoration: underline; text-decoration-color: var(--line);
+  text-decoration-thickness: 2px; text-underline-offset: 4px;
+}
+.ofind {
+  grid-column: 3 / -1;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin-top: -4px;
+}
+.ofind ul { display: contents; }
+.ofind-label { color: var(--ink-2); font-size: .875rem; margin-right: 4px; }
+.find-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  min-height: 44px; padding: 0 14px;
+  border-radius: var(--radius-pill);
+  background: var(--bg); box-shadow: inset 0 0 0 1px var(--line);
+  font: 600 .875rem/1.125rem var(--font-round);
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+.find-chip:active { transform: scale(.96); background: var(--line); }
+.find-chip svg { width: 14px; height: 14px; color: var(--ink-2); }
+.btn-mark { min-height: 64px; }
 
 /* ---------- Status ---------- */
 .status { padding: 120px var(--pad); text-align: center; color: var(--ink-2); }

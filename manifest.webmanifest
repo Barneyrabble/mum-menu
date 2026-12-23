@@ -1,7 +1,7 @@
 {
-  "name": "Какво готвим?",
-  "short_name": "Какво готвим?",
-  "lang": "bg",
+  "name": "What's for dinner?",
+  "short_name": "What's for dinner?",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

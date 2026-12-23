@@ -1,6 +1,6 @@
 // localStorage state, prefix `kg.` (SPEC § State).
 // kg.box     { week, ids }  resets when the week changes
-// kg.ordered { week, ids }  rows ticked "✓ Добавено" this week
+// kg.ordered { week, ids }  rows ticked "✓ Added" this week
 // kg.favs    [ids]
 
 const P = 'kg.';
