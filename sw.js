@@ -2,7 +2,7 @@
 // when online, precached copy when offline. data/: network first, cache fallback.
 // images/: stale-while-revalidate.
 // Bump VERSION to drop every old cache (shell, data and images) on activate.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = `kg-shell-${VERSION}`;
 const DATA = `kg-data-${VERSION}`;
 const IMG = `kg-img-${VERSION}`;

@@ -73,13 +73,13 @@ export const S = {
   shopTitle: 'Your shopping list',
   shopIntro: 'Tap an item to open it on eBag and add it to your basket. It ticks itself off.',
   shopProgress: (n, total) => `${n} of ${total} done`,
-  shopOneTap: 'One-tap recipes',
+  shopOneTap: 'Whole recipes in one go',
   shopAllInOne: 'All ingredients in one go',
   shopOpenList: 'Open on eBag →',
   // [before, Bulgarian button label (eBag's own words), after]
   shopBuyAllHint: ['On eBag, tap the green ', 'Купи всички', ' button.'],
   shopTicked: '✓ Done',
-  shopRest: 'Everything else',
+  shopRest: 'Other ingredients',
   shopEbag: 'eBag ↗',
   shopFor: (names, more) => `for ${names.join(', ')}${more ? ` and ${more} more` : ''}`,
   shopUntick: (name) => `${name} is done. Tap to undo.`,
@@ -98,6 +98,7 @@ export const S = {
   next: 'Next step',
   enjoy: 'Enjoy your meal!',
   favOn: 'In favourites',
+  cookDone: 'Done, back to the menu',
   loadError: 'The menu didn’t load. Check the internet connection and try again.',
   retry: 'Try again',
 };

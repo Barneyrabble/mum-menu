@@ -263,7 +263,7 @@ const circle = '<span class="tick" aria-hidden="true"></span>';
 function listCardHTML(r, on) {
   const key = `r:${r.id}`;
   return `<li class="scard${on ? ' ticked' : ''}">
-    ${on ? undoBtn(key, r.title) : circle}
+    ${on ? undoBtn(key, r.title) : `<a class="tick" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-open="${esc(key)}" tabindex="-1" aria-hidden="true"></a>`}
     <div class="scard-in">
       <div class="scard-head">
         <span class="sthumb"><img src="${esc(card(r).img)}" alt=""></span>
@@ -324,7 +324,7 @@ async function renderOrder() {
       }
       <div class="progress">
         <p class="progress-text">${esc(S.shopProgress(doneN, keys.length))}</p>
-        <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${keys.length}" aria-valuenow="${doneN}"><span style="width:${pct}%"></span></div>
+        <div class="progress-bar${allDone ? ' full' : ''}" role="progressbar" aria-valuemin="0" aria-valuemax="${keys.length}" aria-valuenow="${doneN}"><span style="width:${pct}%"></span></div>
       </div>
       ${
         lists.length
@@ -395,6 +395,7 @@ async function renderCook(r) {
       <p class="cook-enjoy">${esc(S.enjoy)}</p>
       <p class="cook-end-title">${esc(rec.title)}</p>
       <button class="btn-fav${fav ? ' on' : ''}" type="button" data-fav="${esc(rec.id)}" aria-pressed="${fav}">${icon.heart}${esc(fav ? S.favOn : S.favAdd)}</button>
+      <a class="btn-primary btn-cook-done" href="${router.href.home()}">${esc(S.cookDone)}</a>
     </div>`;
   } else {
     const st = rec.steps[n - 1];
