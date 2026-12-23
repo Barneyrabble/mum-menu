@@ -660,6 +660,16 @@ store.onChange(() => {
   renderBar();
 });
 
+// ---------- offline ----------
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+/** Fetch every card photo of the week once, so the service worker has them offline. */
+function warmCache(srcs) {
+  const go = () => [...new Set(srcs)].forEach((src) => fetch(src).catch(() => {}));
+  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 3000 });
+  else setTimeout(go, 1500);
+}
+
 // ---------- boot ----------
 async function boot() {
   try {
@@ -670,6 +680,7 @@ async function boot() {
     store.setWeek(w.id);
     lastScreen = null;
     router.start(onRoute);
+    warmCache([...week.weekly, ...week.inspiration].map((c) => c.img));
   } catch {
     renderError();
   }

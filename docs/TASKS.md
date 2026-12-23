@@ -26,7 +26,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   null list → "Списъкът идва скоро"; done state; "изчисти" empties the box; demo recipe's real list opens.
 - [x] **A4 Cook mode.** Per DESIGN. **AC:** ‹ › and swipe; ingredient chips from `uses`; Wake Lock
   requested (silent fail); exit from any step; last-step screen.
-- [ ] **A5 Install + offline.** `manifest.webmanifest` (name/short_name "Какво готвим?", standalone,
+- [x] **A5 Install + offline.** `manifest.webmanifest` (name/short_name "Какво готвим?", standalone,
   `--bg` colours), icons 180/192/512 (cream bg, paprika pot or fork motif, no Gousto resemblance),
   `apple-touch-icon`, legacy apple meta tags, `sw.js` (cache shell; network-first for `data/`, then cache).
   `README.md`: 4-step iPad install in Bulgarian + English.
