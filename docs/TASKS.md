@@ -24,7 +24,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   **AC:** opens via card and via URL; ✕, swipe-down and back-swipe all close it.
 - [x] **A3 Order screen.** Per DESIGN. **AC:** tap → eBag opens in new tab and the row can be ticked ✓;
   null list → "Списъкът идва скоро"; done state; "изчисти" empties the box; demo recipe's real list opens.
-- [ ] **A4 Cook mode.** Per DESIGN. **AC:** ‹ › and swipe; ingredient chips from `uses`; Wake Lock
+- [x] **A4 Cook mode.** Per DESIGN. **AC:** ‹ › and swipe; ingredient chips from `uses`; Wake Lock
   requested (silent fail); exit from any step; last-step screen.
 - [ ] **A5 Install + offline.** `manifest.webmanifest` (name/short_name "Какво готвим?", standalone,
   `--bg` colours), icons 180/192/512 (cream bg, paprika pot or fork motif, no Gousto resemblance),

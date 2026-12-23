@@ -269,6 +269,109 @@ async function renderOrder() {
     </main>`;
 }
 
+// ---------- cook mode ----------
+let wakeLock = null;
+async function keepAwake(on) {
+  try {
+    if (on && !wakeLock && document.visibilityState === 'visible' && 'wakeLock' in navigator) {
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => (wakeLock = null));
+    } else if (!on && wakeLock) {
+      const w = wakeLock;
+      wakeLock = null;
+      await w.release();
+    }
+  } catch {
+    /* not supported or denied: carry on */
+  }
+}
+document.addEventListener('visibilitychange', () => {
+  if (route.name === 'cook') keepAwake(true);
+});
+
+let cookPrev = null; // { id, step } of the last rendered cook screen, for slide direction
+
+async function renderCook(r) {
+  let rec;
+  try {
+    rec = await getRecipe(r.id);
+  } catch {
+    location.replace(router.href.home());
+    return;
+  }
+  if (route.name !== 'cook' || route.id !== r.id) return;
+  const total = rec.steps.length;
+  const n = Math.min(r.step, total + 1);
+  if (n !== r.step) {
+    location.replace(router.href.cook(rec.id, n));
+    return;
+  }
+  const finished = n > total;
+  const dir = cookPrev?.id === rec.id ? Math.sign(n - cookPrev.step) : 0;
+  cookPrev = { id: rec.id, step: n };
+  const dots = rec.steps
+    .map((_, i) => `<span class="dot${i + 1 === n ? ' now' : i + 1 < n ? ' past' : ''}"></span>`)
+    .join('');
+  let centre;
+  if (finished) {
+    const fav = store.isFav(rec.id);
+    centre = `<div class="cook-end">
+      <p class="cook-enjoy">${esc(S.enjoy)}</p>
+      <p class="cook-end-title">${esc(rec.title)}</p>
+      <button class="btn-fav${fav ? ' on' : ''}" type="button" data-fav="${esc(rec.id)}" aria-pressed="${fav}">${icon.heart}${esc(fav ? S.favOn : S.favAdd)}</button>
+    </div>`;
+  } else {
+    const st = rec.steps[n - 1];
+    const chips = (st.uses || [])
+      .map((i) => rec.ingredients[i])
+      .filter(Boolean)
+      .map((i) => `<li class="ichip">${esc(i.name)}${i.unit === 'на вкус' ? '' : ` <span>${esc(amount(i))}</span>`}</li>`)
+      .join('');
+    centre = `${chips ? `<ul class="ichips">${chips}</ul>` : ''}<p class="cook-step">${esc(st.text)}</p>`;
+  }
+  $app.innerHTML = `<div class="cook">
+    <header class="cook-top">
+      <button class="icon-btn" type="button" data-cook-exit aria-label="${esc(S.exitCook)}">${icon.close}</button>
+      <div class="cook-head">
+        <p class="cook-title">${esc(rec.title)}</p>
+        <p class="cook-count">${finished ? '&nbsp;' : esc(S.stepOf(n, total))}</p>
+      </div>
+      <div class="dots" aria-hidden="true">${dots}</div>
+    </header>
+    <main class="cook-mid" aria-live="polite"><div class="cook-in${dir > 0 ? ' from-r' : dir < 0 ? ' from-l' : ''}">${centre}</div></main>
+    <nav class="cook-nav">
+      <button class="cook-btn prev" type="button" data-step="${n - 1}" aria-label="${esc(S.prev)}"${n === 1 ? ' disabled' : ''}>${icon.back}</button>
+      ${finished ? '' : `<button class="cook-btn next" type="button" data-step="${n + 1}" aria-label="${esc(S.next)}">${icon.back}</button>`}
+    </nav>
+  </div>`;
+  keepAwake(true);
+}
+
+function cookGo(n) {
+  if (route.name !== 'cook' || n < 1) return;
+  location.replace(router.href.cook(route.id, n));
+}
+
+function exitCook() {
+  if (cameInApp) history.back();
+  else location.replace(router.href.recipe(route.id));
+}
+
+let swipe = null;
+document.addEventListener('touchstart', (e) => {
+  swipe = route.name === 'cook' && e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+}, { passive: true });
+document.addEventListener('touchend', (e) => {
+  if (!swipe || route.name !== 'cook') return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - swipe.x;
+  const dy = t.clientY - swipe.y;
+  swipe = null;
+  if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+  const btn = $app.querySelector(dx < 0 ? '.cook-btn.next' : '.cook-btn.prev:not([disabled])');
+  if (btn) cookGo(Number(btn.dataset.step));
+});
+
 // ---------- recipe sheet ----------
 const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('bg-BG') : q ?? '');
 function amount(i) {
@@ -440,12 +543,17 @@ async function onRoute(r) {
   cameInApp = routed;
   routed = true;
   route = r;
-  const screen = ['favs', 'order'].includes(r.name) ? r.name : r.name === 'recipe' ? lastScreen || 'home' : 'home';
-  if (screen !== lastScreen || r.name === 'order') {
+  if (r.name !== 'cook') {
+    keepAwake(false);
+    cookPrev = null;
+  }
+  const screen = ['favs', 'order', 'cook'].includes(r.name) ? r.name : r.name === 'recipe' ? (lastScreen !== 'cook' && lastScreen) || 'home' : 'home';
+  if (screen !== lastScreen || r.name === 'order' || r.name === 'cook') {
     const moved = screen !== lastScreen;
     lastScreen = screen;
     if (screen === 'favs') await renderFavs();
     else if (screen === 'order') await renderOrder();
+    else if (screen === 'cook') await renderCook(r);
     else renderHome();
     if (moved) scrollTo(0, 0);
   }
@@ -494,6 +602,15 @@ document.addEventListener('click', (e) => {
     store.toggleFav(fav.dataset.fav);
     return;
   }
+  const step = e.target.closest('[data-step]');
+  if (step) {
+    cookGo(Number(step.dataset.step));
+    return;
+  }
+  if (e.target.closest('[data-cook-exit]')) {
+    exitCook();
+    return;
+  }
   if (e.target.closest('[data-close]')) {
     dismiss();
     return;
@@ -503,6 +620,12 @@ document.addEventListener('click', (e) => {
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && sheet) dismiss();
+  if (route.name === 'cook') {
+    if (e.key === 'Escape') exitCook();
+    const sel = { ArrowRight: '.cook-btn.next', ArrowLeft: '.cook-btn.prev:not([disabled])' }[e.key];
+    const btn = sel && $app.querySelector(sel);
+    if (btn) cookGo(Number(btn.dataset.step));
+  }
 });
 
 // image fallback → placeholder
@@ -525,6 +648,15 @@ store.onChange(() => {
   syncCards();
   syncSheet();
   if (lastScreen === 'order' && route.name === 'order') renderOrder();
+  if (route.name === 'cook') {
+    const f = $app.querySelector('.btn-fav');
+    if (f) {
+      const on = store.isFav(route.id);
+      f.classList.toggle('on', on);
+      f.setAttribute('aria-pressed', on);
+      f.innerHTML = `${icon.heart}${esc(on ? S.favOn : S.favAdd)}`;
+    }
+  }
   renderBar();
 });
 
