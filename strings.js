@@ -44,6 +44,16 @@ export const S = {
   steps: 'Стъпки',
   inEbag: (name) => `${name} в eBag`,
   photo: (credit, license) => `Снимка: ${credit}${license ? ` (${license})` : ''}`,
+  // order screen
+  orderTitle: 'Поръчка за седмицата',
+  buyAll: 'Купи всички в eBag',
+  added: 'Добавено',
+  addedLabel: (title) => `„${title}“ е добавена в eBag. Натисни, за да отмениш.`,
+  openInApp: 'Отвори в приложението',
+  listSoon: 'Списъкът идва скоро',
+  pantryTip: 'Основни продукти като сол и олио не са включени.',
+  done: 'Готово! Приятно готвене 🍽',
+  clearBox: 'Изчисти кошницата',
   loadError: 'Менюто не се зареди. Провери интернета и опитай пак.',
   retry: 'Опитай пак',
 };

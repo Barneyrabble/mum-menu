@@ -22,7 +22,7 @@ H2 eBag lists (after B1) ─► C1 merge                                   H4 in
   and hide empty sections; 3/2 columns; titles never truncated mid-word.
 - [x] **A2 Recipe sheet.** Per DESIGN. Add/remove from box, ♥, Готвя!, ingredient product links when present.
   **AC:** opens via card and via URL; ✕, swipe-down and back-swipe all close it.
-- [ ] **A3 Order screen.** Per DESIGN. **AC:** tap → eBag opens in new tab and the row can be ticked ✓;
+- [x] **A3 Order screen.** Per DESIGN. **AC:** tap → eBag opens in new tab and the row can be ticked ✓;
   null list → "Списъкът идва скоро"; done state; "изчисти" empties the box; demo recipe's real list opens.
 - [ ] **A4 Cook mode.** Per DESIGN. **AC:** ‹ › and swipe; ingredient chips from `uses`; Wake Lock
   requested (silent fail); exit from any step; last-step screen.

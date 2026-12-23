@@ -220,6 +220,55 @@ function renderError() {
 }
 
 
+// ---------- order screen ----------
+const appLink = (url) => url.replace(/^https:\/\/(www\.)?ebag\.bg\//, 'ebagbg:///');
+
+async function renderOrder() {
+  const ids = store.box();
+  if (!ids.length) {
+    location.replace(router.href.home());
+    return;
+  }
+  const rs = (await Promise.all(ids.map((id) => getRecipe(id).catch(() => null)))).filter(Boolean);
+  if (route.name !== 'order') return;
+  const done = store.ordered();
+  const withList = rs.filter((r) => r.ebag_list_url);
+  const allDone = withList.length > 0 && withList.every((r) => done.includes(r.id));
+  const rows = rs
+    .map((r, n) => {
+      const c = card(r);
+      const ticked = done.includes(r.id);
+      let act;
+      if (!r.ebag_list_url) act = `<p class="soon">${esc(S.listSoon)}</p>`;
+      else if (ticked)
+        act = `<button class="btn-done" type="button" data-untick="${esc(r.id)}" aria-label="${esc(S.addedLabel(r.title))}">${icon.check}${esc(S.added)}</button>`;
+      else
+        act = `<a class="btn-primary btn-ebag" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-tick="${esc(r.id)}">${esc(S.buyAll)}</a>
+          <a class="app-link" href="${esc(appLink(r.ebag_list_url))}" data-tick="${esc(r.id)}">${esc(S.openInApp)}</a>`;
+      return `<li class="orow${ticked ? ' ticked' : ''}">
+        <span class="onum" aria-hidden="true">${ticked ? icon.check : n + 1}</span>
+        <a class="othumb" href="${router.href.recipe(r.id)}" tabindex="-1" aria-hidden="true"><img src="${esc(c.img)}" alt=""></a>
+        <h2 class="otitle"><a href="${router.href.recipe(r.id)}">${esc(r.title)}</a></h2>
+        <div class="oact">${act}</div>
+      </li>`;
+    })
+    .join('');
+  $app.innerHTML = `
+    <header class="topbar"><div class="wrap narrow">
+      <h1 class="topbar-title"><a class="icon-btn plain" href="${router.href.home()}" aria-label="${esc(S.back)}">${icon.back}</a>${esc(S.orderTitle)}</h1>
+    </div></header>
+    <main class="wrap order">
+      <ol class="orows">${rows}</ol>
+      ${
+        allDone
+          ? `<div class="done"><p class="done-title">${esc(S.done)}</p>
+              <button class="btn-secondary" type="button" data-clear>${esc(S.clearBox)}</button></div>`
+          : ''
+      }
+      <p class="tip">${esc(S.pantryTip)}</p>
+    </main>`;
+}
+
 // ---------- recipe sheet ----------
 const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('bg-BG') : q ?? '');
 function amount(i) {
@@ -391,12 +440,14 @@ async function onRoute(r) {
   cameInApp = routed;
   routed = true;
   route = r;
-  const screen = r.name === 'favs' ? 'favs' : r.name === 'recipe' ? lastScreen || 'home' : 'home';
-  if (screen !== lastScreen) {
+  const screen = ['favs', 'order'].includes(r.name) ? r.name : r.name === 'recipe' ? lastScreen || 'home' : 'home';
+  if (screen !== lastScreen || r.name === 'order') {
+    const moved = screen !== lastScreen;
     lastScreen = screen;
     if (screen === 'favs') await renderFavs();
+    else if (screen === 'order') await renderOrder();
     else renderHome();
-    scrollTo(0, 0);
+    if (moved) scrollTo(0, 0);
   }
   if (r.name === 'recipe') openSheet(r.id);
   else closeSheet();
@@ -420,6 +471,22 @@ document.addEventListener('click', (e) => {
     const x = $app.querySelector('.filters')?.scrollLeft ?? 0;
     renderHome();
     $app.querySelector('.filters').scrollLeft = x;
+    return;
+  }
+  const tick = e.target.closest('[data-tick]');
+  if (tick) {
+    // let the link open eBag, then mark the row (we can't see her real cart)
+    setTimeout(() => store.setOrdered(tick.dataset.tick, true), 300);
+    return;
+  }
+  const untick = e.target.closest('[data-untick]');
+  if (untick) {
+    store.setOrdered(untick.dataset.untick, false);
+    return;
+  }
+  if (e.target.closest('[data-clear]')) {
+    store.clearBox();
+    location.replace(router.href.home());
     return;
   }
   const fav = e.target.closest('[data-fav]');
@@ -457,6 +524,7 @@ addEventListener(
 store.onChange(() => {
   syncCards();
   syncSheet();
+  if (lastScreen === 'order' && route.name === 'order') renderOrder();
   renderBar();
 });
 
