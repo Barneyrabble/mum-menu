@@ -48,9 +48,12 @@ Spacing: 8px grid. Page padding 32px landscape / 24px portrait. Grid gap 24px.
   accent progress bar. "One-tap recipes" (recipes with an eBag list): card with thumb, title, big
   accent link "Open on eBag →" (≥ 64px), hint 'tap the green "Купи всички" button'; tapping opens
   eBag and ticks the card after 300 ms. "Everything else": ONE list merged by `ebag_query` across the
-  other picked recipes; each row ≥ 64px = 44px tick circle + a single link (name, qty, "for …",
-  "eBag ↗") to the eBag search; tapping it opens eBag and ticks the row. Ticked rows strike through
-  and stay in place. Footer: pantry note. All ticked → "All done! 🎉" block + "Start a new week".
+  other picked recipes; each row ≥ 64px is ONE link (circle, name, qty, "for …", "eBag ↗") to the
+  eBag search; only opening eBag ticks a row or card. A ticked row's circle becomes an undo button.
+  Ticked rows strike through, say "✓ Done", and stay in place. Footer: pantry note. All ticked →
+  "All done! 🎉 Now check out in your eBag basket." + accent link "Go to my eBag basket →"
+  (`https://ebag.bg/cart/`) + quiet text button "Start a new week" (two-tap confirm, resets after 4 s).
+  The recipe sheet's ingredients are plain text: shopping happens only on this list.
   Box bar CTA reads "Shopping list →". Home shows a one-line ink-2 hint while the box is empty.
 - **Cook mode:** full-screen, cream bg. Top: ✕, recipe title, "Стъпка 3 от 7" + progress dots.
   Centre: step text 30px. Above it, chips for the ingredients this step uses. Bottom: big ‹ ›

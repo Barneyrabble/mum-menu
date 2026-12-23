@@ -368,12 +368,6 @@ body.sheet-open { overflow: hidden; }
   break-inside: avoid;
 }
 .ing-qty { color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.ing-link {
-  display: inline-flex; align-items: center; gap: 4px;
-  color: var(--accent-text); font-weight: 600;
-  min-height: 44px; margin: -10px 0;
-}
-.ing-link svg { width: 18px; height: 18px; flex: none; }
 .pantry { margin-top: 8px; }
 .pantry summary {
   display: flex; align-items: center; justify-content: space-between;
@@ -433,6 +427,9 @@ body.sheet-open { overflow: hidden; }
 }
 .tick::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; }
 .tick:active { transform: scale(.92); }
+.srow > .tick { margin-left: 16px; }
+.srow > .tick + .srow-link { padding-left: 12px; border-radius: 0 var(--radius-card) var(--radius-card) 0; }
+.srow-link:active .tick { transform: scale(.92); }
 .tick svg { width: 24px; height: 24px; }
 .ticked .tick { background: var(--herb); color: #fff; box-shadow: none; }
 
@@ -451,7 +448,8 @@ body.sheet-open { overflow: hidden; }
 .scard-title { font: 600 1.25rem/1.625rem var(--font-round); text-wrap: balance; }
 .scard-sub { margin: 4px 0 0; color: var(--ink-2); font-size: 1rem; line-height: 1.5rem; }
 .btn-list { justify-self: stretch; min-height: 64px; font-size: 1.25rem; }
-.scard-hint { margin: -6px 0 0; color: var(--ink-2); font-size: .875rem; line-height: 1.125rem; text-align: center; }
+.scard-hint { margin: -4px 0 0; color: var(--ink); font-size: 1rem; line-height: 1.5rem; text-align: center; }
+.scard-hint strong { font-weight: 700; }
 .scard.ticked { background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
 .scard.ticked .scard-sub { color: var(--herb); font-weight: 600; }
 .scard.ticked .btn-list { background: var(--surface); color: var(--ink-2); box-shadow: inset 0 0 0 1.5px var(--line); }
@@ -459,15 +457,15 @@ body.sheet-open { overflow: hidden; }
 /* merged ingredient row */
 .srow {
   display: flex; align-items: center; gap: 4px;
-  min-height: 72px; padding-left: 16px;
+  min-height: 72px;
   background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow);
   transition: background-color 200ms ease-out;
 }
 .srow-link {
   flex: 1; min-width: 0; align-self: stretch;
   display: flex; align-items: center; gap: 16px;
-  min-height: 72px; padding: 12px 20px 12px 12px;
-  border-radius: 0 var(--radius-card) var(--radius-card) 0;
+  min-height: 72px; padding: 12px 20px 12px 16px;
+  border-radius: var(--radius-card);
   transition: background-color 150ms ease-out;
 }
 .srow-link:active { background: var(--bg); }
@@ -491,7 +489,15 @@ body.sheet-open { overflow: hidden; }
   animation: rise 250ms var(--ease);
 }
 .done-title { margin: 0; font: 700 1.75rem/2.125rem var(--font-round); color: var(--herb); text-wrap: balance; }
-.done .btn-secondary { background: var(--surface); box-shadow: none; }
+.btn-basket { min-height: 64px; font-size: 1.25rem; justify-self: center; }
+.btn-text {
+  min-height: 44px; padding: 0 16px;
+  border-radius: var(--radius-btn);
+  color: var(--ink-2); font: 600 1rem/1.25rem var(--font-round);
+  text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px;
+  transition: color 150ms ease-out;
+}
+.btn-text[data-armed] { color: var(--accent-text); text-decoration-color: currentColor; }
 .tip { margin: 32px 0 0; color: var(--ink-2); font-size: 1rem; text-align: center; text-wrap: pretty; }
 .shop-empty { padding-top: 96px; }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
@@ -574,10 +580,6 @@ body.sheet-open { overflow: hidden; }
 }
 .macros ul { display: contents; }
 .macros-label { font-size: .875rem; font-style: italic; }
-.ing-search {
-  text-decoration: underline; text-decoration-color: var(--line);
-  text-decoration-thickness: 2px; text-underline-offset: 4px;
-}
 /* ---------- Status ---------- */
 .status { padding: 120px var(--pad); text-align: center; color: var(--ink-2); }
 .status .btn-primary { margin-top: 24px; }

@@ -17,7 +17,6 @@ const icon = {
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.5 1.1 4.6 2.7C13.1 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
   close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
-  link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
 };
 
@@ -255,20 +254,23 @@ function mergeItems(rs) {
   return [...items.values()];
 }
 
-const tickBtn = (key, name, on) =>
-  `<button class="tick" type="button" data-toggle="${esc(key)}" aria-pressed="${on}" aria-label="${esc(on ? S.shopUntick(name) : S.shopTick(name))}">${icon.check}</button>`;
+/** Unticked: a plain circle inside the eBag link (only opening eBag ticks).
+ *  Ticked: a separate undo button, so a mistake can be put right. */
+const undoBtn = (key, name) =>
+  `<button class="tick" type="button" data-untick="${esc(key)}" aria-label="${esc(S.shopUntick(name))}">${icon.check}</button>`;
+const circle = '<span class="tick" aria-hidden="true"></span>';
 
 function listCardHTML(r, on) {
   const key = `r:${r.id}`;
   return `<li class="scard${on ? ' ticked' : ''}">
-    ${tickBtn(key, r.title, on)}
+    ${on ? undoBtn(key, r.title) : circle}
     <div class="scard-in">
       <div class="scard-head">
         <span class="sthumb"><img src="${esc(card(r).img)}" alt=""></span>
-        <div><h3 class="scard-title">${esc(r.title)}</h3><p class="scard-sub">${esc(on ? S.shopAdded : S.shopAllInOne)}</p></div>
+        <div><h3 class="scard-title">${esc(r.title)}</h3><p class="scard-sub">${esc(on ? S.shopTicked : S.shopAllInOne)}</p></div>
       </div>
       <a class="btn-primary btn-list" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-open="${esc(key)}">${esc(S.shopOpenList)}</a>
-      <p class="scard-hint">${esc(S.shopBuyAllHint)}</p>
+      <p class="scard-hint">${esc(S.shopBuyAllHint[0])}<span lang="ru"><strong>${esc(S.shopBuyAllHint[1])}</strong></span>${esc(S.shopBuyAllHint[2])}</p>
     </div>
   </li>`;
 }
@@ -277,8 +279,9 @@ function itemHTML(it, on) {
   const names = it.recipes.slice(0, it.recipes.length > 3 ? 2 : 3);
   const qty = mergedAmount(it.parts);
   return `<li class="srow${on ? ' ticked' : ''}">
-    ${tickBtn(it.key, it.name, on)}
+    ${on ? undoBtn(it.key, it.name) : ''}
     <a class="srow-link" href="${esc(searchUrl(it.query))}" target="_blank" rel="noopener" data-open="${esc(it.key)}" aria-label="${esc(S.shopOpen(it.name))}">
+      ${on ? '' : circle}
       <span class="srow-text">
         <span class="srow-name">${esc(it.name)}</span>
         <span class="srow-meta">${qty ? `${esc(qty)} · ` : ''}${esc(S.shopFor(names, it.recipes.length - names.length))}</span>
@@ -315,7 +318,8 @@ async function renderOrder() {
       ${
         allDone
           ? `<div class="done"><p class="done-title">${esc(S.shopDone)}</p>
-              <button class="btn-secondary" type="button" data-clear>${esc(S.shopNewWeek)}</button></div>`
+              <a class="btn-primary btn-basket" href="https://ebag.bg/cart/" target="_blank" rel="noopener">${esc(S.shopBasket)}</a>
+              <button class="btn-text" type="button" data-clear>${esc(S.shopNewWeek)}</button></div>`
           : `<p class="shop-intro">${esc(S.shopIntro)}</p>`
       }
       <div class="progress">
@@ -455,12 +459,7 @@ function amount(i) {
 const searchUrl = (q) => `https://ebag.bg/search/?products%5Bquery%5D=${encodeURIComponent(q)}`;
 
 function ingRow(i) {
-  const name = i.ebag_product_url
-    ? `<a class="ing-link" href="${esc(i.ebag_product_url)}" target="_blank" rel="noopener" aria-label="${esc(S.inEbag(i.name))}">${esc(i.name)}${icon.link}</a>`
-    : i.ebag_query
-      ? `<a class="ing-search" href="${esc(searchUrl(i.ebag_query))}" target="_blank" rel="noopener" aria-label="${esc(S.searchEbag(i.name))}">${esc(i.name)}</a>`
-      : esc(i.name);
-  return `<li class="ing"><span class="ing-name">${name}</span><span class="ing-qty">${esc(amount(i))}</span></li>`;
+  return `<li class="ing"><span class="ing-name">${esc(i.name)}</span><span class="ing-qty">${esc(amount(i))}</span></li>`;
 }
 
 function macrosHTML(n) {
@@ -674,13 +673,24 @@ document.addEventListener('click', (e) => {
     setTimeout(() => store.setTicked(open.dataset.open, true), 300);
     return;
   }
-  const toggle = e.target.closest('[data-toggle]');
-  if (toggle) {
-    const k = toggle.dataset.toggle;
-    store.setTicked(k, !store.isTicked(k));
+  const untick = e.target.closest('[data-untick]');
+  if (untick) {
+    store.setTicked(untick.dataset.untick, false);
     return;
   }
-  if (e.target.closest('[data-clear]')) {
+  const clear = e.target.closest('[data-clear]');
+  if (clear) {
+    // two-tap confirm, no dialog: first tap arms it for 4 s
+    if (!clear.dataset.armed) {
+      clear.dataset.armed = '1';
+      clear.textContent = S.shopClearConfirm;
+      setTimeout(() => {
+        if (!clear.isConnected) return;
+        delete clear.dataset.armed;
+        clear.textContent = S.shopNewWeek;
+      }, 4000);
+      return;
+    }
     store.clearBox();
     shopWasDone = false;
     location.replace(router.href.home());
