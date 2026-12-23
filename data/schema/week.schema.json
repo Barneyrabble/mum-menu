@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "week.schema.json",
+  "title": "Week menu",
+  "type": "object",
+  "required": ["id", "starts", "weekly", "inspiration"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[0-9]{4}-W[0-9]{2}$", "description": "ISO week; equals filename stem" },
+    "starts": { "type": "string", "format": "date", "description": "Monday of that ISO week" },
+    "weekly": { "type": "array", "items": { "type": "string" }, "minItems": 6, "maxItems": 12, "uniqueItems": true },
+    "inspiration": { "type": "array", "items": { "type": "string" }, "minItems": 3, "maxItems": 10, "uniqueItems": true },
+    "note": { "type": "string", "description": "Optional one-line Bulgarian theme, e.g. 'Седмица на тиквата'" }
+  }
+}

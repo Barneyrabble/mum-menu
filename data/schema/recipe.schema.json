@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "recipe.schema.json",
+  "title": "Recipe",
+  "type": "object",
+  "required": ["id", "title", "time_min", "difficulty", "servings", "tags", "image", "ingredients", "steps", "ebag_list_url", "source", "status", "added_by", "created"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Transliterated kebab-case; equals filename stem" },
+    "title": { "type": "string", "minLength": 3, "maxLength": 60, "description": "Bulgarian" },
+    "subtitle": { "type": "string", "maxLength": 90 },
+    "time_min": { "type": "integer", "minimum": 5, "maximum": 240, "description": "Total hands-on + cooking time" },
+    "difficulty": { "enum": ["лесна", "средна", "трудна"] },
+    "servings": { "const": 2 },
+    "tags": {
+      "type": "array", "uniqueItems": true,
+      "items": { "enum": ["бързо", "протеин", "фибри", "сезонно", "вегетарианско", "вдъхновение", "класика"] },
+      "description": "'бързо' iff time_min <= 25"
+    },
+    "season_months": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 12 }, "uniqueItems": true },
+    "image": {
+      "type": "object",
+      "required": ["src"],
+      "additionalProperties": false,
+      "properties": {
+        "src": { "type": "string", "description": "Repo-relative, e.g. images/<id>.jpg, or images/placeholder.svg" },
+        "credit": { "type": ["string", "null"] },
+        "license": { "type": ["string", "null"] },
+        "source_url": { "type": ["string", "null"] }
+      }
+    },
+    "ingredients": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["name", "qty", "unit", "pantry"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "qty": { "type": ["number", "string", "null"], "description": "Number, or string like '1/2'; null for 'на вкус'" },
+          "unit": { "enum": ["г", "кг", "мл", "л", "ч.л.", "с.л.", "ч.ч.", "бр.", "скилидка", "щипка", "връзка", "на вкус"] },
+          "pantry": { "type": "boolean" },
+          "ebag_product_url": { "type": ["string", "null"], "pattern": "^https://(www\\.)?ebag\\.bg/[a-z0-9-]+/[0-9]+$" }
+        }
+      }
+    },
+    "steps": {
+      "type": "array", "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "additionalProperties": false,
+        "properties": {
+          "text": { "type": "string", "minLength": 10 },
+          "uses": { "type": "array", "items": { "type": "integer", "minimum": 0 }, "description": "Indexes into ingredients[]" }
+        }
+      }
+    },
+    "ebag_list_url": { "type": ["string", "null"], "pattern": "^https://(www\\.)?ebag\\.bg/lists/public/[a-z0-9]+$" },
+    "nutrition_estimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "kcal": { "type": "number" }, "protein_g": { "type": "number" }, "fiber_g": { "type": "number" } },
+      "description": "Per serving, rough estimate; optional"
+    },
+    "source": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["adapted", "original", "mum", "ebag"] },
+        "notes": { "type": "string" },
+        "ref": { "type": "string", "description": "e.g. which cookbook / dish it's based on. Never copied text." }
+      }
+    },
+    "status": { "enum": ["live", "draft"] },
+    "added_by": { "enum": ["claude", "ryan", "mum"] },
+    "created": { "type": "string", "format": "date" }
+  }
+}
