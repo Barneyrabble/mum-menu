@@ -44,11 +44,14 @@ Spacing: 8px grid. Page padding 32px landscape / 24px portrait. Grid gap 24px.
   ♥ top-right. Below: title, meta row, primary CTA "＋ Добави в кошницата" (or "✓ В кошницата").
   Secondary "👩‍🍳 Готвя!". Ingredients (two columns in landscape), "Имаш ли у дома?" collapsed,
   steps. Photo credit tiny at bottom.
-- **Order screen:** title "Поръчка за седмицата". Numbered rows, one per picked recipe: thumb,
-  title, big button "Купи всички в eBag". After tapping, the row shows "✓ Добавено" (manual
-  confirm toggle; we can't detect the real cart). Under each button, small "Отвори в приложението"
-  (the `ebagbg://` fallback). Footer tip in ink-2: "Основни продукти като сол и олио не са
-  включени." Done state: "Готово! Приятно готвене 🍽" + clear-box button.
+- **Shopping list (`#/order`):** title "Your shopping list". Ink-2 intro line, "3 of 12 done" + thin
+  accent progress bar. "One-tap recipes" (recipes with an eBag list): card with thumb, title, big
+  accent link "Open on eBag →" (≥ 64px), hint 'tap the green "Купи всички" button'; tapping opens
+  eBag and ticks the card after 300 ms. "Everything else": ONE list merged by `ebag_query` across the
+  other picked recipes; each row ≥ 64px = 44px tick circle + a single link (name, qty, "for …",
+  "eBag ↗") to the eBag search; tapping it opens eBag and ticks the row. Ticked rows strike through
+  and stay in place. Footer: pantry note. All ticked → "All done! 🎉" block + "Start a new week".
+  Box bar CTA reads "Shopping list →". Home shows a one-line ink-2 hint while the box is empty.
 - **Cook mode:** full-screen, cream bg. Top: ✕, recipe title, "Стъпка 3 от 7" + progress dots.
   Centre: step text 30px. Above it, chips for the ingredients this step uses. Bottom: big ‹ ›
   buttons (≥ 72px tall) + swipe. Last step → "Добър апетит!" + ♥. Screen stays awake (Wake Lock).

@@ -1,7 +1,8 @@
-// Offline support. Shell: precached, served from cache and refreshed in the
-// background. data/: network first, cache fallback. images/: stale-while-revalidate.
+// Offline support. Shell (HTML/JS/CSS/manifest): network first so updates always show
+// when online, precached copy when offline. data/: network first, cache fallback.
+// images/: stale-while-revalidate.
 // Bump VERSION to drop every old cache (shell, data and images) on activate.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = `kg-shell-${VERSION}`;
 const DATA = `kg-data-${VERSION}`;
 const IMG = `kg-img-${VERSION}`;
@@ -22,7 +23,7 @@ const SHELL_FILES = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -64,21 +65,20 @@ async function staleWhileRevalidate(req, event) {
   return (await refresh) || Response.error();
 }
 
-async function shell(req, event) {
+async function shell(req) {
   const cache = await caches.open(SHELL);
-  const key = req.mode === 'navigate' ? 'index.html' : req;
-  const hit = await cache.match(key, { ignoreSearch: true });
-  const refresh = fetch(req)
-    .then((res) => {
-      if (res.ok) cache.put(key, res.clone());
-      return res;
-    })
-    .catch(() => null);
-  if (hit) {
-    event.waitUntil(refresh);
-    return hit;
+  const nav = req.mode === 'navigate';
+  const key = nav ? 'index.html' : req;
+  try {
+    // A navigate Request can't be re-initialised, so fetch its URL instead.
+    const res = await (nav ? fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' }) : fetch(req, { cache: 'no-cache' }));
+    if (res.ok) await cache.put(key, res.clone());
+    return res;
+  } catch (err) {
+    const hit = await cache.match(key, { ignoreSearch: true });
+    if (hit) return hit;
+    throw err;
   }
-  return (await refresh) || Response.error();
 }
 
 self.addEventListener('fetch', (e) => {
@@ -89,5 +89,5 @@ self.addEventListener('fetch', (e) => {
   const path = url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (path.startsWith('data/')) e.respondWith(networkFirst(req));
   else if (path.startsWith('images/')) e.respondWith(staleWhileRevalidate(req, e));
-  else e.respondWith(shell(req, e));
+  else e.respondWith(shell(req));
 });

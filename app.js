@@ -160,6 +160,7 @@ function renderHome() {
     </div></header>
     <main>
       <nav class="filters" aria-label="${esc(S.filtersLabel)}">${filters}</nav>
+      <p class="wrap home-hint"${store.box().length ? ' hidden' : ''}>${esc(S.homeHint)}</p>
       <div class="wrap">${sections || `<p class="empty">${esc(S.filterEmpty)}</p>`}</div>
     </main>`;
 }
@@ -182,6 +183,8 @@ async function renderFavs() {
 
 /** Sync card selected state in place (keeps scroll + animations). */
 function syncCards() {
+  const hint = $app.querySelector('.home-hint');
+  if (hint) hint.hidden = store.box().length > 0;
   $app.querySelectorAll('.card').forEach((el) => {
     const id = el.dataset.id;
     const sel = store.inBox(id);
@@ -220,62 +223,122 @@ function renderError() {
 }
 
 
-// ---------- order screen ----------
-const appLink = (url) => url.replace(/^https:\/\/(www\.)?ebag\.bg\//, 'ebagbg:///');
+// ---------- shopping list (#/order) ----------
+/** "Lemon and garlic chicken with parsley rice" → "Lemon and garlic chicken". */
+const shortTitle = (t) => t.split(/,|\s+(?:with|in|on|done|finished)\s+/i)[0].trim();
+
+/** Sum quantities per unit: "400 g", or "400 g + 1" when units differ. */
+function mergedAmount(parts) {
+  const byUnit = new Map();
+  for (const p of parts) {
+    if (p.unit === 'to taste' || p.qty == null) continue;
+    const prev = byUnit.get(p.unit);
+    byUnit.set(p.unit, typeof prev === 'number' && typeof p.qty === 'number' ? Math.round((prev + p.qty) * 100) / 100 : prev ?? p.qty);
+  }
+  return [...byUnit].map(([unit, qty]) => amount({ qty, unit })).join(' + ');
+}
+
+/** One row per ebag_query across every picked recipe that has no eBag list. */
+function mergeItems(rs) {
+  const items = new Map();
+  for (const r of rs) {
+    for (const i of r.ingredients) {
+      if (i.pantry) continue;
+      const q = i.ebag_query || i.name;
+      if (!items.has(q)) items.set(q, { key: `q:${q}`, query: q, name: i.name, parts: [], recipes: [] });
+      const it = items.get(q);
+      it.parts.push(i);
+      const t = shortTitle(r.title);
+      if (!it.recipes.includes(t)) it.recipes.push(t);
+    }
+  }
+  return [...items.values()];
+}
+
+const tickBtn = (key, name, on) =>
+  `<button class="tick" type="button" data-toggle="${esc(key)}" aria-pressed="${on}" aria-label="${esc(on ? S.shopUntick(name) : S.shopTick(name))}">${icon.check}</button>`;
+
+function listCardHTML(r, on) {
+  const key = `r:${r.id}`;
+  return `<li class="scard${on ? ' ticked' : ''}">
+    ${tickBtn(key, r.title, on)}
+    <div class="scard-in">
+      <div class="scard-head">
+        <span class="sthumb"><img src="${esc(card(r).img)}" alt=""></span>
+        <div><h3 class="scard-title">${esc(r.title)}</h3><p class="scard-sub">${esc(on ? S.shopAdded : S.shopAllInOne)}</p></div>
+      </div>
+      <a class="btn-primary btn-list" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-open="${esc(key)}">${esc(S.shopOpenList)}</a>
+      <p class="scard-hint">${esc(S.shopBuyAllHint)}</p>
+    </div>
+  </li>`;
+}
+
+function itemHTML(it, on) {
+  const names = it.recipes.slice(0, it.recipes.length > 3 ? 2 : 3);
+  const qty = mergedAmount(it.parts);
+  return `<li class="srow${on ? ' ticked' : ''}">
+    ${tickBtn(it.key, it.name, on)}
+    <a class="srow-link" href="${esc(searchUrl(it.query))}" target="_blank" rel="noopener" data-open="${esc(it.key)}" aria-label="${esc(S.shopOpen(it.name))}">
+      <span class="srow-text">
+        <span class="srow-name">${esc(it.name)}</span>
+        <span class="srow-meta">${qty ? `${esc(qty)} · ` : ''}${esc(S.shopFor(names, it.recipes.length - names.length))}</span>
+      </span>
+      <span class="srow-go">${esc(S.shopEbag)}</span>
+    </a>
+  </li>`;
+}
+
+let shopWasDone = false;
 
 async function renderOrder() {
   const ids = store.box();
+  const head = `<header class="topbar"><div class="wrap narrow">
+      <h1 class="topbar-title"><a class="icon-btn plain" href="${router.href.home()}" aria-label="${esc(S.back)}">${icon.back}</a>${esc(S.shopTitle)}</h1>
+    </div></header>`;
   if (!ids.length) {
-    location.replace(router.href.home());
+    $app.innerHTML = `${head}<main class="wrap shop"><div class="status shop-empty"><p>${esc(S.shopEmpty)}</p>
+      <a class="btn-primary" href="${router.href.home()}">${esc(S.shopPick)}</a></div></main>`;
     return;
   }
   const rs = (await Promise.all(ids.map((id) => getRecipe(id).catch(() => null)))).filter(Boolean);
   if (route.name !== 'order') return;
-  const done = store.ordered();
-  const allDone = rs.length > 0 && rs.every((r) => done.includes(r.id));
-  const rows = rs
-    .map((r, n) => {
-      const c = card(r);
-      const ticked = done.includes(r.id);
-      let act;
-      let find = '';
-      if (!r.ebag_list_url && !ticked) {
-        const chips = r.ingredients
-          .filter((i) => !i.pantry)
-          .map((i) => `<li><a class="find-chip" href="${esc(searchUrl(i.ebag_query || i.name))}" target="_blank" rel="noopener" aria-label="${esc(S.searchEbag(i.name))}">${esc(i.name)}${icon.link}</a></li>`)
-          .join('');
-        find = `<div class="ofind"><span class="ofind-label">${esc(S.findOnEbag)}</span><ul>${chips}</ul></div>`;
-      }
-      if (ticked)
-        act = `<button class="btn-done" type="button" data-untick="${esc(r.id)}" aria-label="${esc(S.addedLabel(r.title))}">${icon.check}${esc(S.added)}</button>`;
-      else if (!r.ebag_list_url)
-        act = `<button class="btn-secondary btn-mark" type="button" data-mark="${esc(r.id)}">${esc(S.markAdded)}</button>`;
-      else
-        act = `<a class="btn-primary btn-ebag" href="${esc(r.ebag_list_url)}" target="_blank" rel="noopener" data-tick="${esc(r.id)}">${esc(S.buyAll)}</a>
-          <a class="app-link" href="${esc(appLink(r.ebag_list_url))}" data-tick="${esc(r.id)}">${esc(S.openInApp)}</a>`;
-      return `<li class="orow${ticked ? ' ticked' : ''}">
-        <span class="onum" aria-hidden="true">${ticked ? icon.check : n + 1}</span>
-        <a class="othumb" href="${router.href.recipe(r.id)}" tabindex="-1" aria-hidden="true"><img src="${esc(c.img)}" alt=""></a>
-        <h2 class="otitle"><a href="${router.href.recipe(r.id)}">${esc(r.title)}</a></h2>
-        <div class="oact">${act}</div>
-        ${find}
-      </li>`;
-    })
-    .join('');
-  $app.innerHTML = `
-    <header class="topbar"><div class="wrap narrow">
-      <h1 class="topbar-title"><a class="icon-btn plain" href="${router.href.home()}" aria-label="${esc(S.back)}">${icon.back}</a>${esc(S.orderTitle)}</h1>
-    </div></header>
-    <main class="wrap order">
-      <ol class="orows">${rows}</ol>
+  const lists = rs.filter((r) => r.ebag_list_url);
+  const items = mergeItems(rs.filter((r) => !r.ebag_list_url));
+  const ticked = new Set(store.ticked());
+  const keys = [...lists.map((r) => `r:${r.id}`), ...items.map((it) => it.key)];
+  const doneN = keys.filter((k) => ticked.has(k)).length;
+  const allDone = keys.length > 0 && doneN === keys.length;
+  const pct = keys.length ? Math.round((doneN / keys.length) * 100) : 0;
+  const y = scrollY;
+  $app.innerHTML = `${head}
+    <main class="wrap shop">
       ${
         allDone
-          ? `<div class="done"><p class="done-title">${esc(S.done)}</p>
-              <button class="btn-secondary" type="button" data-clear>${esc(S.clearBox)}</button></div>`
+          ? `<div class="done"><p class="done-title">${esc(S.shopDone)}</p>
+              <button class="btn-secondary" type="button" data-clear>${esc(S.shopNewWeek)}</button></div>`
+          : `<p class="shop-intro">${esc(S.shopIntro)}</p>`
+      }
+      <div class="progress">
+        <p class="progress-text">${esc(S.shopProgress(doneN, keys.length))}</p>
+        <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${keys.length}" aria-valuenow="${doneN}"><span style="width:${pct}%"></span></div>
+      </div>
+      ${
+        lists.length
+          ? `<section class="shop-sec"><h2 class="shop-h">${esc(S.shopOneTap)}</h2>
+              <ul class="scards">${lists.map((r) => listCardHTML(r, ticked.has(`r:${r.id}`))).join('')}</ul></section>`
           : ''
       }
-      <p class="tip">${esc(S.pantryTip)}</p>
+      ${
+        items.length
+          ? `<section class="shop-sec">${lists.length ? `<h2 class="shop-h">${esc(S.shopRest)}</h2>` : ''}
+              <ul class="srows">${items.map((it) => itemHTML(it, ticked.has(it.key))).join('')}</ul></section>`
+          : ''
+      }
+      <p class="tip">${esc(S.shopPantry)}</p>
     </main>`;
+  if (allDone && !shopWasDone) scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' });
+  else scrollTo(0, y);
+  shopWasDone = allDone;
 }
 
 // ---------- cook mode ----------
@@ -605,24 +668,21 @@ document.addEventListener('click', (e) => {
     $app.querySelector('.filters').scrollLeft = x;
     return;
   }
-  const tick = e.target.closest('[data-tick]');
-  if (tick) {
-    // let the link open eBag, then mark the row (we can't see her real cart)
-    setTimeout(() => store.setOrdered(tick.dataset.tick, true), 300);
+  const open = e.target.closest('[data-open]');
+  if (open) {
+    // let the link open eBag, then tick it off (we can't see her real basket)
+    setTimeout(() => store.setTicked(open.dataset.open, true), 300);
     return;
   }
-  const mark = e.target.closest('[data-mark]');
-  if (mark) {
-    store.setOrdered(mark.dataset.mark, true);
-    return;
-  }
-  const untick = e.target.closest('[data-untick]');
-  if (untick) {
-    store.setOrdered(untick.dataset.untick, false);
+  const toggle = e.target.closest('[data-toggle]');
+  if (toggle) {
+    const k = toggle.dataset.toggle;
+    store.setTicked(k, !store.isTicked(k));
     return;
   }
   if (e.target.closest('[data-clear]')) {
     store.clearBox();
+    shopWasDone = false;
     location.replace(router.href.home());
     return;
   }
@@ -690,7 +750,26 @@ store.onChange(() => {
 });
 
 // ---------- offline ----------
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  // A new worker took over (e.g. after a deploy): reload once so the fresh shell shows.
+  // Skip the very first install, and never reload twice within 10 s (loop guard).
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    let last = 0;
+    try {
+      last = Number(sessionStorage.getItem('kg.swReload')) || 0;
+      if (Date.now() - last < 10000) return;
+      sessionStorage.setItem('kg.swReload', String(Date.now()));
+    } catch {
+      /* no sessionStorage: the in-memory flag still guards this page */
+    }
+    reloading = true;
+    location.reload();
+  });
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 
 /** Fetch every card photo of the week once, so the service worker has them offline. */
 function warmCache(srcs) {

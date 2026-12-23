@@ -1,6 +1,6 @@
 // localStorage state, prefix `kg.` (SPEC § State).
 // kg.box     { week, ids }  resets when the week changes
-// kg.ordered { week, ids }  rows ticked "✓ Added" this week
+// kg.shop    { week, ticked }  shopping-list ticks: "r:<recipeId>" | "q:<ebag_query>"
 // kg.favs    [ids]
 
 const P = 'kg.';
@@ -35,9 +35,14 @@ function weekList(key) {
 /** Bind week-scoped state to the loaded week; stale picks/ticks are dropped. */
 export function setWeek(id) {
   week = id;
-  for (const key of ['box', 'ordered']) {
-    const v = read(key, null);
-    if (v && v.week !== id) write(key, { week: id, ids: [] });
+  const b = read('box', null);
+  if (b && b.week !== id) write('box', { week: id, ids: [] });
+  const s = read('shop', null);
+  if (s && s.week !== id) write('shop', { week: id, ticked: [] });
+  try {
+    localStorage.removeItem(P + 'ordered'); // replaced by kg.shop
+  } catch {
+    /* blocked storage */
   }
 }
 
@@ -49,19 +54,25 @@ export function toggleBox(id) {
   const ids = box();
   const next = ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id];
   write('box', { week, ids: next });
-  if (!next.includes(id)) setOrdered(id, false);
+  if (!next.length) write('shop', { week, ticked: [] });
   emit();
 }
+/** Empty the box and every shopping-list tick. */
 export function clearBox() {
   write('box', { week, ids: [] });
-  write('ordered', { week, ids: [] });
+  write('shop', { week, ticked: [] });
   emit();
 }
 
-export const ordered = () => weekList('ordered');
-export function setOrdered(id, on) {
-  const ids = ordered().filter((x) => x !== id);
-  write('ordered', { week, ids: on ? [...ids, id] : ids });
+export function ticked() {
+  const v = read('shop', null);
+  if (!v || v.week !== week || !Array.isArray(v.ticked)) return [];
+  return v.ticked;
+}
+export const isTicked = (key) => ticked().includes(key);
+export function setTicked(key, on) {
+  const keys = ticked().filter((k) => k !== key);
+  write('shop', { week, ticked: on ? [...keys, key] : keys });
   emit();
 }
 

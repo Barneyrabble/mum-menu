@@ -5,13 +5,13 @@
 |---|---|
 | `#/` | Home: current week |
 | `#/r/<id>` | Recipe sheet |
-| `#/order` | Order screen |
+| `#/order` | Shopping list |
 | `#/cook/<id>/<n>` | Cook mode, step n (1-based) |
 | `#/favs` | Любими (from `data/index.json`) |
 
 ## State (`localStorage`, prefix `kg.`)
 - `kg.box`: `{ week: "2027-W01", ids: [...] }`. Resets automatically when the week changes.
-- `kg.ordered`: ids ticked "✓ Добавено" this week.
+- `kg.shop`: `{ week, ticked: ["r:<recipeId>", "q:<ebag_query>"] }`: shopping-list ticks. Resets with the week or when the box is cleared. (Replaces `kg.ordered`.)
 - `kg.favs`: ids.
 
 ## Filters (Home)
