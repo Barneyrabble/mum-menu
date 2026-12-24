@@ -1,0 +1,169 @@
+{
+  "id": "cod-chorizo-white-beans",
+  "title": "Cod with white beans in smoky chorizo oil",
+  "subtitle": "Flaky cod on creamy beans, glossed with paprika-red oil rendered from chorizo",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cod fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "филе от треска",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chorizo",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чоризо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White beans, tinned",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бял боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the chorizo into coins and cook in a wide pan over a medium heat with the olive oil for 3 minutes, until the fat runs red and the edges crisp. Lift the chorizo out and keep the oil in the pan.",
+      "uses": [
+        1,
+        8
+      ]
+    },
+    {
+      "text": "Add the finely sliced onion to the chorizo oil with a pinch of salt and cook for 6 minutes until soft. Stir in the garlic and paprika for 30 seconds.",
+      "uses": [
+        3,
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Tip in the drained, rinsed beans, the halved cherry tomatoes and 100 ml water. Simmer for 6 minutes, squashing a few beans against the pan to make it creamy.",
+      "uses": [
+        2,
+        5
+      ]
+    },
+    {
+      "text": "Season the cod with salt and pepper and nestle it into the beans. Cover and cook gently for 6–8 minutes until the fish is opaque and flakes with a fork.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Return the chorizo to the pan, squeeze over half the lemon and scatter with chopped parsley. Serve with the other lemon half for the table.",
+      "uses": [
+        1,
+        6,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 48,
+    "carbs_g": 30,
+    "fat_g": 20,
+    "fiber_g": 9
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (BBC Good Food and Serious Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

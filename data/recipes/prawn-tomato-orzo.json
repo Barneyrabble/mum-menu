@@ -1,0 +1,157 @@
+{
+  "id": "prawn-tomato-orzo",
+  "title": "Prawn & tomato orzo with garlic, chilli & basil",
+  "subtitle": "One pan, pasta that cooks in the sauce, juicy prawns on top",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Raw peeled king prawns",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скариди обелени",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Orzo (or any small pasta)",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ризони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tinned tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the finely chopped onion in the olive oil in a deep pan over a medium heat for 5 minutes. Add the sliced garlic and chilli flakes and stir for 30 seconds.",
+      "uses": [
+        3,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Add the tomatoes and a tomato-tin of hot water with the stock cube crumbled in. Bring to a simmer.",
+      "uses": [
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Stir in the orzo and simmer for 9–10 minutes, stirring often so it does not catch, until the pasta is just tender and the sauce is thick. Add a splash of water if it gets too dry.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Season the prawns, then lay them on top, cover and cook 3–4 minutes until pink and curled. If orzo is hard to find, small pasta shapes or broken spaghetti work too.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Finish with the lemon zest and juice and a handful of torn basil, then bring the pan to the table.",
+      "uses": [
+        5,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 34,
+    "carbs_g": 78,
+    "fat_g": 10,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (RecipeTin Eats and BBC Good Food style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

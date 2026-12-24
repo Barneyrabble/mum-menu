@@ -1,0 +1,163 @@
+{
+  "id": "baked-sea-bass-lemon-olives",
+  "title": "Baked sea bass (lavrak) with lemon, olives & potatoes",
+  "subtitle": "Whole fish roasted over crisp potatoes with tomatoes, thyme and salty olives",
+  "time_min": 55,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Whole sea bass, gutted and scaled",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лаврак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kalamata olives",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "маслини каламата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 210 °C (190 °C fan). Slice the potatoes into thin rounds, toss on a large tray with 2 tbsp olive oil, half the thyme, salt and pepper, and roast for 15 minutes.",
+      "uses": [
+        1,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Pat the fish dry inside and out. Slash each side two or three times to the bone, season well and stuff the bellies with lemon slices, crushed garlic and a few parsley stalks.",
+      "uses": [
+        0,
+        2,
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Rub the fish with the remaining oil. Lay on top of the part-cooked potatoes and add the halved tomatoes and olives around them.",
+      "uses": [
+        0,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "text": "Bake for 20–25 minutes until the flesh is opaque and lifts easily off the bone near the backbone. A probe should read about 63 °C.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Squeeze over any remaining lemon, scatter with chopped parsley and serve the fish whole at the table, lifting fillets off the bone as you go.",
+      "uses": [
+        2,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 620,
+    "protein_g": 38,
+    "carbs_g": 38,
+    "fat_g": 30,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Greek and Mediterranean classics; BBC Good Food and Jamie Oliver style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

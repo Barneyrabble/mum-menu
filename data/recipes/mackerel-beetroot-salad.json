@@ -1,0 +1,172 @@
+{
+  "id": "mackerel-beetroot-salad",
+  "title": "Grilled mackerel with beetroot salad & horseradish cream",
+  "subtitle": "Crisp-skinned oily fish against sweet beetroot and a sharp, creamy horseradish dressing",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Mackerel fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скумрия филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooked beetroot",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "цвекло варено",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Horseradish from a jar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "хрян",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rocket",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "рукола",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the grill to its highest setting. Slice the red onion thinly and leave it in the vinegar with a pinch of salt to soften and pickle lightly.",
+      "uses": [
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Stir the yoghurt with the horseradish, half the lemon juice, chopped dill and a pinch of salt. Taste and add more horseradish if you like it fierce.",
+      "uses": [
+        3,
+        4,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "text": "Cut the beetroot into wedges and toss with the pickled onion, rocket, 1 tbsp olive oil and pepper.",
+      "uses": [
+        1,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Pat the mackerel dry, rub the skin with the remaining oil and season. Grill skin-side up for 4–5 minutes until the skin blisters and the flesh is opaque. No need to turn it.",
+      "uses": [
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Pile the salad on plates, lay the mackerel on top and spoon over the horseradish cream. Finish with a squeeze of lemon.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 600,
+    "protein_g": 34,
+    "carbs_g": 16,
+    "fat_g": 44,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (BBC Good Food and Ottolenghi-style beetroot salads style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

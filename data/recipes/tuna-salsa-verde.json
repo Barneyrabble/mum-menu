@@ -1,0 +1,190 @@
+{
+  "id": "tuna-salsa-verde",
+  "title": "Seared tuna steaks with punchy salsa verde",
+  "subtitle": "Blushing-pink tuna, new potatoes, green beans and a sharp caper and anchovy herb sauce",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Tuna steaks",
+      "qty": 320,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "риба тон стек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "малки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен боб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh mint",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "мента",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Capers",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "каперси",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Anchovy fillets",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "аншоа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица Дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 5,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the potatoes in well-salted water for 12–15 minutes until tender, adding the trimmed green beans for the final 4 minutes. Drain.",
+      "uses": [
+        1,
+        2,
+        12
+      ]
+    },
+    {
+      "text": "Make the salsa verde: finely chop the parsley, mint, capers, anchovies and garlic, then stir in the mustard, vinegar and 4 tbsp olive oil. Add lemon juice to taste. It should be loose, sharp and very green.",
+      "uses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Take the tuna out of the fridge 10 minutes ahead (thaw fully first if frozen), pat very dry, brush with the last tbsp of oil and season generously.",
+      "uses": [
+        0,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Heat a heavy pan until smoking hot. Sear the tuna for 1–2 minutes per side so it stays pink in the middle (cook it longer if you prefer it well done). Rest for 2 minutes.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Slice the tuna thickly, serve on the potatoes and beans, and spoon over plenty of salsa verde.",
+      "uses": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 50,
+    "carbs_g": 34,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Serious Eats and BBC Good Food (salsa verde) style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

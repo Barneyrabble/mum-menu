@@ -1,0 +1,166 @@
+{
+  "id": "salmon-potato-traybake",
+  "title": "Salmon traybake with crispy potatoes & dill yoghurt",
+  "subtitle": "One tray, golden lemony potatoes, flaky salmon and a cool herby yoghurt to finish",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Baby potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "малки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salmon fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сьомга филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Greek yoghurt",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гръцко кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 220 °C (200 °C fan). Halve the potatoes, or quarter any big ones, so the pieces are all about the same size.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Toss the potatoes on a large tray with 2 tbsp olive oil, the paprika, the sliced garlic, salt and pepper. Roast for 25 minutes, turning once, until golden at the edges.",
+      "uses": [
+        0,
+        3,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Pat the salmon dry, rub with the last tbsp of oil and season. Slice half the lemon into rounds.",
+      "uses": [
+        1,
+        2,
+        6,
+        8
+      ]
+    },
+    {
+      "text": "Push the potatoes aside, add the salmon and lemon rounds to the tray, and roast 10–12 minutes until the salmon flakes easily and is opaque all the way through.",
+      "uses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "While it roasts, chop most of the dill and stir it into the yoghurt with the juice of the other lemon half, a pinch of salt and a splash of cold water to loosen it.",
+      "uses": [
+        2,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Serve the salmon and potatoes straight from the tray, with a big spoonful of dill yoghurt and the leftover dill scattered over.",
+      "uses": [
+        4,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 42,
+    "carbs_g": 45,
+    "fat_g": 35,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (BBC Good Food and RecipeTin Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

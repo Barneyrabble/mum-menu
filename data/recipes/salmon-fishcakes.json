@@ -1,0 +1,175 @@
+{
+  "id": "salmon-fishcakes",
+  "title": "Salmon fishcakes with crisp crumbs & lemon-caper mayo",
+  "subtitle": "Soft, herby salmon and potato cakes in a crunchy crust, with a tangy dip",
+  "time_min": 50,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Salmon fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сьомга филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mayonnaise",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "майонеза",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Capers",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "каперси",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel and chunk the potatoes and boil in salted water for 15 minutes until soft. Drain well, let the steam escape for a couple of minutes, then mash until smooth with no lumps.",
+      "uses": [
+        1,
+        11
+      ]
+    },
+    {
+      "text": "Poach the salmon in barely simmering salted water for 7–8 minutes until just opaque. Drain, then flake into the mash, discarding the skin and any bones.",
+      "uses": [
+        0,
+        11
+      ]
+    },
+    {
+      "text": "Add the sliced spring onions, chopped dill, the zest of the lemon, pepper and plenty of salt. Mix gently, shape into 4 fat patties and chill for 15 minutes so they hold together.",
+      "uses": [
+        2,
+        3,
+        4,
+        11
+      ]
+    },
+    {
+      "text": "Dust each patty with flour, dip in the beaten egg, then press into the breadcrumbs until fully coated.",
+      "uses": [
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Shallow-fry in the oil over a medium heat for 3–4 minutes a side, until deep golden and hot through the middle.",
+      "uses": [
+        10
+      ]
+    },
+    {
+      "text": "Stir the mayo with the chopped capers and a good squeeze of lemon juice. Serve beside the hot fishcakes with lemon wedges.",
+      "uses": [
+        4,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 38,
+    "carbs_g": 62,
+    "fat_g": 36,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (BBC Good Food and RecipeTin Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

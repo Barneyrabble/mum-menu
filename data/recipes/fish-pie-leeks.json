@@ -1,0 +1,193 @@
+{
+  "id": "fish-pie-leeks",
+  "title": "Creamy fish pie with leeks & a golden cheesy mash top",
+  "subtitle": "Fish poached in milk, a leek and parsley sauce, a ridged mash lid baked golden",
+  "time_min": 75,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cod or hake fillet",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "филе от треска",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salmon fillet",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сьомга филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Leek",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Whole milk",
+      "qty": 450,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval, grated",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 60,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 25,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Nutmeg",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C (180 °C fan). Peel and chunk the potatoes, cover with salted water and boil for 15–20 minutes until a knife slides in with no resistance.",
+      "uses": [
+        4,
+        12
+      ]
+    },
+    {
+      "text": "Meanwhile put the fish, skinned and cut into big chunks, in a wide pan with the milk and bay leaf. Heat until barely simmering and poach 4–5 minutes until just opaque. Strain, saving every drop of milk.",
+      "uses": [
+        0,
+        1,
+        3,
+        10
+      ]
+    },
+    {
+      "text": "Melt 30 g butter in a pan and cook the sliced leek for 5 minutes until soft. Stir in the flour for a minute, then whisk in the warm poaching milk bit by bit until you have a smooth, thick sauce. Simmer 3 minutes.",
+      "uses": [
+        2,
+        3,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Season the sauce with nutmeg, pepper and a little salt. Fold in the peas, chopped parsley and the fish, trying not to break up the chunks too much. Tip into a baking dish.",
+      "uses": [
+        0,
+        6,
+        7,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Mash the potatoes with the remaining butter and a splash of milk until smooth and season well. Spread over the filling, rough it up with a fork and scatter with the grated kashkaval.",
+      "uses": [
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Bake for 25 minutes until bubbling at the edges and golden on top. Rest 5 minutes before serving.",
+      "uses": [
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 45,
+    "carbs_g": 70,
+    "fat_g": 32,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (BBC Good Food and Jamie Oliver (fish pie) style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
