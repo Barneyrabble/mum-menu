@@ -1,0 +1,155 @@
+{
+  "id": "egg-fried-rice",
+  "title": "Egg fried rice with peas and crispy garlic",
+  "subtitle": "Fluffy, wok-fried rice with soft egg, sweet peas and a golden garlic crunch",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "vegetarian"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Long-grain or jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз жасмин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Toasted sesame oil",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "сусамово олио",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and white or black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes. Spread it out on a tray and leave 10 minutes to cool and dry. Leftover cold rice is even better, so use it if you have it.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Thinly slice the garlic and the spring onions, keeping the green and white parts apart. Beat the eggs with a pinch of salt.",
+      "uses": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a wok or large frying pan over a medium heat and fry the garlic slices for 1 minute until pale gold and crisp. Lift out onto kitchen paper.",
+      "uses": [
+        7,
+        4
+      ]
+    },
+    {
+      "text": "Turn up the heat, add 1 tbsp oil and pour in the eggs. Stir for 30 seconds until just set and push to one side.",
+      "uses": [
+        7,
+        1
+      ]
+    },
+    {
+      "text": "Add the last of the oil, the white spring onion and the rice. Stir-fry hard for 3 minutes, breaking up any lumps, until it is hot and starts to jump in the pan.",
+      "uses": [
+        7,
+        3,
+        0
+      ]
+    },
+    {
+      "text": "Add the peas, soy sauce and pepper and cook 2 minutes. Break the egg into the rice, then finish with the sesame oil, green spring onion and crispy garlic. No sesame oil? Skip it.",
+      "uses": [
+        2,
+        5,
+        6,
+        3,
+        4,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic egg fried rice; cross-checked with RecipeTin Eats and America's Test Kitchen"
+  },
+  "nutrition_estimate": {
+    "kcal": 610,
+    "protein_g": 23,
+    "carbs_g": 86,
+    "fat_g": 20,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

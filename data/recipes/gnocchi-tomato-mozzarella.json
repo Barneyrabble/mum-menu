@@ -1,0 +1,156 @@
+{
+  "id": "gnocchi-tomato-mozzarella",
+  "title": "Gnocchi in garlicky tomato sauce with molten mozzarella",
+  "subtitle": "Pillowy gnocchi, a quick basil tomato sauce and a bubbling cheesy top",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "vegetarian"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Potato gnocchi",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ньоки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Passata or tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mozzarella ball",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "моцарела",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 20,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the grill to high. Warm the oil in an ovenproof frying pan over a medium heat and cook the sliced garlic and chilli flakes for 30 seconds.",
+      "uses": [
+        6,
+        2,
+        8
+      ]
+    },
+    {
+      "text": "Pour in the tomatoes, add the sugar and season. Simmer for 8 minutes until thickened and glossy.",
+      "uses": [
+        1,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Meanwhile, boil the gnocchi in salted water for 2–3 minutes until they float, then drain.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Tip the gnocchi into the sauce with half the torn basil and stir gently to coat.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Tear the mozzarella over the top and add the grated parmesan. Grill for 4–5 minutes until bubbling with golden patches.",
+      "uses": [
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Scatter over the remaining basil and take the pan straight to the table. Watch out, the handle will be hot.",
+      "uses": [
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic baked gnocchi with tomato and mozzarella; cross-checked with BBC Good Food Middle East and Rukmini Iyer"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 28,
+    "carbs_g": 92,
+    "fat_g": 22,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

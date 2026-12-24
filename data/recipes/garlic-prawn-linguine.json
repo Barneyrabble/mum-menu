@@ -1,0 +1,162 @@
+{
+  "id": "garlic-prawn-linguine",
+  "title": "Garlic prawn linguine with chilli and lemon butter",
+  "subtitle": "Plump prawns, a glossy garlicky sauce and a bright squeeze of lemon",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Linguine",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "лингуини",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Raw peeled king prawns",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скариди обелени",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh red chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 75,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 25,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the linguine in well-salted boiling water until al dente, about 10 minutes. Keep a mugful of pasta water, then drain.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Meanwhile, pat the prawns dry and season them. Slice the garlic thinly, deseed and finely chop the chilli, and chop the parsley.",
+      "uses": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in a large frying pan over a high heat and fry the prawns for 1–2 minutes a side until pink and opaque all the way through. Lift them onto a plate.",
+      "uses": [
+        8,
+        1
+      ]
+    },
+    {
+      "text": "Turn the heat to medium, add half the butter, the garlic and chilli and cook for 30 seconds until fragrant but not browned. Pour in the wine and let it bubble for 1 minute. No wine? Use a splash of pasta water.",
+      "uses": [
+        7,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Add the linguine, the rest of the butter, the lemon zest and juice and a splash of pasta water. Toss until the sauce clings to the pasta.",
+      "uses": [
+        0,
+        7,
+        4
+      ]
+    },
+    {
+      "text": "Return the prawns with the parsley, toss for 20 seconds and serve at once.",
+      "uses": [
+        1,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic garlic prawn linguine; cross-checked with BBC Good Food Middle East and Jamie Oliver"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 35,
+    "carbs_g": 80,
+    "fat_g": 19,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

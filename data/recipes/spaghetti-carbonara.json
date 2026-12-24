@@ -1,0 +1,124 @@
+{
+  "id": "spaghetti-carbonara",
+  "title": "Spaghetti carbonara with crackling pancetta",
+  "subtitle": "Silky egg-and-cheese sauce, no cream, and a really peppery finish in 20 minutes",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Spaghetti",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спагети",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pancetta or smoked bacon, diced",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "панчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan, finely grated",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper, freshly ground",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Bring a large pan of well-salted water to the boil and cook the spaghetti until just al dente, about 9–10 minutes. Scoop out a mugful of the pasta water before draining.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "While it cooks, fry the pancetta in a dry wide pan over a medium heat for 6–7 minutes until golden and crisp. Take the pan off the heat.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Beat the eggs in a bowl with the parmesan and plenty of black pepper until it looks like a thick paste.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Tip the drained spaghetti into the pancetta pan, still off the heat, and toss to coat in the fat.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Pour in the egg mixture with a splash of pasta water and toss constantly for about 1 minute until the sauce turns glossy and creamy. Add more water a spoonful at a time if it looks thick. Never put it back on the heat or the eggs will scramble.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Serve straight away with another grind of pepper and a little extra parmesan on top.",
+      "uses": [
+        4,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic carbonara; cross-checked with America's Test Kitchen and RecipeTin Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 34,
+    "carbs_g": 86,
+    "fat_g": 33,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

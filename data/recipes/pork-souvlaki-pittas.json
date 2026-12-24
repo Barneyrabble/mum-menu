@@ -1,0 +1,181 @@
+{
+  "id": "pork-souvlaki-pittas",
+  "title": "Pork souvlaki pittas with garlicky tzatziki",
+  "subtitle": "Lemon and oregano pork, charred on the pan, tucked into warm pittas",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pork neck or loin, in cubes",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "свинско месо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick plain yoghurt",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гръцко кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill or mint",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitta breads",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пита",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the pork into 2 cm cubes. Mix with half the lemon juice, 1 tbsp oil, the oregano, 2 crushed garlic cloves, salt and pepper. Leave for 15 minutes, or longer if you have time.",
+      "uses": [
+        0,
+        1,
+        9,
+        10,
+        2,
+        11
+      ]
+    },
+    {
+      "text": "For the tzatziki, grate the cucumber, squeeze out the water and stir it into the yoghurt with 1 crushed garlic clove, chopped dill or mint, a squeeze of lemon, salt and a drizzle of oil.",
+      "uses": [
+        4,
+        3,
+        2,
+        5,
+        1
+      ]
+    },
+    {
+      "text": "Slice the tomato and thinly slice the red onion.",
+      "uses": [
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Heat a large frying pan or griddle over a high heat with the remaining oil. Fry the pork for 8–10 minutes, turning, until browned with charred edges and cooked through with no pink inside.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Warm the pittas in a dry pan or the toaster for about 30 seconds a side.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Spread each pitta with tzatziki, pile on the pork, tomato and onion, and add another squeeze of lemon. Fold and eat.",
+      "uses": [
+        8,
+        3,
+        6,
+        7,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pork souvlaki; cross-checked with Tesco Real Food and Olive magazine"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 48,
+    "carbs_g": 56,
+    "fat_g": 30,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

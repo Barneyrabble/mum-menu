@@ -1,0 +1,150 @@
+{
+  "id": "pesto-pasta-green-beans",
+  "title": "Pesto pasta with green beans and toasted breadcrumbs",
+  "subtitle": "The Ligurian classic: basil pesto, tender potatoes and beans, plus a garlic crunch",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "vegetarian",
+    "fibre"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Penne or fusilli",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен фасул",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basil pesto",
+      "qty": 90,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "песто",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel the potato and cut it into 1 cm dice. Trim the beans and cut them in half.",
+      "uses": [
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Toast the breadcrumbs with the oil and crushed garlic in a small pan over a medium heat for 2–3 minutes until golden and crisp. Season and set aside.",
+      "uses": [
+        5,
+        7,
+        6,
+        8
+      ]
+    },
+    {
+      "text": "Bring a large pan of well-salted water to the boil. Cook the potato for 5 minutes, then add the pasta and cook as the packet says, usually 10–11 minutes, adding the beans for the last 4 minutes.",
+      "uses": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Scoop out a mugful of the cooking water, then drain everything.",
+      "uses": []
+    },
+    {
+      "text": "Return to the pan off the heat, stir in the pesto and a few spoonfuls of the water until the sauce is creamy and coats everything. The potato starch helps.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Serve with grated parmesan and the garlicky breadcrumbs scattered on top.",
+      "uses": [
+        4,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pasta with pesto, potatoes and green beans; cross-checked with Barilla and America's Test Kitchen"
+  },
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 26,
+    "carbs_g": 112,
+    "fat_g": 25,
+    "fiber_g": 8
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

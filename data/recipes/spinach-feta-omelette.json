@@ -1,0 +1,129 @@
+{
+  "id": "spinach-feta-omelette",
+  "title": "Spinach and feta omelette with a chilli-butter finish",
+  "subtitle": "A soft, golden omelette packed with wilted greens and salty feta, in 10 minutes",
+  "time_min": 10,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "vegetarian",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bread, for toast",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 25,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Beat the eggs in a bowl with a pinch of salt and plenty of pepper. Crumble in half the feta.",
+      "uses": [
+        0,
+        2,
+        6
+      ]
+    },
+    {
+      "text": "Melt a third of the butter in a non-stick frying pan over a medium heat, add the spinach and stir for 1 minute until wilted. Tip onto a plate and squeeze out any liquid.",
+      "uses": [
+        4,
+        1
+      ]
+    },
+    {
+      "text": "Wipe the pan, melt another third of the butter and pour in the eggs. Stir gently for 20 seconds, then leave for 1–2 minutes until mostly set but still a little glossy on top.",
+      "uses": [
+        4,
+        0
+      ]
+    },
+    {
+      "text": "Scatter the spinach and the rest of the feta over one half, fold the other half over and slide onto a plate. Pop the bread in the toaster as you go.",
+      "uses": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Melt the last butter with the chilli flakes in the pan for 20 seconds, pour it over the omelette and serve with the toast.",
+      "uses": [
+        4,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic spinach and feta omelette; cross-checked with BBC Good Food and Delicious magazine"
+  },
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 34,
+    "carbs_g": 22,
+    "fat_g": 38,
+    "fiber_g": 3
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

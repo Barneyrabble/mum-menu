@@ -1,0 +1,159 @@
+{
+  "id": "teriyaki-salmon",
+  "title": "Teriyaki salmon with sticky glaze and sesame rice",
+  "subtitle": "Crisp-edged salmon in a sweet-salty soy glaze, with rice and greens",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Salmon fillets",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "сьомга филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain or jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз жасмин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh root ginger",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "джинджър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Mix the soy sauce, honey, vinegar, grated garlic and ginger in a small bowl.",
+      "uses": [
+        3,
+        4,
+        8,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Cut the broccoli into florets and steam or boil for 3 minutes until just tender. Drain.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Pat the salmon dry. Fry it skin-side down in the oil over a medium-high heat for 4 minutes until the skin is crisp, then flip and cook 1–2 minutes.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Pour the sauce into the pan and spoon it over the salmon for 1–2 minutes until it reduces to a sticky glaze. The fish should flake easily and be opaque in the middle.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Toast the sesame seeds in a dry pan for 1 minute and stir half through the rice. Serve the salmon on the rice with the broccoli, the pan glaze and the rest of the seeds.",
+      "uses": [
+        7,
+        1,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic teriyaki salmon; cross-checked with RecipeTin Eats and Just One Cookbook"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 40,
+    "carbs_g": 70,
+    "fat_g": 25,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

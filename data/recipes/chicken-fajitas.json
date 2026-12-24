@@ -1,0 +1,186 @@
+{
+  "id": "chicken-fajitas",
+  "title": "Chicken fajitas with charred peppers and lime crema",
+  "subtitle": "Smoky spiced chicken, sweet peppers and a cooling lime yoghurt in warm tortillas",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Peppers, mixed red and green",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick plain yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small flour tortillas",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the chicken into thin strips. Toss with 1 tbsp of the oil, the paprika, cumin, oregano, chilli powder, salt and the juice of half the lime.",
+      "uses": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        11,
+        3,
+        12
+      ]
+    },
+    {
+      "text": "Stir the yoghurt with the zest of the lime, a squeeze of its juice and a pinch of salt to make the crema. Chop the coriander.",
+      "uses": [
+        4,
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Slice the peppers and onion into thick strips. Heat a large frying pan until very hot and fry them in the remaining oil for 5–6 minutes, stirring now and then, until soft with charred edges. Tip onto a plate.",
+      "uses": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "text": "Fry the chicken in the same hot pan for 5–6 minutes until golden and no pink remains in the middle. Return the vegetables to the pan and toss together.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Warm the tortillas in a dry pan for 20 seconds a side, or wrapped in foil in the oven.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Fill each tortilla with the chicken and peppers, spoon over the lime crema and finish with coriander.",
+      "uses": [
+        5,
+        4,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken fajitas; cross-checked with RecipeTin Eats and Delicious magazine"
+  },
+  "nutrition_estimate": {
+    "kcal": 660,
+    "protein_g": 44,
+    "carbs_g": 62,
+    "fat_g": 26,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

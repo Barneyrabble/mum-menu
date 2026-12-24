@@ -1,0 +1,171 @@
+{
+  "id": "thai-basil-chicken",
+  "title": "Thai basil chicken with chilli, garlic and a fried egg",
+  "subtitle": "Fiery, garlicky stir-fry piled on rice and topped with a crispy-edged egg",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken mince or chopped thigh",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh red chillies",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз жасмин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Oyster sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "стриден сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fish sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "рибен сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave to steam.",
+      "uses": [
+        4
+      ]
+    },
+    {
+      "text": "Stir the soy sauce, oyster sauce, fish sauce, sugar and 2 tbsp water together. Pound or finely chop the garlic and chillies into a rough paste.",
+      "uses": [
+        6,
+        7,
+        8,
+        9,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a wok or large pan over a high heat. Fry the garlic and chilli paste for 15 seconds, then add the chicken and break it up. Stir-fry for 4–5 minutes until browned with no pink left.",
+      "uses": [
+        10,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "text": "Pour in the sauce and bubble for 1 minute. Take off the heat and stir through most of the basil leaves until just wilted. Holy basil is traditional. Ordinary basil works well here.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Wipe the pan and heat the remaining oil until very hot. Fry the eggs for 2 minutes until the whites are crisp and bubbly at the edges and the yolks are still runny.",
+      "uses": [
+        10,
+        5
+      ]
+    },
+    {
+      "text": "Spoon the rice into bowls, top with the chicken and a fried egg, and finish with the remaining basil.",
+      "uses": [
+        4,
+        5,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pad kra pao; cross-checked with RecipeTin Eats and NoRecipes"
+  },
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 48,
+    "carbs_g": 70,
+    "fat_g": 32,
+    "fiber_g": 3
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

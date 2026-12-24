@@ -1,0 +1,164 @@
+{
+  "id": "tuna-pasta-bake",
+  "title": "Tuna pasta bake with a crunchy cheesy crust",
+  "subtitle": "Garlicky tomato sauce, flaky tuna and sweetcorn under bubbling golden cheese",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Penne or fusilli",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned tuna in oil or water",
+      "qty": 160,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "риба тон консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned sweetcorn",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "царевица консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Passata",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval or mozzarella, grated",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 220 °C or turn on the grill. Cook the pasta in well-salted boiling water for 2 minutes less than the packet says. Drain.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Soften the diced onion in the oil in a pan over a medium heat for 5 minutes. Add the garlic and oregano for 1 minute.",
+      "uses": [
+        4,
+        8,
+        5,
+        9
+      ]
+    },
+    {
+      "text": "Pour in the passata, season and simmer for 5 minutes until thickened.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Stir in the drained tuna, sweetcorn and the pasta and half the cheese. Tip into an ovenproof dish.",
+      "uses": [
+        1,
+        2,
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Mix the rest of the cheese with the breadcrumbs and scatter over the top.",
+      "uses": [
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Bake for 12–15 minutes until bubbling at the edges and golden and crunchy on top.",
+      "uses": []
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic tuna pasta bake; cross-checked with BBC Good Food Middle East and Tesco Real Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 42,
+    "carbs_g": 95,
+    "fat_g": 19,
+    "fiber_g": 7
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

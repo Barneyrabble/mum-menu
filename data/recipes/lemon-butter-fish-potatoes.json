@@ -1,0 +1,158 @@
+{
+  "id": "lemon-butter-fish-potatoes",
+  "title": "Pan-fried fish with brown butter, capers and lemon",
+  "subtitle": "Crisp golden fillets, buttery crushed potatoes and a sharp nutty sauce",
+  "time_min": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "White fish fillets, such as hake or pollock",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "филе от хек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нови картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен фасул",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Capers",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "каперси",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 50,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the potatoes and boil in well-salted water for 12–15 minutes until a knife slides in easily. Add the green beans for the last 4 minutes, then drain.",
+      "uses": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Pat the fish very dry. Season the flour with salt and pepper and dust the fillets lightly, shaking off the excess.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Heat the oil and 10 g butter in a large non-stick pan over a medium-high heat. Fry the fish for 3 minutes without moving it, flip and cook 2 minutes more until golden and the flesh flakes easily. Move to warm plates.",
+      "uses": [
+        8,
+        7,
+        0
+      ]
+    },
+    {
+      "text": "Wipe out the pan, add the remaining butter and cook over a medium heat for about 2 minutes until it foams and smells nutty and turns light brown.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Off the heat, add the capers, the juice of half the lemon and most of the chopped parsley. It will sizzle and splutter.",
+      "uses": [
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Lightly crush the potatoes in the pan with the beans, toss in the butter, and serve with the fish, a spoonful of sauce and a lemon wedge.",
+      "uses": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic fish with lemon butter; cross-checked with RecipeTin Eats and Tesco Real Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 610,
+    "protein_g": 38,
+    "carbs_g": 50,
+    "fat_g": 28,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

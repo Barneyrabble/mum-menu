@@ -1,0 +1,131 @@
+{
+  "id": "spaghetti-aglio-e-olio",
+  "title": "Spaghetti aglio e olio with golden garlic and chilli",
+  "subtitle": "Just garlic, olive oil, chilli and parsley, and it tastes like far more",
+  "time_min": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "vegetarian"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Spaghetti",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спагети",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 5,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Extra virgin olive oil",
+      "qty": 5,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan, to serve",
+      "qty": 20,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the spaghetti in well-salted boiling water until al dente, about 9–10 minutes. Scoop out a mugful of the water before draining.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "While it cooks, slice the garlic thinly and chop the parsley.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Warm the olive oil and garlic together in a wide pan over a low-medium heat. Cook gently for 3–4 minutes until the garlic is pale gold. Do not let it go dark brown or it turns bitter.",
+      "uses": [
+        3,
+        1
+      ]
+    },
+    {
+      "text": "Stir in the chilli flakes for 20 seconds, then add 4 tbsp of pasta water. It will spit, then bubble into a light sauce.",
+      "uses": [
+        4
+      ]
+    },
+    {
+      "text": "Add the drained spaghetti and toss over the heat for 1 minute, adding splashes of water until the oil turns creamy and clings to the pasta.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Take off the heat, toss through the parsley and serve with a little parmesan. Authentic versions leave the cheese out, so it is optional.",
+      "uses": [
+        2,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic spaghetti aglio e olio; cross-checked with America's Test Kitchen and RecipeTin Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 18,
+    "carbs_g": 87,
+    "fat_g": 29,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

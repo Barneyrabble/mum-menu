@@ -1,0 +1,183 @@
+{
+  "id": "greek-chicken-orzo",
+  "title": "Greek chicken orzo with lemon, olives and feta",
+  "subtitle": "One pan, juicy oregano chicken and creamy tomato orzo, finished with salty feta",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Orzo (risoni) pasta",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста орзо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitted olives",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "маслини",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Season the chicken with salt, pepper and 1 tsp oregano. Brown it in the oil in a deep frying pan over a medium-high heat for 4–5 minutes a side, then lift out.",
+      "uses": [
+        0,
+        11,
+        10,
+        12
+      ]
+    },
+    {
+      "text": "In the same pan, soften the chopped onion for 5 minutes, then add the garlic and tomato paste for 1 minute.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Stir in the orzo to coat it, then pour in 500 ml hot water mixed with the crumbled stock cube, the lemon zest and the rest of the oregano. If you can't find orzo, any tiny pasta works.",
+      "uses": [
+        1,
+        9,
+        8,
+        11
+      ]
+    },
+    {
+      "text": "Nestle the chicken back in, cover and simmer on a low heat for 12 minutes, stirring once or twice so the orzo doesn't catch.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Add the halved cherry tomatoes and olives and cook uncovered for 4–5 minutes until the orzo is tender and creamy. The chicken must be cooked through with no pink, 75 °C in the middle.",
+      "uses": [
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Squeeze over half the lemon, crumble over the feta and serve from the pan.",
+      "uses": [
+        8,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Greek chicken and orzo; cross-checked with RecipeTin Eats and Budget Bytes"
+  },
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 48,
+    "carbs_g": 70,
+    "fat_g": 32,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

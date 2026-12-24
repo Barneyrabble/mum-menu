@@ -1,0 +1,174 @@
+{
+  "id": "creamy-tomato-chicken",
+  "title": "Creamy tomato chicken with sun-dried tomatoes and spinach",
+  "subtitle": "Golden chicken in a garlicky, creamy tomato sauce with plenty of spinach and pasta",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Penne or tagliatelle",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sun-dried tomatoes in oil",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сушени домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Passata",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the pasta in well-salted boiling water until al dente, about 10 minutes. Keep a mugful of the water and drain.",
+      "uses": [
+        1,
+        11
+      ]
+    },
+    {
+      "text": "Slice each chicken breast in half horizontally to make thin cutlets. Season and dust with the flour and oregano.",
+      "uses": [
+        0,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Fry in the oil in a large pan over a medium-high heat for 4–5 minutes a side until golden and cooked through with no pink inside. Transfer to a plate.",
+      "uses": [
+        9,
+        0
+      ]
+    },
+    {
+      "text": "In the same pan, fry the sliced garlic and chopped sun-dried tomatoes for 1 minute, then pour in the passata and cream. Simmer for 3–4 minutes until slightly thick.",
+      "uses": [
+        6,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "text": "Stir in the spinach until wilted and add the parmesan. Loosen with a splash of pasta water and season.",
+      "uses": [
+        2,
+        7
+      ]
+    },
+    {
+      "text": "Return the chicken and any juices to the sauce for 1 minute. Toss the pasta through, or serve the chicken on top.",
+      "uses": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic creamy tuscan-style chicken; cross-checked with RecipeTin Eats and Delish"
+  },
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 56,
+    "carbs_g": 66,
+    "fat_g": 33,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

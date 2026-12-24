@@ -1,0 +1,166 @@
+{
+  "id": "chicken-caesar-salad",
+  "title": "Chicken Caesar salad with garlicky croutons",
+  "subtitle": "Seared chicken, crisp cos, shaved parmesan and a punchy homemade dressing",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cos or romaine lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "марули",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bread, thick slices",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mayonnaise",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "майонеза",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon or other mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Anchovy fillets",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "аншоа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Tear the bread into bite-size chunks, toss with 1 tbsp oil, one crushed garlic clove and a pinch of salt, and bake for 8–10 minutes until golden and crunchy.",
+      "uses": [
+        2,
+        9,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "Flatten the chicken to an even thickness, about 2 cm, and season. Fry in 1 tbsp oil over a medium-high heat for 5–6 minutes a side until golden and no pink remains, 75 °C in the middle. Rest for 5 minutes, then slice.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Mash the anchovies and the second garlic clove to a paste. Stir in the mayonnaise, mustard, lemon juice, half the parmesan, the last tbsp oil and 1 tbsp water. No anchovies? Add a dash of Worcestershire sauce or a little more parmesan.",
+      "uses": [
+        8,
+        4,
+        6,
+        7,
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Tear the lettuce into large pieces and toss with most of the dressing until every leaf is coated.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Pile onto plates, top with the sliced chicken and croutons, drizzle with the rest of the dressing and shave over the remaining parmesan.",
+      "uses": [
+        0,
+        2,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken Caesar salad; cross-checked with America's Test Kitchen and Damn Delicious"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 50,
+    "carbs_g": 26,
+    "fat_g": 38,
+    "fiber_g": 3
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

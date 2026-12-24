@@ -1,0 +1,165 @@
+{
+  "id": "beef-and-broccoli",
+  "title": "Beef and broccoli in a glossy garlic-oyster sauce",
+  "subtitle": "Tender seared beef and crisp broccoli in a takeaway-style sauce, over rice",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef sirloin or rump steak",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "говеждо месо стек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh root ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "джинджър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Oyster sauce",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "стриден сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cornflour",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "царевично нишесте",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain or jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз жасмин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Slice the beef as thinly as you can across the grain. Toss with 1 tbsp soy sauce and 1 tsp cornflour. Chilling the steak for 10 minutes first makes it easier to slice.",
+      "uses": [
+        0,
+        4,
+        6
+      ]
+    },
+    {
+      "text": "Whisk the oyster sauce, remaining soy sauce, sugar, remaining cornflour and 100 ml water in a jug. Grate the garlic and ginger.",
+      "uses": [
+        5,
+        4,
+        8,
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a wok or large pan until smoking. Sear the beef in a single layer for 1–2 minutes until browned, then lift out. Do it in two batches if the pan is small.",
+      "uses": [
+        9,
+        0
+      ]
+    },
+    {
+      "text": "Add the remaining oil and the broccoli florets and stir-fry for 1 minute. Splash in 3 tbsp water, cover and steam for 2 minutes until just tender.",
+      "uses": [
+        9,
+        1
+      ]
+    },
+    {
+      "text": "Add the garlic and ginger for 20 seconds, then pour in the sauce and bubble for about 1 minute until thick. Return the beef, toss for 30 seconds and serve over the rice.",
+      "uses": [
+        2,
+        3,
+        5,
+        0,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic beef and broccoli; cross-checked with RecipeTin Eats and Once Upon a Chef (adapted from Serious Eats)"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 42,
+    "carbs_g": 66,
+    "fat_g": 20,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

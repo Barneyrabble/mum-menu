@@ -1,0 +1,167 @@
+{
+  "id": "chicken-sweetcorn-quesadillas",
+  "title": "Chicken and sweetcorn quesadillas with lime yoghurt dip",
+  "subtitle": "Crisp golden tortillas stuffed with spiced chicken, sweetcorn and melty cheese",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Large flour tortillas",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned sweetcorn",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "царевица консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval or mild cheddar, grated",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick plain yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the chicken into thin strips and toss with the paprika, cumin, salt, pepper and 1 tbsp oil.",
+      "uses": [
+        0,
+        8,
+        9,
+        10,
+        7
+      ]
+    },
+    {
+      "text": "Fry in a hot frying pan for 5–6 minutes until golden and cooked through with no pink inside. Tip onto a plate and wipe out the pan.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Slice the spring onions. Mix them with the chicken, the drained sweetcorn and the cheese.",
+      "uses": [
+        4,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Spread a quarter of the filling over half of each tortilla and fold over. Make 4 half-moons, or sandwich two tortillas if you prefer.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Brush the pan with a little oil and fry the quesadillas over a medium heat for 2–3 minutes a side, pressing down, until crisp, golden and the cheese has melted. Do two at a time.",
+      "uses": [
+        7,
+        1
+      ]
+    },
+    {
+      "text": "Stir the yoghurt with the lime zest and juice and a pinch of salt. Cut the quesadillas into wedges and serve with the dip.",
+      "uses": [
+        5,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken quesadillas; cross-checked with BBC Good Food Middle East and Birds Eye"
+  },
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 52,
+    "carbs_g": 60,
+    "fat_g": 34,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

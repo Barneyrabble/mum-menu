@@ -1,0 +1,163 @@
+{
+  "id": "chicken-broccoli-cashew-stir-fry",
+  "title": "Cashew chicken and broccoli in a garlic-ginger glaze",
+  "subtitle": "Tender chicken, crisp broccoli and toasted cashews in a sticky soy sauce",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cashew nuts, unsalted",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашу",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh root ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "джинджър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cornflour",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "царевично нишесте",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain or jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз жасмин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then leave it covered to steam.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Slice the chicken into thin strips and toss with 1 tbsp of the soy sauce and the cornflour. Mix 2 tbsp soy sauce, the honey and 60 ml water in a small bowl for the sauce. Peel and grate the ginger and garlic.",
+      "uses": [
+        0,
+        5,
+        7,
+        6,
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Toast the cashews in a dry wok or large frying pan over a medium heat for 2–3 minutes until golden. Tip them out and set aside.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Heat half the oil over a high heat and stir-fry the chicken for 4–5 minutes until golden and no pink remains in the middle. Remove to a plate.",
+      "uses": [
+        9,
+        0
+      ]
+    },
+    {
+      "text": "Add the remaining oil and the broccoli cut into small florets. Stir-fry for 2 minutes, add 3 tbsp water, cover and steam for 2 minutes until bright green and just tender.",
+      "uses": [
+        1,
+        9
+      ]
+    },
+    {
+      "text": "Add the garlic and ginger for 30 seconds, then return the chicken and pour in the sauce. Bubble for 1 minute until glossy and coating everything. Stir through the cashews and serve over the rice.",
+      "uses": [
+        3,
+        4,
+        0,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken and cashew stir-fry; cross-checked with BBC Good Food Middle East and Tesco Real Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 46,
+    "carbs_g": 64,
+    "fat_g": 20,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

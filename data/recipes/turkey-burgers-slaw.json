@@ -1,0 +1,195 @@
+{
+  "id": "turkey-burgers-slaw",
+  "title": "Turkey burgers with crunchy slaw and burger sauce",
+  "subtitle": "Juicy herby patties, a tangy crunchy slaw and a quick burger sauce in a soft bun",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "inspiration",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Turkey mince",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма пуешка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White cabbage",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бяло зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mayonnaise",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "майонеза",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ketchup",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кетчуп",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Burger buns",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хлебчета за бургер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Grate the onion and mix it with the turkey, breadcrumbs, egg, paprika, 1 tsp salt and pepper. Shape into 2 patties about 2 cm thick and press a dimple in the middle of each. Chill for 10 minutes if you can.",
+      "uses": [
+        1,
+        0,
+        2,
+        3,
+        10,
+        13
+      ]
+    },
+    {
+      "text": "For the slaw, shred the cabbage and grate the carrot. Toss with 1 tbsp mayonnaise, the vinegar and a pinch of salt.",
+      "uses": [
+        4,
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Stir the remaining mayonnaise with the ketchup for the burger sauce. Slice the tomato.",
+      "uses": [
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Fry the patties in the oil in a medium-hot pan for 5–6 minutes a side until deep golden and cooked through, 75 °C in the middle with no pink and clear juices.",
+      "uses": [
+        12,
+        0
+      ]
+    },
+    {
+      "text": "Toast the buns cut-side down in the pan for 1 minute.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Build the burgers with sauce, tomato, patty and a pile of slaw. Serve the rest of the slaw alongside.",
+      "uses": [
+        8,
+        7,
+        9,
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic turkey burgers with slaw; cross-checked with BBC Good Food Middle East and Waitrose"
+  },
+  "nutrition_estimate": {
+    "kcal": 650,
+    "protein_g": 45,
+    "carbs_g": 52,
+    "fat_g": 28,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

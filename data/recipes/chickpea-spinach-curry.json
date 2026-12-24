@@ -1,0 +1,200 @@
+{
+  "id": "chickpea-spinach-curry",
+  "title": "Chickpea and spinach curry with sizzling spice tarka",
+  "subtitle": "A fragrant tomato curry topped with sizzled cumin and chilli, with rice",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "vegetarian",
+    "fibre"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh root ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "джинджър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chickpeas",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick plain yoghurt",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Curry powder",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 240 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "uses": [
+        7,
+        14
+      ]
+    },
+    {
+      "text": "Soften the chopped onion in 2 tbsp oil over a medium heat for 6 minutes. Add the grated garlic and ginger, curry powder and turmeric and cook 1 minute.",
+      "uses": [
+        0,
+        9,
+        1,
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Add the tomatoes and drained chickpeas with 100 ml water and a good pinch of salt. Simmer for 10 minutes until thick, mashing a few chickpeas to thicken the sauce.",
+      "uses": [
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Stir in the spinach a handful at a time until wilted, about 2 minutes. Squeeze in the lemon juice and taste for salt.",
+      "uses": [
+        5,
+        8
+      ]
+    },
+    {
+      "text": "For the tarka, heat the last tablespoon of oil in a small pan until shimmering. Add the cumin seeds and chilli flakes and sizzle for 20–30 seconds until they smell toasty.",
+      "uses": [
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "text": "Spoon the curry over the rice, drizzle with the sizzling tarka and add a dollop of yoghurt.",
+      "uses": [
+        7,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chickpea and spinach curry; cross-checked with BBC Good Food Middle East and Waitrose"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 22,
+    "carbs_g": 98,
+    "fat_g": 17,
+    "fiber_g": 17
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

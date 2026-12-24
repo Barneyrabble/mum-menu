@@ -1,0 +1,176 @@
+{
+  "id": "chicken-noodle-soup",
+  "title": "Chicken noodle soup with lemon and dill",
+  "subtitle": "A proper, comforting broth with tender chicken, vegetables and a fresh herby lift",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "classic",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrots",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery stalks",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg noodles",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "юфка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill or parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Dice the onion, carrots and celery. Heat the oil in a large pan over a medium heat and soften them for 6 minutes with a pinch of salt. Add the sliced garlic for 30 seconds.",
+      "uses": [
+        3,
+        1,
+        2,
+        10,
+        4,
+        11
+      ]
+    },
+    {
+      "text": "Pour in 900 ml water, crumble in the stock cube, add the bay leaf and the whole chicken breasts and bring to a gentle simmer.",
+      "uses": [
+        8,
+        9,
+        0
+      ]
+    },
+    {
+      "text": "Cover and simmer gently for 12–15 minutes until the chicken is cooked through with no pink, or 75 °C in the middle. Lift it out onto a board.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Drop the noodles into the broth and cook for the time on the packet, usually 5–6 minutes, while you shred the chicken with two forks.",
+      "uses": [
+        5,
+        0
+      ]
+    },
+    {
+      "text": "Return the chicken to the pan and season with lemon juice, salt and pepper. Remove the bay leaf.",
+      "uses": [
+        0,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "text": "Chop the dill, stir most of it in and ladle into bowls with the rest on top.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken noodle soup; cross-checked with RecipeTin Eats and America's Test Kitchen"
+  },
+  "nutrition_estimate": {
+    "kcal": 430,
+    "protein_g": 41,
+    "carbs_g": 40,
+    "fat_g": 10,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

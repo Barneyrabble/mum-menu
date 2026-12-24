@@ -1,0 +1,183 @@
+{
+  "id": "mushroom-stroganoff",
+  "title": "Mushroom stroganoff with smoked paprika and sour cream",
+  "subtitle": "Meaty browned mushrooms in a tangy, creamy paprika sauce over ribbons of pasta",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic",
+    "vegetarian"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chestnut or white mushrooms",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sour cream",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon or other mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tagliatelle",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "талиатели",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the tagliatelle in well-salted boiling water until al dente, about 9–10 minutes. Save a mugful of the water, then drain.",
+      "uses": [
+        6,
+        12
+      ]
+    },
+    {
+      "text": "Meanwhile, slice the mushrooms thickly. Fry them in the oil in a large pan over a high heat, in two batches if needed, for 6–7 minutes until deep golden. Salt only at the end. Tip onto a plate.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Melt the butter in the same pan, soften the sliced onion for 4 minutes, then add the garlic, paprika and tomato paste for 1 minute.",
+      "uses": [
+        9,
+        1,
+        2,
+        11,
+        3
+      ]
+    },
+    {
+      "text": "Add 100 ml water and the crumbled stock cube and scrape up the browned bits. Return the mushrooms and simmer for 3 minutes.",
+      "uses": [
+        8,
+        0
+      ]
+    },
+    {
+      "text": "Turn the heat to low and stir in the sour cream and mustard. Warm through for 1 minute without boiling, loosening with pasta water if needed. Season well.",
+      "uses": [
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Toss with the pasta, scatter with chopped parsley and serve.",
+      "uses": [
+        6,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic mushroom stroganoff; cross-checked with Olive magazine and Marks & Spencer"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 19,
+    "carbs_g": 86,
+    "fat_g": 25,
+    "fiber_g": 7
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

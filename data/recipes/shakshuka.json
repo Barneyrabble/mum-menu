@@ -1,0 +1,191 @@
+{
+  "id": "shakshuka",
+  "title": "Smoky shakshuka with feta and a chilli-oil drizzle",
+  "subtitle": "Eggs baked in a spiced pepper and tomato sauce, with bread for scooping",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "inspiration",
+    "vegetarian",
+    "fibre"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander or parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the finely sliced onion and pepper in 2 tbsp of the oil in a wide frying pan with a lid, over a medium heat, for 7–8 minutes until soft and sweet.",
+      "uses": [
+        0,
+        1,
+        9
+      ]
+    },
+    {
+      "text": "Stir in the sliced garlic, tomato paste, cumin and smoked paprika and cook for 1 minute until fragrant.",
+      "uses": [
+        2,
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Pour in the tomatoes with half a tin of water, season well, and simmer for 8 minutes until thick and jammy. Taste and adjust the salt.",
+      "uses": [
+        3,
+        13
+      ]
+    },
+    {
+      "text": "Make four hollows with the back of a spoon and crack an egg into each. Cover and cook gently for 4–6 minutes, until the whites are set but the yolks still wobble.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Warm the remaining oil with the chilli flakes for 30 seconds in a small pan to make a quick chilli oil.",
+      "uses": [
+        9,
+        12
+      ]
+    },
+    {
+      "text": "Crumble the feta over the top, drizzle with the chilli oil and scatter with torn coriander or parsley. Bring the pan to the table with the bread.",
+      "uses": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic shakshuka; cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 520,
+    "protein_g": 25,
+    "carbs_g": 40,
+    "fat_g": 29,
+    "fiber_g": 8
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
