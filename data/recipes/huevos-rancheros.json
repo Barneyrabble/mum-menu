@@ -161,7 +161,7 @@
       ]
     },
     {
-      "text": "Fry the eggs in the remaining oil until the whites are set and the yolks are still runny.",
+      "text": "Fry the eggs in the remaining oil until the whites are set and the yolks are still runny. If anyone eating is pregnant, elderly or unwell, cover the pan or flip the eggs and cook until the yolks are firm.",
       "uses": [
         0,
         12
@@ -181,7 +181,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic huevos rancheros; cross-checked with RecipeTin Eats and Serious Eats"
+    "ref": "Classic huevos rancheros, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 690,

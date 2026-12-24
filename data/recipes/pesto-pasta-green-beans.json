@@ -43,7 +43,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Basil pesto",
+      "name": "Vegetarian basil pesto",
       "qty": 90,
       "unit": "g",
       "pantry": false,
@@ -51,11 +51,11 @@
       "ebag_product_url": null
     },
     {
-      "name": "Parmesan",
+      "name": "Vegetarian hard cheese or kashkaval",
       "qty": 30,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "пармезан",
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     },
     {
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "text": "Serve with grated parmesan and the garlicky breadcrumbs scattered on top.",
+      "text": "Serve with grated cheese and the garlicky breadcrumbs scattered on top.",
       "uses": [
         4,
         5
@@ -135,7 +135,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic pasta with pesto, potatoes and green beans; cross-checked with Barilla and America's Test Kitchen"
+    "ref": "Classic pasta with pesto, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 780,

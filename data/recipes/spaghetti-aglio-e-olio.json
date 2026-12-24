@@ -56,11 +56,11 @@
       "ebag_product_url": null
     },
     {
-      "name": "Parmesan, to serve",
+      "name": "Vegetarian hard cheese or kashkaval, to serve",
       "qty": 20,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "пармезан",
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     },
     {
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "text": "Take off the heat, toss through the parsley and serve with a little parmesan. Authentic versions leave the cheese out, so it is optional.",
+      "text": "Take off the heat, toss through the parsley and serve with a little cheese. Authentic versions leave the cheese out, so it is optional.",
       "uses": [
         2,
         5
@@ -116,7 +116,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic spaghetti aglio e olio; cross-checked with America's Test Kitchen and RecipeTin Eats"
+    "ref": "Classic spaghetti aglio e olio, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 690,

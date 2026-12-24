@@ -58,11 +58,11 @@
       "ebag_product_url": null
     },
     {
-      "name": "Parmesan",
+      "name": "Vegetarian hard cheese or kashkaval",
       "qty": 20,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "пармезан",
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     },
     {
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "text": "Tear the mozzarella over the top and add the grated parmesan. Grill for 4–5 minutes until bubbling with golden patches.",
+      "text": "Tear the mozzarella over the top and add the grated cheese. Grill for 4–5 minutes until bubbling with golden patches.",
       "uses": [
         3,
         5
@@ -141,7 +141,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic baked gnocchi with tomato and mozzarella; cross-checked with BBC Good Food Middle East and Rukmini Iyer"
+    "ref": "Classic baked gnocchi with tomato and mozzarella, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 690,

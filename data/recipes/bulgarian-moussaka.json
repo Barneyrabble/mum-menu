@@ -2,7 +2,7 @@
   "id": "bulgarian-moussaka",
   "title": "Bulgarian moussaka with golden yoghurt crown",
   "subtitle": "Potatoes and spiced mince under a puffed, souffle-like yoghurt custard",
-  "time_min": 100,
+  "time_min": 105,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "text": "Spread half the potatoes in a baking dish, cover with all the mince, then top with the rest of the potatoes. Pour in 100 ml water, cover with foil and bake for 30 minutes.",
+      "text": "Spread half the potatoes in a baking dish, cover with all the mince, then top with the rest of the potatoes. Pour in 100 ml water, cover with foil and bake for 45 minutes, until the potatoes are almost soft when pierced with a knife.",
       "uses": [
         0,
         1
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "text": "Take off the foil, pour the topping over and bake for 25–30 minutes until puffed and golden. Rest for 10 minutes before cutting; the potatoes should be soft all the way through.",
+      "text": "Take off the foil, pour the topping over and bake for 15–20 minutes until the topping is set, puffed and golden. Rest for 10 minutes before cutting; the potatoes should be soft all the way through.",
       "uses": [
         7
       ]
@@ -175,7 +175,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (Bulgarian potato moussaka with yoghurt and egg topping)"
+    "ref": "Checked against Wikibooks Cookbook (https://en.wikibooks.org/wiki/Cookbook:Moussaka_(Bulgarian)) and Chasing the Donkey (https://www.chasingthedonkey.com/how-to-make-bulgarian-moussaka-recipe/)"
   },
   "status": "live",
   "added_by": "claude",

@@ -2,7 +2,7 @@
   "id": "braised-beef-gremolata",
   "title": "Osso buco-style beef shin with lemon gremolata",
   "subtitle": "Marrow-rich shin braised in white wine and tomato, lifted by a sharp fresh topping",
-  "time_min": 200,
+  "time_min": 215,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "text": "Cover and cook in the oven for 2 hours 15 minutes, turning once, until the meat is yielding and pulling from the bone. If the sauce is thin, simmer it uncovered for 10 minutes.",
+      "text": "Cover and cook in the oven for 2½ hours, turning once, until the meat is yielding and pulling from the bone. Shin varies: if it is still firm, give it another 30 minutes. If the sauce is thin, simmer it uncovered for 10 minutes.",
       "uses": [
         0
       ]
@@ -210,7 +210,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic Milanese ossobuco, beef version; Serious Eats and BBC Good Food style). Not re-checked online line by line."
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/osso-buco/) and Jamie Oliver (https://www.jamieoliver.com/recipes/beef/melt-in-your-mouth-shin-stew/)"
   },
   "status": "live",
   "added_by": "claude",

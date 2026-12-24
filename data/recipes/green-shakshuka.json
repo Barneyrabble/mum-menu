@@ -145,7 +145,7 @@
       ]
     },
     {
-      "text": "Crack an egg into each hollow, cover and cook over a low heat for 5 to 6 minutes until the whites are set and the yolks are still soft.",
+      "text": "Crack an egg into each hollow, cover and cook over a low heat for 5 to 6 minutes until the whites are set and the yolks are still soft. If anyone eating is pregnant, elderly or unwell, cover and cook a few minutes more until the yolks are firm.",
       "uses": [
         7
       ]
@@ -162,7 +162,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic green shakshuka; cross-checked with Ottolenghi and BBC Good Food"
+    "ref": "Classic green shakshuka, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 520,

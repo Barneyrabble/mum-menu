@@ -158,7 +158,7 @@
       ]
     },
     {
-      "text": "Heat a heavy pan until smoking hot. Sear the tuna for 1–2 minutes per side so it stays pink in the middle (cook it longer if you prefer it well done). Rest for 2 minutes.",
+      "text": "Heat a heavy pan until smoking hot. Sear the tuna for 1–2 minutes per side so it stays pink in the middle (cook it longer if you prefer it well done). Rest for 2 minutes. If anyone eating is pregnant, elderly or unwell, cook it 3–4 minutes per side until opaque all the way through.",
       "uses": [
         0
       ]
@@ -182,7 +182,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Serious Eats and BBC Good Food (salsa verde) style). Not re-checked online line by line."
+    "ref": "Classic seared tuna steaks with punchy salsa verde, written from the widely published home-cooking method"
   },
   "status": "live",
   "added_by": "claude",

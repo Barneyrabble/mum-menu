@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "For the hollandaise, whisk the 2 yolks with 1 tbsp lemon juice and a splash of water in a bowl over a pan of barely simmering water until thick and pale, about 3 minutes. Take off the heat.",
+      "text": "For the hollandaise, whisk the 2 yolks with 1 tbsp lemon juice and a splash of water in a bowl over a pan of barely simmering water until thick and pale, about 3 minutes. Take off the heat. The yolks are only lightly cooked: if anyone eating is pregnant, elderly or unwell, skip the hollandaise and spoon over the warm melted butter with a squeeze of lemon instead.",
       "uses": [
         0,
         2
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "text": "Bring a wide pan of water to a bare simmer and add the vinegar. Swirl the water, slide in the 4 eggs and poach for 3 minutes for a runny yolk. Lift out onto kitchen paper.",
+      "text": "Bring a wide pan of water to a bare simmer and add the vinegar. Swirl the water, slide in the 4 eggs and poach for 3 minutes for a runny yolk. Lift out onto kitchen paper. If anyone eating is pregnant, elderly or unwell, poach for 5–6 minutes until the yolks are firm.",
       "uses": [
         6,
         0
@@ -145,7 +145,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic eggs Florentine; cross-checked with BBC Good Food and Serious Eats"
+    "ref": "Classic eggs Florentine, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 690,

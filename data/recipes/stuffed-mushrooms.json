@@ -41,11 +41,11 @@
       "ebag_product_url": null
     },
     {
-      "name": "Parmesan",
+      "name": "Vegetarian hard cheese or kashkaval",
       "qty": 30,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "пармезан",
+      "ebag_query": "кашкавал",
       "ebag_product_url": null
     },
     {
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "text": "Stir the spinach mix into the cream cheese with half the parmesan, salt and pepper.",
+      "text": "Stir the spinach mix into the cream cheese with half the cheese, salt and pepper.",
       "uses": [
         1,
         2,
@@ -138,7 +138,7 @@
       ]
     },
     {
-      "text": "Pile the filling into the caps. Mix the breadcrumbs with the rest of the parmesan and 1 tbsp oil and scatter on top.",
+      "text": "Pile the filling into the caps. Mix the breadcrumbs with the rest of the cheese and 1 tbsp oil and scatter on top.",
       "uses": [
         4,
         3,
@@ -163,7 +163,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic stuffed mushrooms; cross-checked with BBC Good Food and Jamie Oliver"
+    "ref": "Classic stuffed mushrooms, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 500,

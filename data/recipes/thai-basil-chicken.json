@@ -138,7 +138,7 @@
       ]
     },
     {
-      "text": "Wipe the pan and heat the remaining oil until very hot. Fry the eggs for 2 minutes until the whites are crisp and bubbly at the edges and the yolks are still runny.",
+      "text": "Wipe the pan and heat the remaining oil until very hot. Fry the eggs for 2 minutes until the whites are crisp and bubbly at the edges and the yolks are still runny. If anyone eating is pregnant, elderly or unwell, flip the eggs and cook until the yolks are firm.",
       "uses": [
         10,
         5
@@ -156,7 +156,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic pad kra pao; cross-checked with RecipeTin Eats and NoRecipes"
+    "ref": "Classic pad kra pao, written from the widely published home-cooking method"
   },
   "nutrition_estimate": {
     "kcal": 760,

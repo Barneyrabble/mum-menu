@@ -118,7 +118,7 @@
       ]
     },
     {
-      "text": "Slide the tortilla onto a plate, flip it back into the pan and cook for 3 to 4 minutes more. The middle should be just set, slightly soft.",
+      "text": "Slide the tortilla onto a plate, flip it back into the pan and cook for 3 to 4 minutes more. The middle should be just set, slightly soft. If anyone eating is pregnant, elderly or unwell, cook a few minutes longer on a low heat until the middle is fully set.",
       "uses": [
         2
       ]
@@ -142,7 +142,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic tortilla española; cross-checked against typical published versions"
+    "ref": "Classic tortilla española, written from the widely published home-cooking method"
   },
   "status": "live",
   "added_by": "claude",

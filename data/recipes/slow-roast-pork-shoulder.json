@@ -121,7 +121,7 @@
       ]
     },
     {
-      "text": "Turn the oven down to 150 °C (130 °C fan). Pour the wine into the tin (not over the skin), cover the meat loosely with foil and cook for 3 hours more, until the meat shreds easily and reads 90 °C in the middle.",
+      "text": "Turn the oven down to 150 °C (130 °C fan). Pour the wine into the tin (not over the skin), cover the meat loosely with foil and cook for 2½ to 3 hours more (check at 2½ hours), until the meat shreds easily and reads 90 °C in the middle.",
       "uses": [
         0,
         5
@@ -152,7 +152,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic porchetta-style roast; Serious Eats and Jamie Oliver style). Not re-checked online line by line."
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/pork-shoulder-roast-with-crispy-crackling/) and Jamie Oliver (https://www.jamieoliver.com/recipes/pork/6-hour-slow-roasted-pork-shoulder)"
   },
   "status": "live",
   "added_by": "claude",

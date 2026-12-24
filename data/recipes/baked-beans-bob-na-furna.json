@@ -2,7 +2,7 @@
   "id": "baked-beans-bob-na-furna",
   "title": "Smilyan beans baked with smoky paprika and mint",
   "subtitle": "Creamy white beans baked slowly with onions, peppers and tomatoes",
-  "time_min": 150,
+  "time_min": 160,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "text": "Cover the beans with fresh water in a pot, add the bay leaf and simmer for 45 minutes until nearly tender. Do not salt yet. Drain, keeping a mug of the cooking water.",
+      "text": "Cover the beans with fresh water in a pot, add the bay leaf and simmer for 45–60 minutes until nearly tender (big Smilyan-type beans can take up to 1 hour 15 minutes; they must be soft before baking, never undercooked). Do not salt yet. Drain, keeping a mug of the cooking water.",
       "uses": [
         0,
         7
@@ -154,7 +154,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (bob na furna, Smilyan style)"
+    "ref": "Checked against Honest Cooking (https://honestcooking.com/bulgarian-baked-beans); Bulgarian bean timings otherwise from the widely published home-cooking method"
   },
   "status": "live",
   "added_by": "claude",

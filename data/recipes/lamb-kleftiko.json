@@ -142,7 +142,7 @@
       ]
     },
     {
-      "text": "Bake for 2 hours 45 minutes, until the lamb is completely tender and slides off the bone and the potatoes are soft.",
+      "text": "Bake for 2 hours 45 minutes, until the lamb is completely tender and slides off the bone and the potatoes are soft. If it is not tender yet, reseal the parcel and give it another 30 minutes.",
       "uses": [
         0
       ]
@@ -172,7 +172,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Greek and Cypriot classic; BBC Good Food and Akis Petretzikis style). Not re-checked online line by line."
+    "ref": "Checked against SBS Food (https://www.sbs.com.au/food/recipe/lamb-kleftiko-slow-cooked-lamb-potato-parcels/qlw2y2r26) and Not Quite Nigella (https://www.notquitenigella.com/2024/08/07/lamb-kleftiko-recipe/)"
   },
   "status": "live",
   "added_by": "claude",

@@ -2,7 +2,7 @@
   "id": "boeuf-bourguignon",
   "title": "Beef bourguignon with smoky bacon & glossy red wine sauce",
   "subtitle": "Slow-braised beef, mushrooms and small onions in Burgundy-style wine, with mash",
-  "time_min": 200,
+  "time_min": 210,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -156,7 +156,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 160 °C (140 °C fan). Pat the beef very dry and season. In a heavy ovenproof pot, brown it in the oil in batches over a high heat until dark on all sides, then set aside.",
+      "text": "Heat the oven to 170 °C (150 °C fan). Pat the beef very dry and season. In a heavy ovenproof pot, brown it in the oil in batches over a high heat until dark on all sides, then set aside.",
       "uses": [
         0,
         15,
@@ -185,7 +185,7 @@
       ]
     },
     {
-      "text": "Cover and cook in the oven for 2 hours. Meanwhile peel and chunk the potatoes. Fry the remaining whole peeled onions and the quartered mushrooms in the butter until golden, then add to the pot for the last 30 minutes.",
+      "text": "Cover and cook in the oven for 2 to 2½ hours, until the beef is knife-tender (if it is still firm, give it another 30 minutes). Meanwhile peel and chunk the potatoes. Fry the remaining whole peeled onions and the quartered mushrooms in the butter until golden, then add to the pot for the last 30 minutes.",
       "uses": [
         0,
         4,
@@ -220,7 +220,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Julia Child-style classic; Serious Eats and BBC Good Food style). Not re-checked online line by line."
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/beef-bourguignon/) and RTÉ, Neven Maguire (https://www.rte.ie/lifestyle/recipes/2018/0307/945709-nevens-classic-beef-bourguignon)"
   },
   "status": "live",
   "added_by": "claude",
