@@ -1,0 +1,194 @@
+{
+  "id": "bean-vegetable-pesto-soup",
+  "title": "Bean and vegetable soup with a big spoon of pesto",
+  "subtitle": "Chunky minestrone-style soup brightened with fresh basil pesto",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Tinned white beans",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бял боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small pasta",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "макарони малки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бейби спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetarian basil pesto",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "песто",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval",
+      "qty": 20,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the diced onion, carrot and celery in the oil for 8 minutes. Add the garlic and tomato purée for 1 minute.",
+      "uses": [
+        4,
+        1,
+        2,
+        12,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Add the stock cube and 1 litre of water, bring to the boil and simmer for 10 minutes.",
+      "uses": [
+        11
+      ]
+    },
+    {
+      "text": "Add the diced courgette, the drained and rinsed beans and the pasta. Simmer for 10 minutes until the pasta is tender.",
+      "uses": [
+        3,
+        0,
+        7
+      ]
+    },
+    {
+      "text": "Stir in the spinach until it wilts and season with salt and pepper.",
+      "uses": [
+        8,
+        13,
+        14
+      ]
+    },
+    {
+      "text": "Ladle into bowls, add a spoonful of pesto to each and grate kashkaval over the top.",
+      "uses": [
+        9,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 600,
+    "protein_g": 24,
+    "carbs_g": 82,
+    "fat_g": 20,
+    "fiber_g": 15
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic bean soup with pistou-style pesto; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

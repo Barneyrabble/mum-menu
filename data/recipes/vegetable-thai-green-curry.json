@@ -1,0 +1,185 @@
+{
+  "id": "vegetable-thai-green-curry",
+  "title": "Vegetable Thai green curry with tofu, lime and basil",
+  "subtitle": "Creamy coconut, fragrant green paste, crisp vegetables",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Thai green curry paste",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелена къри паста",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Firm tofu",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "тофу",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Jasmine rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "жасминов ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, lid on, over a low heat for 12 minutes. Check the curry paste label: some contain shrimp paste, so choose a vegetarian one.",
+      "uses": [
+        9,
+        12,
+        0
+      ]
+    },
+    {
+      "text": "Pat the tofu dry, cut into cubes and fry in the oil for 6 minutes until golden on all sides. Lift out.",
+      "uses": [
+        2,
+        10
+      ]
+    },
+    {
+      "text": "In the same pan fry the curry paste for 1 minute, then pour in the coconut milk with 100 ml water and bring to a simmer.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Add the broccoli florets, sliced pepper and courgette and simmer for 6 minutes, until just tender with a little bite.",
+      "uses": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Stir in the soy sauce, sugar and the juice of half the lime, then return the tofu. Taste and balance with more lime or soy.",
+      "uses": [
+        6,
+        11,
+        7,
+        2
+      ]
+    },
+    {
+      "text": "Serve over the rice with torn basil and a lime wedge.",
+      "uses": [
+        8,
+        9,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 28,
+    "carbs_g": 90,
+    "fat_g": 43,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Thai green curry (vegetarian); cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

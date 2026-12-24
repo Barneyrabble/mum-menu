@@ -1,0 +1,167 @@
+{
+  "id": "mujadara",
+  "title": "Mujadara with deeply crispy onions and garlic yoghurt",
+  "subtitle": "Lentils and rice with spiced, dark-fried onions",
+  "time_min": 55,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Brown or green lentils",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кафява леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз дълго зърно",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": "1/2",
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the onions thinly. Fry them in the oil over a medium heat for 25 to 30 minutes, stirring often, until dark brown and crisp at the edges. Lift out half and keep for the top.",
+      "uses": [
+        2,
+        5
+      ]
+    },
+    {
+      "text": "Add the rinsed lentils, cumin, cinnamon, 600 ml water and a teaspoon of salt to the pan with the remaining onions. Bring to the boil, cover and simmer for 15 minutes.",
+      "uses": [
+        0,
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "Stir in the rice, cover and cook on the lowest heat for 15 minutes, until all the water is absorbed and the rice is tender. Rest, covered, for 5 minutes.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Mix the yoghurt with the crushed garlic, a squeeze of lemon and a pinch of salt. Chop the cucumber for a fresh side.",
+      "uses": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Fluff the mujadara with a fork, season with pepper and pile the reserved crispy onions on top. Serve with the garlic yoghurt and cucumber.",
+      "uses": [
+        11,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 32,
+    "carbs_g": 118,
+    "fat_g": 20,
+    "fiber_g": 14
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic mujadara; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

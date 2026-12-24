@@ -1,0 +1,173 @@
+{
+  "id": "cheese-vegetable-traybake",
+  "title": "Halloumi and vegetable traybake with lemon and oregano",
+  "subtitle": "Charred cheese, sweet roasted veg and crisp potatoes on one tray",
+  "time_min": 50,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "protein",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Halloumi (or cheese for grilling)",
+      "qty": 225,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "халуми",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "малки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 220 °C. Halve the potatoes, toss with half the oil, salt and pepper on a large tray and roast for 15 minutes.",
+      "uses": [
+        1,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Cut the courgette, pepper and onion into chunky pieces. Add to the tray with the whole garlic cloves, oregano and the remaining oil. Roast for 15 minutes.",
+      "uses": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Cut the halloumi into thick slabs. Add them to the tray with the cherry tomatoes. Roast for 12 to 15 minutes until the cheese is golden and the tomatoes burst. (With sirene instead, add it in the last 8 minutes; it will soften rather than hold its shape.)",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Squeeze over the lemon juice, season with pepper and serve straight from the tray.",
+      "uses": [
+        7,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 34,
+    "carbs_g": 58,
+    "fat_g": 42,
+    "fiber_g": 9
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic halloumi and roasted vegetable traybake; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

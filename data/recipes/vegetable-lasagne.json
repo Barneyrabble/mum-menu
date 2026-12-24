@@ -1,0 +1,212 @@
+{
+  "id": "vegetable-lasagne",
+  "title": "Vegetable lasagne with roasted veg and cheesy béchamel",
+  "subtitle": "Layers of roasted vegetables, rich tomato and golden sauce",
+  "time_min": 90,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Lasagne sheets",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "лазаня листа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Passata",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "доматен сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 500,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground nutmeg",
+      "qty": "1/4",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mozzarella",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "моцарела",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Dice the courgette, pepper and mushrooms, toss with 2 tablespoons of oil, salt and pepper, and roast on a tray for 20 minutes.",
+      "uses": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "text": "Soften the chopped onion in the remaining oil for 6 minutes, add the garlic, passata and oregano and simmer for 10 minutes. Stir in the roasted vegetables.",
+      "uses": [
+        4,
+        14,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "For the béchamel, melt the butter, stir in the flour for 1 minute, then whisk in the milk gradually. Simmer for 5 minutes until thick and add the nutmeg, salt and pepper.",
+      "uses": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Lower the oven to 180 °C. In a baking dish layer sauce, lasagne sheets and béchamel, repeating twice and finishing with béchamel.",
+      "uses": [
+        0,
+        6,
+        10
+      ]
+    },
+    {
+      "text": "Top with torn mozzarella and grated kashkaval. Bake for 40 minutes until golden and bubbling. Rest for 10 minutes before cutting.",
+      "uses": [
+        12,
+        13
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 860,
+    "protein_g": 40,
+    "carbs_g": 84,
+    "fat_g": 40,
+    "fiber_g": 8
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic vegetable lasagne; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

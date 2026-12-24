@@ -1,0 +1,171 @@
+{
+  "id": "tomato-bean-stew-feta",
+  "title": "Smoky tomato and bean stew with crumbled feta",
+  "subtitle": "Balkan-style white beans, paprika and salty cheese",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Tinned white beans",
+      "qty": 800,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бял боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bread",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the chopped onion and pepper in the oil for 8 minutes. Add the garlic, smoked paprika and oregano for 1 minute.",
+      "uses": [
+        2,
+        3,
+        7,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Add the tomatoes, the drained and rinsed beans, 100 ml water, salt and pepper.",
+      "uses": [
+        1,
+        0,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Simmer for 15 minutes, uncovered, stirring and crushing a few beans, until thick and glossy.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Crumble over the feta and scatter with chopped parsley. Serve with warm bread.",
+      "uses": [
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 650,
+    "protein_g": 30,
+    "carbs_g": 90,
+    "fat_g": 19,
+    "fiber_g": 21
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Balkan-style bean and tomato stew; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

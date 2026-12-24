@@ -1,0 +1,173 @@
+{
+  "id": "potato-leek-soup",
+  "title": "Potato and leek soup with garlicky croutons",
+  "subtitle": "Velvety, buttery soup with golden garlic bread crunch",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "seasonal",
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Leeks",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bread",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh chives",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "див лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Trim and slice the leeks, wash them well in a bowl of water to get rid of grit, and drain.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Melt the butter in a large pot and cook the leeks with a pinch of salt over a low heat for 10 minutes, until soft and sweet, not browned.",
+      "uses": [
+        2,
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Add the peeled, diced potatoes, the stock cube and 700 ml water. Simmer for 15 minutes until the potatoes fall apart.",
+      "uses": [
+        1,
+        3
+      ]
+    },
+    {
+      "text": "Meanwhile cut the bread into cubes and fry in the oil with the crushed garlic for 4 minutes until golden and crisp.",
+      "uses": [
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "text": "Blitz the soup with a stick blender until smooth, stir in the milk and warm through. Season with salt and plenty of pepper.",
+      "uses": [
+        4,
+        10,
+        9
+      ]
+    },
+    {
+      "text": "Ladle into bowls and top with the croutons and snipped chives.",
+      "uses": [
+        8,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 15,
+    "carbs_g": 78,
+    "fat_g": 21,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic potato and leek soup; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

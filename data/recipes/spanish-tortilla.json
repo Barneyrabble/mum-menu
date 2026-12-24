@@ -1,0 +1,150 @@
+{
+  "id": "spanish-tortilla",
+  "title": "Spanish tortilla with sweet slow-cooked onion",
+  "subtitle": "Soft, golden potato omelette with a tomato and cucumber salad",
+  "time_min": 50,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sherry or wine vinegar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel the potatoes and slice them thinly, about 3 mm. Slice the onion. Season both with a good pinch of salt.",
+      "uses": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "text": "Heat the oil in a 24 cm non-stick frying pan over a medium-low heat. Cook the potatoes and onion for 20 minutes, turning gently, until completely tender but not browned.",
+      "uses": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Beat the eggs in a large bowl with salt and pepper. Drain the potatoes, keeping a spoonful of the oil, and fold them into the eggs. Rest for 5 minutes.",
+      "uses": [
+        2,
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Heat the reserved oil in the pan over a medium heat, pour in the mixture and cook for 5 minutes, shaking the pan, until the edges are set.",
+      "uses": [
+        3,
+        2
+      ]
+    },
+    {
+      "text": "Slide the tortilla onto a plate, flip it back into the pan and cook for 3 to 4 minutes more. The middle should be just set, slightly soft.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Slice the tomatoes and cucumber, dress with salt and the vinegar, and serve alongside wedges of tortilla.",
+      "uses": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 26,
+    "carbs_g": 50,
+    "fat_g": 44,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic tortilla española; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

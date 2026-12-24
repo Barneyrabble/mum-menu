@@ -1,0 +1,187 @@
+{
+  "id": "pumpkin-soup",
+  "title": "Pumpkin soup with toasted seeds and smoked paprika oil",
+  "subtitle": "Sweet, silky soup with a smoky, crunchy finish",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "seasonal",
+    "classic"
+  ],
+  "season_months": [
+    9,
+    10,
+    11,
+    12,
+    1
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pumpkin",
+      "qty": 700,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "тиква",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 50,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pumpkin seeds",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "тиквени семки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground nutmeg",
+      "qty": "1/4",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bread",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel and deseed the pumpkin and cut it into chunks. Chop the onion and carrot.",
+      "uses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Soften the onion in 1 tablespoon of oil for 5 minutes, add the garlic for 1 minute, then the pumpkin, carrot, stock cube and 700 ml water.",
+      "uses": [
+        9,
+        1,
+        3,
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "text": "Simmer for 20 minutes until the pumpkin is completely soft. Blitz until smooth with a stick blender, then stir in the cream and nutmeg. Season well.",
+      "uses": [
+        5,
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Toast the pumpkin seeds in a dry pan for 2 minutes until they pop. Warm the rest of the oil with the smoked paprika for 30 seconds.",
+      "uses": [
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Ladle the soup into bowls, drizzle with the paprika oil and scatter over the seeds. Serve with toasted bread.",
+      "uses": [
+        6,
+        7,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 520,
+    "protein_g": 14,
+    "carbs_g": 60,
+    "fat_g": 26,
+    "fiber_g": 8
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pumpkin soup; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
