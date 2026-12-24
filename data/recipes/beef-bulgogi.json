@@ -10,10 +10,10 @@
     "inspiration"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/beef-bulgogi.jpg",
+    "credit": "anokarina / Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3ABulgogi_6.jpg"
   },
   "ingredients": [
     {

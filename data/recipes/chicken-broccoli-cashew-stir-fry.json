@@ -11,10 +11,10 @@
     "protein"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/chicken-broccoli-cashew-stir-fry.jpg",
+    "credit": "Tamorlan / Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cashew_chicken_-_Pollo_con_anacardos.JPG"
   },
   "ingredients": [
     {

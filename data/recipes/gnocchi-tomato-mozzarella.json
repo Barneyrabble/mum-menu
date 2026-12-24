@@ -11,10 +11,10 @@
     "vegetarian"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/gnocchi-tomato-mozzarella.jpg",
+    "credit": "Amy Aletheia Cahill / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gnocchi_Red_Sauce.jpg"
   },
   "ingredients": [
     {

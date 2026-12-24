@@ -11,10 +11,10 @@
     "protein"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/garlic-prawn-linguine.jpg",
+    "credit": "Wiki.cullin / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Linguine_with_Shrimp_on_a_round_plate.jpg"
   },
   "ingredients": [
     {

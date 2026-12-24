@@ -11,10 +11,10 @@
     "protein"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/spaghetti-carbonara.jpg",
+    "credit": "Luca Nebuloni / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_carbonara_(32998643591).jpg"
   },
   "ingredients": [
     {

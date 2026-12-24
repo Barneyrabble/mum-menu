@@ -10,10 +10,10 @@
     "classic"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/croque-monsieur.jpg",
+    "credit": "Arnaud 25 / Wikimedia Commons",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Croque-monsieur_01.jpg"
   },
   "ingredients": [
     {

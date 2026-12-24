@@ -18,10 +18,10 @@
     3
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/quick-chicken-pho.jpg",
+    "credit": "Guilhem Vellut from Paris, France / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File%3AChicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg"
   },
   "ingredients": [
     {

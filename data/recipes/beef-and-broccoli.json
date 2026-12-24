@@ -11,10 +11,10 @@
     "protein"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/beef-and-broccoli.jpg",
+    "credit": "jeffreyw / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_beef_(5457397534).jpg"
   },
   "ingredients": [
     {
