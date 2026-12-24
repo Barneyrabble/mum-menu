@@ -18,7 +18,7 @@
   },
   "ingredients": [
     {
-      "name": "Salmon fillets",
+      "name": "Skin-on salmon fillets",
       "qty": 2,
       "unit": "pc",
       "pantry": false,
@@ -98,13 +98,13 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes.",
       "uses": [
         1
       ]
     },
     {
-      "text": "Mix the soy sauce, honey, vinegar, grated garlic and ginger in a small bowl.",
+      "text": "Mix the soy sauce, honey, vinegar, grated garlic and ginger with 3 tbsp water in a small bowl.",
       "uses": [
         3,
         4,
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "text": "Pour the sauce into the pan and spoon it over the salmon for 1–2 minutes until it reduces to a sticky glaze. The fish should flake easily and be opaque in the middle.",
+      "text": "Turn the heat down to medium and pour the sauce into the pan. Spoon it over the salmon for 1–2 minutes until it reduces to a sticky glaze. The fish should flake easily and be opaque in the middle.",
       "uses": [
         0
       ]
@@ -144,7 +144,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic teriyaki salmon, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/teriyaki-salmon/)"
   },
   "nutrition_estimate": {
     "kcal": 690,

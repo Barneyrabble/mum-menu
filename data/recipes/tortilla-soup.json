@@ -102,7 +102,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Avocado",
+      "name": "Ripe avocado",
       "qty": 1,
       "unit": "pc",
       "pantry": false,
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "text": "Add the whole chicken breast and simmer gently for 15 minutes until cooked through with no pink in the middle (75 °C). Lift out and shred with two forks.",
+      "text": "Add the whole chicken breast and simmer gently for 15 to 20 minutes until cooked through with no pink in the middle (75 °C). Lift out onto a plate and shred with two forks.",
       "uses": [
         0
       ]
@@ -195,7 +195,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic Mexican tortilla soup, written from the widely published home-cooking method"
+    "ref": "Checked against Natasha's Kitchen (https://natashaskitchen.com/chicken-tortilla-soup-recipe/)"
   },
   "nutrition_estimate": {
     "kcal": 640,

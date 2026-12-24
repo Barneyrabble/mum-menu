@@ -41,7 +41,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Pineapple chunks, tinned",
+      "name": "Pineapple chunks in juice, tinned",
       "qty": 100,
       "unit": "g",
       "pantry": false,
@@ -127,7 +127,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes.",
       "uses": [
         7,
         13
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Cut the pork into 2 cm chunks and season. Toss with the beaten egg, then roll in 4 tbsp cornflour until well coated.",
+      "text": "Cut the pork into 2 cm chunks and season. Toss with the beaten egg, then roll in 4 tbsp of the cornflour until well coated.",
       "uses": [
         0,
         13,
@@ -153,14 +153,14 @@
       ]
     },
     {
-      "text": "Heat the oil in a deep pan to 180 °C (a cube of bread should brown in 20 seconds). Fry the pork in two batches for 4 to 5 minutes until crisp, golden and cooked through with no pink. Drain on paper, keeping 1 tbsp of the oil.",
+      "text": "Heat the oil in a deep, heavy pan to 180 °C (a cube of bread should turn golden in about 20 seconds). Lower the pork in gently, in two batches, and fry for 4 to 5 minutes until crisp, golden and cooked through with no pink. Never leave hot oil unattended. Drain on kitchen paper. Let the oil cool, then pour it off into a heatproof jar, leaving 1 tbsp in the pan.",
       "uses": [
         12,
         0
       ]
     },
     {
-      "text": "In a clean wok or pan with that 1 tbsp oil, stir-fry the chopped pepper and onion for 3 minutes. Add the garlic for 30 seconds.",
+      "text": "In the pan with that 1 tbsp oil, stir-fry the chopped pepper and onion for 3 minutes. Add the garlic for 30 seconds.",
       "uses": [
         12,
         4,
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "text": "Pour in the sauce and pineapple. Bubble for 2 minutes; if it is thin, stir in the last 1 tsp cornflour mixed with a splash of water. Toss the pork through just before serving so it stays crisp, and serve with rice.",
+      "text": "Pour in the sauce and the pineapple. Bubble for 2 minutes. Mix 2 tsp of the remaining cornflour with 2 tbsp cold water, stir it in and cook 1 minute until thick and glossy. Toss the pork through just before serving so it stays crisp, and serve with the rice.",
       "uses": [
         3,
         2,
@@ -188,7 +188,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic sweet and sour pork, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/sweet-and-sour-pork/)"
   },
   "status": "live",
   "added_by": "claude",

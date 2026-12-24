@@ -95,7 +95,7 @@
   ],
   "steps": [
     {
-      "text": "Whisk the flour, eggs, milk, a pinch of salt and 15 g melted butter into a smooth, thin batter. Rest it for 15 minutes if you have time.",
+      "text": "Whisk the flour, eggs, milk, a pinch of salt and 15 g melted butter into a smooth, thin batter (like single cream). Rest it for 15 minutes if you can; 30 is better.",
       "uses": [
         0,
         1,
@@ -113,13 +113,13 @@
       ]
     },
     {
-      "text": "Heat a lightly buttered non-stick pan over a medium-high heat. Pour in a thin layer of batter, swirling to coat. Cook for 1 to 2 minutes until golden underneath, flip and cook for 30 seconds. Repeat for 4 crêpes, stacking them.",
+      "text": "Heat a 22 cm non-stick pan over a medium-high heat with a little of the remaining butter. Pour in a ladle (about 70 ml) of batter, swirling to coat. Cook for 1 to 2 minutes until golden underneath, flip and cook for 30 seconds. Repeat with the rest of the batter, adding a little butter when the pan looks dry, to make about 6 crêpes, stacking them.",
       "uses": [
         3
       ]
     },
     {
-      "text": "Lay each crêpe flat and top with ham, spinach and grated cheese. Fold the edges into a square.",
+      "text": "Lay each crêpe flat and top with a share of the ham, spinach and grated cheese. Fold the edges into a square.",
       "uses": [
         7,
         4,
@@ -136,7 +136,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic savoury crêpes with ham, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats crêpe batter (https://www.recipetineats.com/crepes/)"
   },
   "nutrition_estimate": {
     "kcal": 690,

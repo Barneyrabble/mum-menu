@@ -120,7 +120,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 210 °C. Prick the sweet potatoes all over, rub with a little oil and salt and bake directly on the rack for 45 to 50 minutes until soft and wrinkly.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Prick the sweet potatoes all over with a fork, rub with a little oil and salt and bake directly on the oven rack, with a tray on the shelf below to catch drips, for 45 to 50 minutes until soft right through and wrinkly (a knife slides in easily).",
       "uses": [
         0,
         6,
@@ -167,7 +167,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic loaded sweet potato with black beans, written from the widely published home-cooking method"
+    "ref": "Checked against Love and Lemons (https://www.loveandlemons.com/healthy-loaded-sweet-potatoes/)"
   },
   "nutrition_estimate": {
     "kcal": 580,

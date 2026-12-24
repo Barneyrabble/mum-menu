@@ -128,7 +128,7 @@
   ],
   "steps": [
     {
-      "text": "Cover the noodles with hot (not boiling) water for 8 to 10 minutes until bendy but still firm, then drain. No rice noodles? Use thin spaghetti, cooked 1 minute short of done and rinsed.",
+      "text": "Soak the noodles in hot (not boiling) water for 8 to 10 minutes, or as the packet says, until bendy but still firm, then drain. No rice noodles? Use thin spaghetti, cooked 1 minute short of done and rinsed.",
       "uses": [
         0
       ]
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "text": "Tip in the noodles, the sauce, the grated carrot and the sliced spring onions (keep a few green tops back). Toss over a high heat for 2 minutes until the noodles have soaked up the sauce.",
+      "text": "Tip in the noodles, the sauce, the grated carrot and the sliced spring onions (keep a few green tops back). Toss over a high heat for 2 minutes until the noodles have soaked up the sauce, adding a splash of water if the pan looks dry.",
       "uses": [
         0,
         4,
@@ -186,7 +186,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic pad thai, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-pad-thai/)"
   },
   "status": "live",
   "added_by": "claude",

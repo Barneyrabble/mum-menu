@@ -2,11 +2,10 @@
   "id": "koreysko-svinsko-s-gochudzhang",
   "title": "Korean gochujang pork with quick-pickled cucumber",
   "subtitle": "Sweet and spicy pork, rice and crunchy vinegar cucumber",
-  "time_min": 25,
+  "time_min": 30,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "quick",
     "protein",
     "inspiration"
   ],
@@ -34,7 +33,7 @@
     },
     {
       "name": "Gochujang paste",
-      "qty": 1,
+      "qty": 2,
       "unit": "tbsp",
       "pantry": false,
       "ebag_query": "гочуджанг",
@@ -42,7 +41,7 @@
     },
     {
       "name": "Soy sauce",
-      "qty": 2,
+      "qty": 1.5,
       "unit": "tbsp",
       "pantry": false,
       "ebag_query": "соев сос",
@@ -135,7 +134,7 @@
   ],
   "steps": [
     {
-      "text": "Put the rice on in 300 ml water with a lid on, over a low heat, for 12 minutes.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes.",
       "uses": [
         6
       ]
@@ -160,14 +159,14 @@
       ]
     },
     {
-      "text": "Slice the pork into very thin strips. Fry in the oil over a very high heat for 4–5 minutes until browned.",
+      "text": "Slice the pork into very thin strips (about 3 mm; it is easier if the meat is half-frozen). Fry in the oil over a very high heat, in 2 batches so it browns instead of stewing, for 4–5 minutes until browned and cooked through with no pink.",
       "uses": [
         0,
         12
       ]
     },
     {
-      "text": "Add the sauce and stir for 1–2 minutes until it clings to the pork.",
+      "text": "Return all the pork to the pan, add the sauce and stir for 1–2 minutes until it is bubbling and clings to the pork.",
       "uses": [
         0,
         1

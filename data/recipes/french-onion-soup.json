@@ -2,7 +2,7 @@
   "id": "french-onion-soup",
   "title": "French onion soup with a bubbling Gruyère crouton lid",
   "subtitle": "Slow-caramelised onions, a splash of wine and a molten cheesy toast on top",
-  "time_min": 80,
+  "time_min": 85,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -83,7 +83,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Fresh thyme",
+      "name": "Fresh thyme sprigs",
       "qty": 4,
       "unit": "pc",
       "pantry": false,
@@ -98,7 +98,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Baguette",
+      "name": "Baguette slices, about 2 cm thick",
       "qty": 4,
       "unit": "pc",
       "pantry": false,
@@ -131,7 +131,7 @@
       ]
     },
     {
-      "text": "Add the onions with a good pinch of salt and the sugar. Cook for 35 to 40 minutes, stirring every few minutes, until they are deep amber and jammy. Splash in water if they catch.",
+      "text": "Add the onions with a good pinch of salt and the sugar. Cook for 40 to 45 minutes, stirring every few minutes, until they are deep amber and jammy. If they start to stick, add a splash of water.",
       "uses": [
         0,
         3,
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "text": "Dissolve the stock cubes in 700 ml boiling water and add it with the thyme and bay leaf. Simmer gently for 20 minutes, then fish out the herbs and season with pepper.",
+      "text": "Dissolve the stock cubes in 700 ml boiling water and add it with the thyme and bay leaf. Simmer gently, partly covered, for 25 minutes, then fish out the herbs and season with pepper (taste before adding salt, the stock cubes are salty).",
       "uses": [
         7,
         8,
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "text": "Ladle the soup into 2 ovenproof bowls, float 2 toasts on each and pile on the cheese. Grill for 3 to 5 minutes until bubbling and freckled brown. Let it cool for a minute before you eat.",
+      "text": "Ladle the soup into 2 ovenproof bowls (check they are safe under a grill), float 2 toasts on each and pile on the cheese. Place the bowls on a tray and grill for 3 to 5 minutes until bubbling and freckled brown. The bowls will be very hot: let them cool for a minute before you eat.",
       "uses": [
         10,
         11
@@ -173,7 +173,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic French onion soup, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/french-onion-soup/)"
   },
   "nutrition_estimate": {
     "kcal": 560,

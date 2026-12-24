@@ -125,7 +125,7 @@
       ]
     },
     {
-      "text": "Season the prawns, then lay them on top, cover and cook 3–4 minutes until pink and curled. If orzo is hard to find, small pasta shapes or broken spaghetti work too.",
+      "text": "Season the prawns, then lay them on top of the orzo, cover and cook for 3–4 minutes until they are pink and opaque all through and curled. If orzo is hard to find, small pasta shapes or broken spaghetti work too.",
       "uses": [
         0,
         10
@@ -149,7 +149,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic prawn & tomato orzo with garlic, chilli & basil, written from the widely published home-cooking method"
+    "ref": "Checked against The Happy Foodie, Ottolenghi orzo with prawns and tomato (https://thehappyfoodie.co.uk/recipes/ottolenghis-orzo-with-prawns-tomato-and-marinated-feta)"
   },
   "status": "live",
   "added_by": "claude",

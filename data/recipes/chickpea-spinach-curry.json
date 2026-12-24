@@ -2,11 +2,10 @@
   "id": "chickpea-spinach-curry",
   "title": "Chickpea and spinach curry with sizzling spice tarka",
   "subtitle": "A fragrant tomato curry topped with sizzled cumin and chilli, with rice",
-  "time_min": 25,
+  "time_min": 30,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "quick",
     "inspiration",
     "vegetarian",
     "fibre"
@@ -43,7 +42,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Tinned chickpeas",
+      "name": "Tinned chickpeas (1 tin)",
       "qty": 400,
       "unit": "g",
       "pantry": false,
@@ -76,7 +75,7 @@
     },
     {
       "name": "Basmati rice",
-      "qty": 120,
+      "qty": 150,
       "unit": "g",
       "pantry": false,
       "ebag_query": "ориз басмати",
@@ -135,7 +134,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 240 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes.",
       "uses": [
         7,
         14
@@ -153,7 +152,7 @@
       ]
     },
     {
-      "text": "Add the tomatoes and drained chickpeas with 100 ml water and a good pinch of salt. Simmer for 10 minutes until thick, mashing a few chickpeas to thicken the sauce.",
+      "text": "Add the tomatoes and the drained, rinsed chickpeas with 100 ml water and a good pinch of salt. Simmer for 10 minutes until thick, mashing a few chickpeas against the side of the pan to thicken the sauce.",
       "uses": [
         4,
         3
@@ -167,7 +166,7 @@
       ]
     },
     {
-      "text": "For the tarka, heat the last tablespoon of oil in a small pan until shimmering. Add the cumin seeds and chilli flakes and sizzle for 20–30 seconds until they smell toasty.",
+      "text": "For the tarka, near the end of the simmering, heat the last tablespoon of oil in a small pan over a medium-high heat until it shimmers. Add the cumin seeds and chilli flakes and sizzle for 20–30 seconds until they smell toasty. Take care, they spit.",
       "uses": [
         9,
         12,
@@ -185,7 +184,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic chickpea and spinach curry, written from the widely published home-cooking method"
+    "ref": "Checked against SBS Food (https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/chickpea-and-spinach-curry/r8ysvx3ug)"
   },
   "nutrition_estimate": {
     "kcal": 640,

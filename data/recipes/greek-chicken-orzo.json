@@ -2,7 +2,7 @@
   "id": "greek-chicken-orzo",
   "title": "Greek chicken orzo with lemon, olives and feta",
   "subtitle": "One pan, juicy oregano chicken and creamy tomato orzo, finished with salty feta",
-  "time_min": 35,
+  "time_min": 45,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "text": "Stir in the orzo to coat it, then pour in 500 ml hot water mixed with the crumbled stock cube, the lemon zest and the rest of the oregano. If you can't find orzo, any tiny pasta works.",
+      "text": "Zest the lemon with a fine grater and keep the zest. Stir the orzo into the pan for 1 minute to coat it, then pour in 500 ml hot water mixed with the crumbled stock cube, the lemon zest and the rest of the oregano. If you cannot find orzo, any tiny pasta works.",
       "uses": [
         1,
         9,
@@ -168,7 +168,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic Greek chicken and orzo, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/one-pot-baked-greek-chicken-orzo-risoni/)"
   },
   "nutrition_estimate": {
     "kcal": 760,

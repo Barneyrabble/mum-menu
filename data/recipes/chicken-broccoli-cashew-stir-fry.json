@@ -99,13 +99,13 @@
   ],
   "steps": [
     {
-      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then leave it covered to steam.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes.",
       "uses": [
         8
       ]
     },
     {
-      "text": "Slice the chicken into thin strips and toss with 1 tbsp of the soy sauce and the cornflour. Mix 2 tbsp soy sauce, the honey and 60 ml water in a small bowl for the sauce. Peel and grate the ginger and garlic.",
+      "text": "Slice the chicken into thin strips and toss with 1 tbsp of the soy sauce and 1 tsp of the cornflour. In a small bowl, stir the remaining 1 tsp cornflour with 2 tbsp soy sauce, the honey and 60 ml water for the sauce. Peel and grate the ginger and garlic.",
       "uses": [
         0,
         5,
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "text": "Add the garlic and ginger for 30 seconds, then return the chicken and pour in the sauce. Bubble for 1 minute until glossy and coating everything. Stir through the cashews and serve over the rice.",
+      "text": "Add the garlic and ginger for 30 seconds, then return the chicken. Stir the sauce again (the cornflour sinks) and pour it in. Bubble for 1 minute until glossy and coating everything. Stir through the cashews and serve over the rice.",
       "uses": [
         3,
         4,
@@ -148,7 +148,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken and cashew stir-fry, written from the widely published home-cooking method"
+    "ref": "Checked against Once Upon a Chef (https://www.onceuponachef.com/recipes/cashew-chicken.html)"
   },
   "nutrition_estimate": {
     "kcal": 640,

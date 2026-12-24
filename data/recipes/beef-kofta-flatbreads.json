@@ -140,7 +140,7 @@
   ],
   "steps": [
     {
-      "text": "Grate the onion and squeeze out the juice. Mix into the mince with half the parsley, finely chopped, 1 crushed garlic clove, the cumin, coriander, paprika, cinnamon and a good pinch of salt. Mould into 8 sausage shapes and chill while you make the dough.",
+      "text": "Grate the onion and squeeze out the juice with your hands. Mix into the mince with half the parsley, finely chopped, 1 crushed garlic clove, the cumin, coriander, paprika, cinnamon and a good pinch of salt. With damp hands, mould into 8 sausage shapes about 8 cm long and chill while you make the dough.",
       "uses": [
         0,
         1,
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "text": "Stir the flour, baking powder, a pinch of salt and 150 g of the yoghurt into a shaggy dough. Knead for 2 minutes until smooth, cover and rest for 15 minutes.",
+      "text": "Stir the flour, baking powder, a pinch of salt and 150 g of the yoghurt into a shaggy dough. Knead for 2 minutes until smooth (if it sticks to your hands, knead in a spoonful of flour). Cover and rest for 15 minutes.",
       "uses": [
         5,
         6,
@@ -175,13 +175,13 @@
       ]
     },
     {
-      "text": "Divide the dough into 4, roll each out thinly, and cook in a dry, very hot frying pan for 1 to 2 minutes a side until puffed and flecked with brown. Stack under a clean cloth.",
+      "text": "Divide the dough into 4 and roll each out thinly, about 2 mm thick. Cook in a dry, very hot frying pan for 1 to 2 minutes a side until puffed and flecked with brown. Stack under a clean cloth to keep warm. Wipe the pan out with kitchen paper.",
       "uses": [
         5
       ]
     },
     {
-      "text": "Heat the oil in the same pan over a medium-high heat and fry the kofta for 8 to 10 minutes, turning, until browned and cooked through, with no pink in the middle.",
+      "text": "Heat the oil in the same pan over a medium-high heat and fry the kofta for 8 to 10 minutes, turning every couple of minutes, until browned all over and cooked through with no pink in the middle (at least 71 °C).",
       "uses": [
         14,
         0
@@ -206,7 +206,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic beef kofta, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/lamb-kofta/) and HelloFresh (https://www.hellofresh.com.au/recipes/beef-koftas-and-diy-yoghurt-flatbreads-67f83cae0d0527cba53a7b81)"
   },
   "status": "live",
   "added_by": "claude",

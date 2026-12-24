@@ -111,29 +111,30 @@
   ],
   "steps": [
     {
-      "text": "Cook the pasta in well-salted boiling water until al dente, about 10 minutes. Keep a mugful of the water and drain.",
+      "text": "Slice each chicken breast in half horizontally to make thin cutlets. Season and dust with the flour and oregano. Put a large pan of well-salted water on to boil.",
       "uses": [
-        1,
+        0,
+        8,
+        10,
         11
       ]
     },
     {
-      "text": "Slice each chicken breast in half horizontally to make thin cutlets. Season and dust with the flour and oregano.",
-      "uses": [
-        0,
-        8,
-        10
-      ]
-    },
-    {
-      "text": "Fry in the oil in a large pan over a medium-high heat for 4–5 minutes a side until golden and cooked through with no pink inside. Transfer to a plate.",
+      "text": "Heat the oil in a large frying pan over a medium-high heat and fry the chicken for 4–5 minutes a side until golden and cooked through with no pink inside (75 °C). Transfer to a plate.",
       "uses": [
         9,
         0
       ]
     },
     {
-      "text": "In the same pan, fry the sliced garlic and chopped sun-dried tomatoes for 1 minute, then pour in the passata and cream. Simmer for 3–4 minutes until slightly thick.",
+      "text": "When the water boils, add the pasta and cook until al dente, about 10 minutes. Scoop out a mugful of the pasta water, then drain.",
+      "uses": [
+        1,
+        11
+      ]
+    },
+    {
+      "text": "While the pasta cooks, in the same frying pan fry the sliced garlic and chopped sun-dried tomatoes for 1 minute, then pour in the passata and cream. Simmer gently (do not boil hard) for 3–4 minutes until slightly thick.",
       "uses": [
         6,
         3,
@@ -142,14 +143,14 @@
       ]
     },
     {
-      "text": "Stir in the spinach until wilted and add the parmesan. Loosen with a splash of pasta water and season.",
+      "text": "Stir in the spinach until wilted and add the parmesan. Loosen with a splash of the pasta water and season.",
       "uses": [
         2,
         7
       ]
     },
     {
-      "text": "Return the chicken and any juices to the sauce for 1 minute. Toss the pasta through, or serve the chicken on top.",
+      "text": "Return the chicken and any juices to the sauce for 1 minute. Toss the pasta through, or serve the chicken on top of the pasta.",
       "uses": [
         0,
         1
@@ -159,7 +160,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic creamy tuscan-style chicken, written from the widely published home-cooking method"
+    "ref": "Checked against Well Plated (https://www.wellplated.com/tuscan-chicken/)"
   },
   "nutrition_estimate": {
     "kcal": 820,

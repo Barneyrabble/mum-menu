@@ -2,7 +2,7 @@
   "id": "moroccan-chicken-tagine",
   "title": "Moroccan chicken tagine with sticky apricots and almonds",
   "subtitle": "A fragrant, slow-simmered pot with warm spices, sweet fruit and couscous",
-  "time_min": 55,
+  "time_min": 65,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -194,20 +194,20 @@
       ]
     },
     {
-      "text": "Stir in the drained chickpeas and simmer, uncovered, for 10 minutes until the sauce is glossy and the chicken is tender, with clear juices and no pink at the bone.",
+      "text": "Stir in the drained chickpeas and simmer, uncovered, for 10 minutes until the sauce is glossy and the chicken is tender, with clear juices and no pink at the bone (75 °C).",
       "uses": [
         4,
         0
       ]
     },
     {
-      "text": "Toast the almonds in a dry pan for 2 minutes until golden. Tip them out.",
+      "text": "While the chickpeas simmer, toast the almonds in a dry pan over a medium heat for 2 minutes until golden. Tip them out straight away so they do not burn.",
       "uses": [
         7
       ]
     },
     {
-      "text": "Pour 150 ml boiling salted water over the couscous, cover for 5 minutes, then fluff with a fork.",
+      "text": "Put the couscous in a bowl with a pinch of salt, pour over 150 ml boiling water, cover with a plate for 5 minutes, then fluff with a fork.",
       "uses": [
         6,
         17
@@ -232,7 +232,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic moroccan chicken tagine, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-tagine/)"
   },
   "status": "live",
   "added_by": "claude",

@@ -27,7 +27,7 @@
   },
   "ingredients": [
     {
-      "name": "Tinned white beans",
+      "name": "Tinned white beans (400 g tins)",
       "qty": 2,
       "unit": "pc",
       "pantry": false,
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "text": "Soften them in the oil for 5 minutes. Add the tomato purée and paprika and stir for 30 seconds.",
+      "text": "Soften them in the oil over a medium heat for 5 minutes. Add the tomato purée and stir for 30 seconds, then take the pan off the heat and stir in the paprika (it turns bitter if it burns).",
       "uses": [
         1,
         2,
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "text": "Drain and rinse the beans. Add them to the pan with 800 ml water, the savory, and the chilli if you like heat.",
+      "text": "Drain and rinse the beans. Put the pan back on the heat and add the beans with 800 ml water and the savory. Add the dried chilli too if you like heat.",
       "uses": [
         0,
         6,
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "text": "Simmer for 15 minutes. Then mash a handful of beans against the side of the pan: that's what makes it thick, like the slow-cooked version.",
+      "text": "Bring to the boil, then simmer gently for 15 minutes. Mash a handful of beans against the side of the pan with a spoon: that is what makes the soup thick, like the slow-cooked version.",
       "uses": [
         0
       ]
@@ -153,7 +153,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Bob chorba (bean soup), a Bulgarian classic (quick version)"
+    "ref": "Checked against Chasing the Donkey (https://www.chasingthedonkey.com/bulgarian-bean-soup-recipe-bob-chorba)"
   },
   "status": "live",
   "added_by": "claude",

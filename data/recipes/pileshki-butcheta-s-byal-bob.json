@@ -32,7 +32,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Tinned white beans",
+      "name": "Tinned white beans (1 tin, 400 g)",
       "qty": 1,
       "unit": "pc",
       "pantry": false,
@@ -110,7 +110,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 220°C. Pat the chicken dry and rub it with the olive oil, smoked paprika, rosemary, salt and pepper.",
+      "text": "Heat the oven to 220 °C (200 °C fan). Pat the chicken dry and rub it with the olive oil, smoked paprika, rosemary, salt and pepper.",
       "uses": [
         0,
         7,
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "text": "Drain the beans. Stir them and the tomatoes around the chicken and roast for 15 more minutes, until the skin is crisp and the tomatoes burst.",
+      "text": "Drain and rinse the beans. Stir them and the tomatoes around the chicken and roast for 15 more minutes, until the skin is crisp and the tomatoes burst. The chicken is done when the juices run clear when you pierce the thickest part, with no pink (75 °C).",
       "uses": [
         1,
         2,

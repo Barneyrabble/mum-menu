@@ -2,7 +2,7 @@
   "id": "butter-chicken",
   "title": "Butter chicken with silky, buttery tomato sauce",
   "subtitle": "Tender chicken in a mellow, creamy, lightly sweet sauce, with basmati rice",
-  "time_min": 45,
+  "time_min": 60,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -140,7 +140,7 @@
   ],
   "steps": [
     {
-      "text": "Mix the chicken in a bowl with the yoghurt, half the garlic and ginger, 1 tsp garam masala, the cumin, paprika and a pinch of salt. Leave for 20 minutes.",
+      "text": "Cut the chicken into bite-size pieces. Mix in a bowl with the yoghurt, half the garlic and ginger (grated), 1 tsp garam masala, the cumin, paprika and a pinch of salt. Leave in the fridge for at least 30 minutes (longer, up to overnight, gives more flavour).",
       "uses": [
         0,
         1,
@@ -153,14 +153,14 @@
       ]
     },
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
+      "text": "Rinse the rice in a sieve, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, cover with a tight lid, turn the heat right down and cook for 12 minutes without lifting the lid. Turn off the heat and leave it covered for 5 minutes. Start this when you begin the sauce.",
       "uses": [
         7,
         15
       ]
     },
     {
-      "text": "Heat the oil and half the butter in a large pan over a high heat. Fry the chicken for 6 minutes, turning, until browned. It will finish cooking in the sauce.",
+      "text": "Heat the oil and half the butter in a large pan over a high heat. Fry the chicken, with its marinade, for 5–6 minutes, turning, until browned. It will finish cooking in the sauce.",
       "uses": [
         14,
         8,
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "text": "Add the remaining garlic and ginger and the tomato purée for 1 minute, then the passata, chilli powder and 100 ml water. Simmer gently for 12 minutes.",
+      "text": "Add the remaining garlic and ginger and the tomato purée and stir for 1 minute, then add the passata, chilli powder and 100 ml water. Turn the heat down and simmer gently for 15 minutes, stirring now and then.",
       "uses": [
         5,
         6,
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "text": "Stir in the cream, honey, remaining garam masala and the rest of the butter. Simmer 3 minutes until glossy, with the chicken cooked through and no pink (75 °C).",
+      "text": "Stir in the cream, honey, remaining garam masala and the rest of the butter. Simmer for 4–5 minutes until glossy. Cut open a piece of chicken to check it is white all the way through with no pink (75 °C).",
       "uses": [
         4,
         13,
@@ -205,7 +205,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic butter chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/butter-chicken/)"
   },
   "status": "live",
   "added_by": "claude",

@@ -56,7 +56,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Vegetarian hard cheese or kashkaval, to serve",
+      "name": "Hard cheese to serve (optional, vegetarian-label if you want it vegetarian)",
       "qty": 20,
       "unit": "g",
       "pantry": false,
@@ -73,7 +73,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the spaghetti in well-salted boiling water until al dente, about 9–10 minutes. Scoop out a mugful of the water before draining.",
+      "text": "Cook the spaghetti in a large pan of boiling water with 1 tbsp salt added until al dente, about 9–10 minutes. Scoop out a mugful of the water before draining.",
       "uses": [
         0,
         6
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "text": "Warm the olive oil and garlic together in a wide pan over a low-medium heat. Cook gently for 3–4 minutes until the garlic is pale gold. Do not let it go dark brown or it turns bitter.",
+      "text": "About 4 minutes before the pasta is ready, warm the olive oil and garlic together in a wide pan over a low-medium heat. Cook gently for 3–4 minutes until the garlic is pale gold. Do not let it go dark brown or it turns bitter.",
       "uses": [
         3,
         1
@@ -116,7 +116,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic spaghetti aglio e olio, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/aglio-e-olio-garlic-spaghetti/)"
   },
   "nutrition_estimate": {
     "kcal": 690,

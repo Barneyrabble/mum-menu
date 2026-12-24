@@ -25,7 +25,7 @@
   },
   "ingredients": [
     {
-      "name": "Whole sea bass, gutted and scaled",
+      "name": "Whole sea bass (about 400 g each), gutted and scaled",
       "qty": 2,
       "unit": "pc",
       "pantry": false,
@@ -49,7 +49,7 @@
       "ebag_product_url": null
     },
     {
-      "name": "Kalamata olives",
+      "name": "Kalamata olives, pitted",
       "qty": 60,
       "unit": "g",
       "pantry": false,
@@ -104,7 +104,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 210 °C (190 °C fan). Slice the potatoes into thin rounds, toss on a large tray with 2 tbsp olive oil, half the thyme, salt and pepper, and roast for 15 minutes.",
+      "text": "Heat the oven to 210 °C (190 °C fan). Slice the potatoes into thin rounds about 3 mm thick, toss on a large tray with 2 tbsp olive oil, half the thyme, salt and pepper, and spread them out in one layer. Roast for 15 minutes until they are just starting to colour.",
       "uses": [
         1,
         7,
@@ -113,17 +113,18 @@
       ]
     },
     {
-      "text": "Pat the fish dry inside and out. Slash each side two or three times to the bone, season well and stuff the bellies with lemon slices, crushed garlic and a few parsley stalks.",
+      "text": "While the potatoes roast, pat the fish dry inside and out. Slash each side two or three times down to the bone, season well and stuff the bellies with lemon slices, crushed garlic, a few parsley stalks and a pinch of the remaining thyme.",
       "uses": [
         0,
         2,
         5,
         6,
+        8,
         9
       ]
     },
     {
-      "text": "Rub the fish with the remaining oil. Lay on top of the part-cooked potatoes and add the halved tomatoes and olives around them.",
+      "text": "Rub the fish with the remaining oil. Take the tray out of the oven, lay the fish on top of the part-cooked potatoes and add the halved tomatoes and olives around them.",
       "uses": [
         0,
         3,
@@ -132,7 +133,7 @@
       ]
     },
     {
-      "text": "Bake for 20–25 minutes until the flesh is opaque and lifts easily off the bone near the backbone. A probe should read about 63 °C.",
+      "text": "Put the tray back in the oven and bake for 20–25 minutes, until the flesh is opaque and white and lifts easily off the bone near the backbone (push a knife in at the thickest part to check). A probe should read about 63 °C.",
       "uses": [
         0
       ]
@@ -155,7 +156,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic baked sea bass (lavrak) with lemon, olives & potatoes, written from the widely published home-cooking method"
+    "ref": "Checked against Irish Times (https://www.irishtimes.com/food/recipes/2023/08/05/tray-baked-seabass-with-potatoes-and-spinach/): same 200 °C tray-bake of whole sea bass over potatoes, 25-30 min"
   },
   "status": "live",
   "added_by": "claude",
