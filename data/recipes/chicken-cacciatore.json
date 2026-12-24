@@ -1,0 +1,184 @@
+{
+  "id": "chicken-cacciatore",
+  "title": "Chicken cacciatore with olives and rosemary",
+  "subtitle": "Hunter-style chicken braised in tomato, wine and peppers, served on pasta",
+  "time_min": 70,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thighs, bone-in",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black olives",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "маслини",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh rosemary",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "розмарин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tagliatelle or penne",
+      "qty": 160,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Season the chicken and brown it skin-side down in the oil for 8 minutes until deep golden. Turn, brown briefly and lift out.",
+      "uses": [
+        0,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "In the same pan, cook the sliced onion, pepper and mushrooms for 8 minutes. Add the garlic and rosemary for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Pour in the wine and let it bubble for 2 minutes, scraping the pan.",
+      "uses": [
+        6
+      ]
+    },
+    {
+      "text": "Add the tomatoes and olives and return the chicken. Cover and simmer gently for 35 minutes.",
+      "uses": [
+        5,
+        7,
+        0
+      ]
+    },
+    {
+      "text": "Uncover for the last 10 minutes so the sauce thickens. The chicken should be tender and cooked through (75 °C, juices clear). Boil the pasta meanwhile.",
+      "uses": [
+        9
+      ]
+    },
+    {
+      "text": "Serve the chicken and sauce over the pasta with a grind of black pepper.",
+      "uses": [
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 46,
+    "carbs_g": 66,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (pollo alla cacciatora)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

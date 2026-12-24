@@ -1,0 +1,149 @@
+{
+  "id": "greek-lemon-chicken-potatoes",
+  "title": "Greek lemon chicken and potatoes with oregano",
+  "subtitle": "Tangy, garlicky roast chicken thighs on potatoes that soak up the lemon juices",
+  "time_min": 85,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thighs, bone-in",
+      "qty": 700,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Peel the potatoes and cut into thick wedges.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "In a roasting tin mix the oil, juice of 1½ lemons, crushed garlic, oregano, salt and pepper.",
+      "uses": [
+        5,
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "text": "Add the potatoes and chicken and turn in the marinade. Nestle the chicken skin-side up on top, with the remaining lemon sliced between.",
+      "uses": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Dissolve the stock cube in 250 ml hot water and pour it round the edge, not over the skin.",
+      "uses": [
+        6
+      ]
+    },
+    {
+      "text": "Roast for 50–60 minutes, stirring the potatoes once, until the skin is golden, the potatoes are tender and the chicken is cooked through (juices clear, 75 °C at the bone).",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Rest for 5 minutes and spoon the lemony pan juices over everything.",
+      "uses": [
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 48,
+    "carbs_g": 50,
+    "fat_g": 46,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (kotopoulo lemonato me patates)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

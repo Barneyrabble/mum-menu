@@ -1,0 +1,171 @@
+{
+  "id": "beef-stroganoff",
+  "title": "Beef stroganoff with paprika and tangy soured cream",
+  "subtitle": "Seared beef strips and mushrooms in a velvety paprika-mustard cream sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef sirloin or fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soured cream",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.25,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the rice on to cook according to the packet.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Slice the beef into thin strips and season. Sear in the hot oil in two batches for 1–2 minutes each so it stays pink and tender. Lift out.",
+      "uses": [
+        0,
+        9,
+        11
+      ]
+    },
+    {
+      "text": "In the same pan, melt the butter and cook the sliced onion for 4 minutes, then the sliced mushrooms for 6 minutes until golden.",
+      "uses": [
+        8,
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Stir in the paprika, mustard and stock cube dissolved in 100 ml hot water. Bubble for 2 minutes.",
+      "uses": [
+        7,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "Lower the heat, stir in the soured cream and return the beef with its juices. Warm for 1 minute without boiling.",
+      "uses": [
+        3,
+        0
+      ]
+    },
+    {
+      "text": "Serve over the rice, scattered with chopped parsley.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 46,
+    "carbs_g": 66,
+    "fat_g": 36,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (beef stroganoff)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

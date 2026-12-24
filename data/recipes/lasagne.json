@@ -1,0 +1,205 @@
+{
+  "id": "lasagne",
+  "title": "Lasagne with slow ragu and bubbling cheesy top",
+  "subtitle": "Rich beef ragu, silky white sauce and a golden, bubbling crust",
+  "time_min": 120,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Minced beef",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lasagne sheets",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "лазаня листа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan or kashkaval, grated",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Nutmeg",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the finely chopped onion and carrot in the oil for 8 minutes. Add the garlic for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        13
+      ]
+    },
+    {
+      "text": "Turn up the heat, add the beef and brown it well, breaking up lumps, for 8 minutes until no pink remains.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the tomato paste, tomatoes, oregano, salt and pepper. Simmer for 40 minutes on low until thick and glossy.",
+      "uses": [
+        4,
+        5,
+        11,
+        14
+      ]
+    },
+    {
+      "text": "For the white sauce, melt the butter, stir in the flour for 1 minute, then add the milk gradually, whisking, until thick. Season with nutmeg and salt.",
+      "uses": [
+        8,
+        9,
+        7,
+        12
+      ]
+    },
+    {
+      "text": "Heat the oven to 190 °C. In a small baking dish layer ragu, pasta sheets and white sauce, repeating until you finish with white sauce. Scatter over the cheese.",
+      "uses": [
+        6,
+        10
+      ]
+    },
+    {
+      "text": "Bake for 35 minutes until golden and bubbling. Rest for 10 minutes so it holds its shape when cut.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 870,
+    "protein_g": 45,
+    "carbs_g": 72,
+    "fat_g": 43,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (lasagne al forno with ragu and bechamel)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

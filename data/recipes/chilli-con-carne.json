@@ -1,0 +1,197 @@
+{
+  "id": "chilli-con-carne",
+  "title": "Chilli con carne with smoky heat and cool soured cream",
+  "subtitle": "Beef, kidney beans and smoked paprika in a thick sauce, served on rice",
+  "time_min": 60,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Minced beef",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red kidney beans, tinned",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "червен боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soured cream",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the chopped onion and pepper in the oil for 6 minutes. Add the garlic for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "text": "Add the beef and brown it well, breaking it up, until no pink remains.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the chilli, cumin, smoked paprika and tomato paste and cook for 1 minute until fragrant.",
+      "uses": [
+        9,
+        10,
+        11,
+        6
+      ]
+    },
+    {
+      "text": "Add the tomatoes and 150 ml water, season, and simmer uncovered for 30 minutes, stirring now and then.",
+      "uses": [
+        4,
+        13
+      ]
+    },
+    {
+      "text": "Drain and rinse the beans, stir them in and cook for 10 minutes more until the sauce is thick. Meanwhile boil the rice according to the packet.",
+      "uses": [
+        5,
+        7
+      ]
+    },
+    {
+      "text": "Taste and add more chilli or salt. Serve over the rice with soured cream on top.",
+      "uses": [
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 46,
+    "carbs_g": 92,
+    "fat_g": 26,
+    "fiber_g": 13
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (chilli con carne)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

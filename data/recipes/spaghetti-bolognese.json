@@ -1,0 +1,189 @@
+{
+  "id": "spaghetti-bolognese",
+  "title": "Spaghetti bolognese with slow-simmered rich ragu",
+  "subtitle": "Meaty, tomatoey ragu made silky with a splash of milk, over spaghetti",
+  "time_min": 110,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Minced beef",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spaghetti",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спагети",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery stalk",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan, grated",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the finely chopped onion, carrot and celery in the oil over a medium heat for 10 minutes until soft. Add the garlic for 1 minute.",
+      "uses": [
+        2,
+        3,
+        4,
+        5,
+        11
+      ]
+    },
+    {
+      "text": "Raise the heat, add the beef and brown it hard for 8–10 minutes, breaking it up, until no pink remains.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the tomato paste and cook for 1 minute, then add the tomatoes, oregano, salt and pepper.",
+      "uses": [
+        6,
+        7,
+        10,
+        12
+      ]
+    },
+    {
+      "text": "Pour in the milk and 100 ml water. Simmer on the lowest heat, partly covered, for 1 hour, stirring now and then, until rich and thick.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Boil the spaghetti in well-salted water until al dente, keeping a mug of pasta water.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Toss the pasta with the sauce and a splash of pasta water. Serve with grated parmesan.",
+      "uses": [
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 44,
+    "carbs_g": 92,
+    "fat_g": 29,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (ragu alla bolognese)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

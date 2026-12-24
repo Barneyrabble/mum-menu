@@ -1,0 +1,175 @@
+{
+  "id": "fish-and-tomato-stew",
+  "title": "Ribena chorba style fish stew with lemon and parsley",
+  "subtitle": "White fish simmered with potato, tomato and paprika, finished with lemony parsley",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Hake or cod fillets",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "хек филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the chopped onion and carrot in the oil for 6 minutes. Stir in the paprika for 20 seconds.",
+      "uses": [
+        2,
+        3,
+        10,
+        8
+      ]
+    },
+    {
+      "text": "Add the diced potatoes, the pepper, grated tomatoes, bay leaf and 600 ml hot water. Season and simmer for 15 minutes until the potatoes are nearly tender.",
+      "uses": [
+        1,
+        4,
+        5,
+        9,
+        11
+      ]
+    },
+    {
+      "text": "Cut the fish into large chunks and slide them into the pot. Do not stir hard.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Simmer very gently for 6–8 minutes until the fish is opaque and flakes easily.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Squeeze in lemon juice and scatter generously with chopped parsley. Serve with bread.",
+      "uses": [
+        7,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 430,
+    "protein_g": 40,
+    "carbs_g": 38,
+    "fat_g": 13,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (ribena chorba-style tomato and potato fish stew)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
