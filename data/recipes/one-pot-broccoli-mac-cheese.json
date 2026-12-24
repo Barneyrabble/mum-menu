@@ -1,0 +1,135 @@
+{
+  "id": "one-pot-broccoli-mac-cheese",
+  "title": "Broccoli mac and cheese with mustard and sharp cheddar",
+  "subtitle": "Creamy stovetop macaroni, no roux and no draining, with broccoli folded in",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "quick",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Macaroni",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "макарони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mature cheddar",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чедър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Whole milk",
+      "qty": 300,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the broccoli into small florets, about 2 cm across, and coarsely grate the cheddar.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Put the macaroni, milk, 250 ml water and 1/2 tsp salt in a deep, wide pan. Bring just to a simmer over a medium heat, stirring so the pasta doesn't stick to the bottom.",
+      "uses": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "text": "Simmer for 8 minutes, stirring often. Don't let it boil hard or the milk will catch. Add the broccoli on top and cook for 4–5 minutes more, until the macaroni and broccoli are tender.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Take the pan off the heat. Stir in the butter, mustard and garlic powder until melted. The sauce will look thin but thickens as the starch from the pasta works.",
+      "uses": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Add the cheddar in handfuls, stirring until smooth, and leave for 2 minutes to thicken. Season with pepper and a little salt if needed, then serve straight away.",
+      "uses": [
+        2,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 754,
+    "protein_g": 36,
+    "carbs_g": 76,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Melissa's Southern Style Kitchen, broccoli mac and cheese (https://www.melissassouthernstylekitchen.com/broccoli-mac-and-cheese/)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

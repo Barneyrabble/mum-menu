@@ -1,0 +1,152 @@
+{
+  "id": "arrabbiata-white-beans",
+  "title": "Arrabbiata penne with white beans and garlic",
+  "subtitle": "Fiery tomato sauce with creamy beans for a filling, meat-free one-pot",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre"
+  ],
+  "image": {
+    "src": "images/arrabbiata-white-beans.jpg",
+    "credit": "Engin_Akyurt / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/pasta-pastry-hot-italy-food-2938726/"
+  },
+  "ingredients": [
+    {
+      "name": "Penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned white beans",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бял боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нарязани домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh red chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil or parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Drain and rinse the beans. Slice the garlic thinly, and finely chop the chilli (remove the seeds for a milder sauce, and wash your hands afterwards).",
+      "uses": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Warm the oil in a deep frying pan over a medium-low heat. Cook the garlic, chilli and oregano for 1–2 minutes until fragrant. Don't let the garlic brown or it will taste bitter.",
+      "uses": [
+        8,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "text": "Add the tomatoes, crumble in the stock cube, and pour in 350 ml water. Add the penne, bring to the boil, cover and simmer on a medium-low heat for 10 minutes, stirring now and then.",
+      "uses": [
+        2,
+        7,
+        0
+      ]
+    },
+    {
+      "text": "Stir in the beans and cook uncovered for 4–5 minutes until the penne is tender and the sauce is thick and glossy. Add a splash of water if it gets dry.",
+      "uses": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Season with salt and pepper, tear the basil over the top and serve.",
+      "uses": [
+        5,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 615,
+    "protein_g": 24,
+    "carbs_g": 105,
+    "fat_g": 11,
+    "fiber_g": 14
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pasta all'arrabbiata, with white beans added for body, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

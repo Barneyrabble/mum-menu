@@ -1,0 +1,162 @@
+{
+  "id": "salmon-spinach-pasta",
+  "title": "Creamy salmon and spinach pasta with lemon and dill",
+  "subtitle": "Flaky salmon and wilted spinach folded through a light lemon cream sauce",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein"
+  ],
+  "image": {
+    "src": "images/salmon-spinach-pasta.jpg",
+    "credit": "m_krohn / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/pasta-italian-cuisine-dish-salmon-6522515/"
+  },
+  "ingredients": [
+    {
+      "name": "Skinless salmon fillets",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "филе от сьомга",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Penne or fusilli",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the salmon into 3 cm cubes, check for stray bones and season lightly with salt and pepper. Dice the onion, zest the lemon and cut it in half.",
+      "uses": [
+        0,
+        10,
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Heat the oil in a deep frying pan over a medium heat. Soften the onion for 4–5 minutes, then add the sliced garlic for 1 minute.",
+      "uses": [
+        9,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Crumble in the stock cube, add 450 ml water, the lemon zest and the pasta. Bring to the boil, cover and simmer on a medium-low heat for 10 minutes, stirring now and then.",
+      "uses": [
+        8,
+        6,
+        2
+      ]
+    },
+    {
+      "text": "Stir in the cream, then lay the salmon on top. Cover and cook for 4–5 minutes, until the pasta is tender and the salmon is opaque all the way through and flakes easily.",
+      "uses": [
+        5,
+        0
+      ]
+    },
+    {
+      "text": "Gently fold in the spinach until it wilts (about 1 minute), trying not to break up the salmon too much. Squeeze in the juice of the lemon, add the chopped dill and season to taste.",
+      "uses": [
+        1,
+        6,
+        7,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 740,
+    "protein_g": 39,
+    "carbs_g": 70,
+    "fat_g": 34,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic creamy salmon and spinach pasta, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

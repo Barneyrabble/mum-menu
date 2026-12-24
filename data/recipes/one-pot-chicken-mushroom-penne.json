@@ -1,0 +1,168 @@
+{
+  "id": "one-pot-chicken-mushroom-penne",
+  "title": "Creamy chicken and mushroom penne with thyme",
+  "subtitle": "Golden mushrooms and juicy chicken in a light garlic cream sauce, all in one pan",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein"
+  ],
+  "image": {
+    "src": "images/one-pot-chicken-mushroom-penne.jpg",
+    "credit": "Engin_Akyurt / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/pasta-pastry-sos-food-penne-meat-2776645/"
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chestnut or white mushrooms",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "шампиньони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 20,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 2 cm chunks and season with salt, pepper and half the thyme. Slice the mushrooms and dice the onion.",
+      "uses": [
+        0,
+        1,
+        2,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a deep, wide pan over a medium-high heat. Brown the chicken for 4–5 minutes, turning, then lift it onto a plate. It will finish cooking later.",
+      "uses": [
+        0,
+        9
+      ]
+    },
+    {
+      "text": "Add the rest of the oil and the mushrooms. Fry for 5–6 minutes without fussing until golden and the water has cooked off, then add the onion for 3 minutes and the sliced garlic for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Crumble in the stock cube, add 500 ml water, the remaining thyme and the penne. Bring to the boil, cover and simmer on a medium-low heat for 10 minutes, stirring now and then.",
+      "uses": [
+        7,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Return the chicken and any juices to the pan, add the cream and simmer uncovered for 4–5 minutes until the pasta is tender and the sauce is silky. Cut a piece of chicken open to check: no pink, and 75 °C in the middle.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Stir in half the grated parmesan, season to taste and serve with the rest sprinkled on top.",
+      "uses": [
+        6,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 700,
+    "protein_g": 48,
+    "carbs_g": 76,
+    "fat_g": 22,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic one-pot creamy chicken and mushroom pasta, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

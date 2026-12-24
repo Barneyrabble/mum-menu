@@ -1,0 +1,167 @@
+{
+  "id": "one-pot-puttanesca",
+  "title": "Pasta puttanesca with anchovies, capers and olives",
+  "subtitle": "Spaghetti cooked straight in a punchy tomato sauce, ready in 25 minutes",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Spaghetti",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спагети",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Anchovy fillets in oil",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "аншоа филета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Capers",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "каперси",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitted black olives",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "черни маслини без костилки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flat-leaf parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large, deep frying pan over a medium heat. Add the sliced garlic, drained anchovies and half the capers. Stir for 1–2 minutes until the anchovies melt into the oil. Don't let the garlic brown.",
+      "uses": [
+        10,
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Stir in the tomato paste, chilli flakes and oregano for 1 minute, then pour in 650 ml water and scrape up anything stuck to the pan. No salt is needed, the anchovies, capers and olives bring plenty.",
+      "uses": [
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Snap the spaghetti in half and lay it in the pan with the halved cherry tomatoes. Bring to the boil, then cook on a medium-high heat for 7 minutes, stirring often and pushing the pasta under the liquid as it softens.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Add the olives and the remaining capers. Turn the heat to medium and cook for 3–4 minutes more, stirring, until the pasta is just tender and the sauce is thick enough to cling. Add a splash of water if it gets dry before the pasta is ready.",
+      "uses": [
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Off the heat, stir through the chopped parsley and plenty of black pepper. Serve straight from the pan. For a vegetarian version, simply leave out the anchovies.",
+      "uses": [
+        7,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 550,
+    "protein_g": 18,
+    "carbs_g": 82,
+    "fat_g": 17,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Skinnytaste, one-pot spaghetti puttanesca (https://www.skinnytaste.com/one-pot-spaghetti-puttanesca/)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

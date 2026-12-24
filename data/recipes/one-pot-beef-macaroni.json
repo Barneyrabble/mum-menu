@@ -1,0 +1,163 @@
+{
+  "id": "one-pot-beef-macaroni",
+  "title": "Bulgarian-style macaroni with spiced mince and tomato",
+  "subtitle": "Makaroni s kajma: paprika-scented mince, cooked in with the pasta, finished with cheese",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/one-pot-beef-macaroni.jpg",
+    "credit": "juergen_s / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/noodles-minced-meat-bolognese-2920379/"
+  },
+  "ingredients": [
+    {
+      "name": "Mixed beef and pork mince",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма смес",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Macaroni",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "макарони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нарязани домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval (or white sirene)",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried savory (chubritsa) or oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a deep, wide pan over a medium heat. Fry the finely diced onion for 5 minutes until soft and golden.",
+      "uses": [
+        9,
+        1
+      ]
+    },
+    {
+      "text": "Add the mince and fry on a medium-high heat for 6–8 minutes, breaking it up with a spoon, until all the pink is gone and it starts to brown. Stir in the crushed garlic for 1 minute.",
+      "uses": [
+        0,
+        2
+      ]
+    },
+    {
+      "text": "Take the pan off the heat for a moment and stir in the paprika (it turns bitter if it burns), then add the tomato paste, savory, 1/2 tsp salt and pepper.",
+      "uses": [
+        7,
+        5,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Add the tomatoes, 400 ml water and the macaroni. Bring to the boil, cover and simmer on a medium-low heat for 12–14 minutes, stirring every few minutes, until the macaroni is tender and the sauce is thick.",
+      "uses": [
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Check the mince is cooked through with no pink left, and add a splash of water if the pan looks dry. Taste and adjust the seasoning.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Serve in bowls with the kashkaval grated over the top. Crumbled sirene works just as well.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 735,
+    "protein_g": 39,
+    "carbs_g": 75,
+    "fat_g": 31,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Bulgarian macaroni with mince (makaroni s kajma), written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "pasta-alla-norma",
+  "title": "Pasta alla Norma with golden aubergine and basil",
+  "subtitle": "Sicilian tomato and fried aubergine pasta, cooked in one pan and topped with salty cheese",
+  "time_min": 40,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Aubergine",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "патладжан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нарязани домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rigatoni or penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста ригатони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White sirene (or ricotta salata)",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бяло саламурено сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the aubergine into 2 cm cubes. Toss them with 1/2 tsp salt and leave for 10 minutes, then pat dry with kitchen paper so they brown instead of steaming.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Heat 2 tbsp oil in a large, deep frying pan over a medium-high heat. Fry the aubergine for 8–10 minutes, turning, until golden and soft all the way through. Tip it onto a plate.",
+      "uses": [
+        7,
+        0
+      ]
+    },
+    {
+      "text": "Lower the heat to medium and add the last tbsp of oil. Cook the sliced garlic and chilli flakes for 1 minute, then add the tomatoes and 300 ml water.",
+      "uses": [
+        7,
+        3,
+        6,
+        1
+      ]
+    },
+    {
+      "text": "Add the rigatoni and bring to the boil. Cover and simmer on a medium-low heat for 12–14 minutes, stirring every few minutes, until the pasta is tender with a little bite and the sauce has thickened.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Fold the aubergine back in with most of the torn basil and warm through for 1–2 minutes. Season with pepper and salt if it needs it.",
+      "uses": [
+        0,
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Serve with the cheese crumbled or grated over the top and the rest of the basil. Ricotta salata is traditional, white sirene is the Bulgarian shortcut.",
+      "uses": [
+        4,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 648,
+    "protein_g": 20,
+    "carbs_g": 88,
+    "fat_g": 24,
+    "fiber_g": 12
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Caroline's Cooking, pasta alla Norma (https://www.carolinescooking.com/pasta-alla-norma/)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

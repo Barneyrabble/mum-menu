@@ -1,0 +1,169 @@
+{
+  "id": "chicken-leek-orzo",
+  "title": "Chicken and leek orzo with mustard and thyme",
+  "subtitle": "Soft, buttery leeks, golden chicken thighs and creamy orzo in one pan",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless skinless chicken thighs",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Leek",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Orzo",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста орзо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 80,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flat-leaf parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 15,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 3 cm pieces and season with salt, pepper and half the thyme. Trim the leek, slice it into thin rounds and rinse well in a bowl of water to wash out any grit.",
+      "uses": [
+        0,
+        8,
+        11,
+        1
+      ]
+    },
+    {
+      "text": "Heat the oil in a deep, wide pan over a medium-high heat. Brown the chicken for 5 minutes, turning, until golden, then lift it out onto a plate.",
+      "uses": [
+        9,
+        0
+      ]
+    },
+    {
+      "text": "Lower the heat to medium, add the butter and the leek with a pinch of salt. Cook for 6–7 minutes until completely soft, then add the sliced garlic and mustard for 1 minute.",
+      "uses": [
+        10,
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "text": "Stir in the orzo for 1 minute, then add the crumbled stock cube, 500 ml water and the rest of the thyme. Return the chicken. Bring to a simmer and cook on a low heat for 10–12 minutes, stirring often, until the orzo is tender.",
+      "uses": [
+        2,
+        6,
+        8,
+        0
+      ]
+    },
+    {
+      "text": "Stir in the cream and simmer for 1–2 minutes. Cut a piece of chicken open: no pink, 75 °C in the middle. Season to taste, scatter with chopped parsley and serve.",
+      "uses": [
+        4,
+        0,
+        5,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 714,
+    "protein_g": 39,
+    "carbs_g": 72,
+    "fat_g": 30,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken and leek orzo, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

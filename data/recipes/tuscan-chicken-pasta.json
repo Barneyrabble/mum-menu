@@ -1,0 +1,175 @@
+{
+  "id": "tuscan-chicken-pasta",
+  "title": "Creamy Tuscan chicken pasta with sun-dried tomatoes",
+  "subtitle": "Garlicky chicken, sweet sun-dried tomato and wilted spinach in a parmesan cream sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sun-dried tomatoes in oil",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сушени домати в масло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 2 cm chunks and season with salt, pepper and half the oregano. Drain the sun-dried tomatoes, keeping 1 tbsp of their oil, and slice them.",
+      "uses": [
+        0,
+        9,
+        11,
+        1
+      ]
+    },
+    {
+      "text": "Heat the tomato oil and the olive oil in a deep, wide pan over a medium-high heat. Brown the chicken for 4–5 minutes, then lift it out. It does not need to be cooked through yet.",
+      "uses": [
+        10,
+        0
+      ]
+    },
+    {
+      "text": "Add the diced onion to the pan for 4 minutes until soft, then the sliced garlic and sun-dried tomatoes for 1 minute.",
+      "uses": [
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "text": "Crumble in the stock cube, add 500 ml water, the rest of the oregano and the penne. Bring to the boil, cover and simmer on a medium-low heat for 10–12 minutes, stirring now and then.",
+      "uses": [
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "text": "Return the chicken to the pan with the cream and simmer uncovered for 3–4 minutes until the pasta is tender and the sauce coats it. Cut a piece of chicken open: no pink, 75 °C in the middle.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Stir in the spinach a handful at a time until it wilts, then half of the grated parmesan. Season, and serve with the rest of the parmesan on top.",
+      "uses": [
+        2,
+        7,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 722,
+    "protein_g": 50,
+    "carbs_g": 72,
+    "fat_g": 26,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Kristine's Kitchen, Tuscan chicken pasta (https://kristineskitchenblog.com/tuscan-chicken-pasta/)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

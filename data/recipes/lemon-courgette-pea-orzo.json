@@ -1,0 +1,177 @@
+{
+  "id": "lemon-courgette-pea-orzo",
+  "title": "Lemony courgette and pea orzo with dill and feta",
+  "subtitle": "A bright, creamy one-pot orzo that is ready in half an hour",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "seasonal"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Orzo",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста орзо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквичка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "замразен грах",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Finely dice the onion, grate the courgette on the coarse side of a grater, and zest the lemon with a fine grater, then cut it in half.",
+      "uses": [
+        3,
+        1,
+        5
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a deep frying pan over a medium heat. Cook the onion with a pinch of salt for 5 minutes until soft, then add the sliced garlic for 1 minute.",
+      "uses": [
+        9,
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "text": "Stir in the orzo for 1 minute to toast it, then add the courgette, lemon zest, the crumbled stock cube and 500 ml water. Bring to a simmer.",
+      "uses": [
+        0,
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Simmer on a low heat for 8–10 minutes, stirring often because orzo likes to stick, until the orzo is nearly tender and the liquid has mostly been absorbed.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the peas and cook for 2–3 minutes until hot and the orzo is creamy. If it is still firm, add a splash of hot water and cook a little longer.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Take off the heat and squeeze in the juice of the lemon. Stir in the chopped dill and the rest of the oil, taste for salt and pepper, then crumble the feta over the top.",
+      "uses": [
+        5,
+        7,
+        9,
+        6,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 520,
+    "protein_g": 17,
+    "carbs_g": 78,
+    "fat_g": 16,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Cooking With Ayeh, lemon orzo (https://cookingwithayeh.com/lemon-orzo/)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

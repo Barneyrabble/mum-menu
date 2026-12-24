@@ -1,0 +1,169 @@
+{
+  "id": "one-pot-chorizo-pepper-pasta",
+  "title": "Chorizo and roasted red pepper pasta with smoked paprika",
+  "subtitle": "Smoky chorizo oil, sweet peppers and a creamy tomato sauce around the pasta",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cooking chorizo",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чоризо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Roasted red peppers (jar)",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печени чушки в буркан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fusilli or penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста фузили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cream cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "крема сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flat-leaf parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Dice the chorizo (peel off the skin first if it has one) and fry it in the oil in a deep, wide pan over a medium heat for 3–4 minutes, until it turns crisp at the edges and the pan is stained red.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Add the diced onion and cook in the chorizo oil for 5 minutes until soft. Stir in the sliced garlic, tomato paste and smoked paprika for 1 minute.",
+      "uses": [
+        2,
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Drain and roughly chop the peppers and add them to the pan. Crumble in the stock cube, add 500 ml water and the pasta, and bring to the boil.",
+      "uses": [
+        1,
+        9,
+        5
+      ]
+    },
+    {
+      "text": "Cover and simmer on a medium-low heat for 11–12 minutes, stirring every few minutes, until the pasta is tender with a little bite and most of the liquid has been absorbed.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Stir in the cream cheese until it melts into a glossy sauce, adding a splash of water if it looks thick. Taste and add pepper, and salt only if needed, as chorizo is salty.",
+      "uses": [
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Serve scattered with chopped parsley.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 680,
+    "protein_g": 22,
+    "carbs_g": 80,
+    "fat_g": 30,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chorizo and roasted pepper pasta, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

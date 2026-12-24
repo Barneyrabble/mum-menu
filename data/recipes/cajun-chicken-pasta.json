@@ -1,0 +1,201 @@
+{
+  "id": "cajun-chicken-pasta",
+  "title": "Cajun chicken pasta with peppers and a creamy kick",
+  "subtitle": "Spice-rubbed chicken, sweet pepper and a smoky tomato cream sauce, all in one pan",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Penne",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста пене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic powder",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cayenne or chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the smoked paprika, garlic powder, oregano, cayenne, 1/2 tsp salt and some pepper in a bowl. Cut the chicken into 2 cm chunks and toss it in half the spice mix. Dice the onion and pepper.",
+      "uses": [
+        8,
+        9,
+        10,
+        11,
+        14,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a deep, wide pan over a medium-high heat. Brown the chicken for 4–5 minutes, then lift it out. It will finish cooking later.",
+      "uses": [
+        13,
+        0
+      ]
+    },
+    {
+      "text": "Add the remaining oil, the onion and pepper and cook for 5 minutes until softening. Stir in the sliced garlic, the tomato paste and the rest of the spice mix for 1 minute.",
+      "uses": [
+        13,
+        2,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Crumble in the stock cube, add 500 ml water and the penne. Bring to the boil, cover and simmer on a medium-low heat for 10–12 minutes, stirring now and then, until the pasta is nearly tender.",
+      "uses": [
+        12,
+        4
+      ]
+    },
+    {
+      "text": "Return the chicken with the cream and simmer uncovered for 3–4 minutes until the sauce coats the pasta. Cut a piece of chicken open: no pink, 75 °C in the middle. Add more cayenne if you like it hotter.",
+      "uses": [
+        0,
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Serve topped with the sliced spring onions.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 48,
+    "carbs_g": 78,
+    "fat_g": 24,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Cajun chicken pasta, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

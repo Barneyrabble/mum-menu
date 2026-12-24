@@ -1,0 +1,172 @@
+{
+  "id": "one-pot-sausage-rigatoni",
+  "title": "Sausage and fennel rigatoni with white wine and cream",
+  "subtitle": "Crumbled pork sausage, fennel and tomato, with the pasta cooked right in the sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Fresh pork sausages (fennel or plain)",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "прясни свински наденички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fennel bulb",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "копър лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нарязани домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rigatoni (or penne)",
+      "qty": 180,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "паста ригатони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 25,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fennel seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slit the sausage skins and squeeze the meat out into a deep, wide frying pan with the oil, breaking it into small chunks. Fry over a medium-high heat for 6–7 minutes until browned all over. Crush the fennel seeds with the back of a spoon and add them with the chilli flakes.",
+      "uses": [
+        0,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Finely dice the fennel (keep any green fronds) and add it to the pan with a pinch of salt. Cook for 4–5 minutes until soft, then stir in the sliced garlic for 1 minute.",
+      "uses": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "text": "Pour in the wine, scrape up the browned bits and let it bubble until reduced by half, about 3 minutes. If you would rather skip the wine, use 100 ml water and a squeeze of lemon.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Add the tomatoes, 300 ml water and the rigatoni. Bring to the boil, cover and simmer on a medium-low heat for 12–14 minutes, stirring every few minutes so nothing sticks, until the pasta is tender with a little bite.",
+      "uses": [
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Stir in the cream and cook uncovered for 1–2 minutes until the sauce coats the pasta. The sausage meat must be cooked through with no pink left. Add a splash of water if it looks dry.",
+      "uses": [
+        6
+      ]
+    },
+    {
+      "text": "Take off the heat, stir in half the grated parmesan and taste for salt and pepper. Serve with the rest of the parmesan and any fennel fronds on top.",
+      "uses": [
+        7,
+        1,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 900,
+    "protein_g": 33,
+    "carbs_g": 84,
+    "fat_g": 48,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against Food Network UK, Ina Garten's rigatoni with sausage and fennel (http://www.foodnetwork.co.uk/recipes/ina-garten/rigatoni-with-sausage-and-fennel-3753750)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
