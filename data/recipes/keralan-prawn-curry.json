@@ -1,0 +1,207 @@
+{
+  "id": "keralan-prawn-curry",
+  "title": "Keralan prawn curry with coconut milk & mustard seeds",
+  "subtitle": "Sweet-sour coconut gravy, crackling mustard seeds, ginger and chilli, over basmati",
+  "time_min": 35,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Raw peeled king prawns",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скариди обелени",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 20,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домат",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mustard seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice, then simmer it with 300 ml water and a pinch of salt under a lid for 12 minutes. Leave it covered off the heat.",
+      "uses": [
+        7,
+        15
+      ]
+    },
+    {
+      "text": "Heat the oil in a wide pan over a medium heat. Add the mustard seeds and wait until they pop and crackle, about 30 seconds. Add the finely sliced onion and cook for 7 minutes until golden.",
+      "uses": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Stir in the minced garlic, grated ginger and slit green chilli for a minute, then the turmeric, chilli powder and ground coriander for 30 seconds. Add the chopped tomato and cook down for 3 minutes.",
+      "uses": [
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "text": "Pour in the coconut milk with a pinch of salt and simmer gently for 8 minutes until slightly thickened.",
+      "uses": [
+        1,
+        15
+      ]
+    },
+    {
+      "text": "Add the prawns and cook 3–4 minutes until pink and curled and cooked through. Do not boil hard or they turn rubbery.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Take off the heat, squeeze in the lime juice (it stands in for the tamarind) and stir through chopped coriander. Serve over the rice. Curry leaves, if you find them, can go in with the mustard seeds.",
+      "uses": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 36,
+    "carbs_g": 62,
+    "fat_g": 40,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic Kerala prawn curry; RecipeTin Eats and BBC Good Food style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

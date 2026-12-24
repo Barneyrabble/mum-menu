@@ -1,0 +1,160 @@
+{
+  "id": "slow-roast-pork-shoulder",
+  "title": "Slow-roast pork shoulder with fennel, garlic & crackling",
+  "subtitle": "Fall-apart meat, crackling skin, fennel-seed rub and sweet roasted fennel underneath",
+  "time_min": 240,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pork shoulder, skin on, boneless",
+      "qty": 1,
+      "unit": "kg",
+      "pantry": false,
+      "ebag_query": "свинска плешка с кожа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fennel bulbs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "резене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 6,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fennel seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Up to a day ahead, score the skin in 1 cm lines with a sharp knife, pat dry and rub with plenty of salt. Leave uncovered in the fridge to dry out the skin. Take it out 1 hour before cooking.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Heat the oven to 230 °C (210 °C fan). Crush the fennel seeds with the garlic, lemon zest, olive oil, pepper and a pinch of salt. Rub it into the meat, not the skin.",
+      "uses": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Wedge the quartered onion and thick slices of fennel in a roasting tin and sit the pork on top, skin up. Roast for 25 minutes until the skin starts to blister.",
+      "uses": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "text": "Turn the oven down to 150 °C (130 °C fan). Pour the wine into the tin (not over the skin), cover the meat loosely with foil and cook for 3 hours more, until the meat shreds easily and reads 90 °C in the middle.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "If the crackling is not crisp, remove the foil and blast at 230 °C for 10–15 minutes, watching closely. Rest the pork for 20 minutes.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Carve or pull the meat and serve with the soft fennel and onion, spooning over the pan juices skimmed of fat. Leftovers make superb sandwiches.",
+      "uses": [
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 62,
+    "carbs_g": 14,
+    "fat_g": 56,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic porchetta-style roast; Serious Eats and Jamie Oliver style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

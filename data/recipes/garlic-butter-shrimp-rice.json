@@ -1,0 +1,152 @@
+{
+  "id": "garlic-butter-shrimp-rice",
+  "title": "Garlic butter shrimp with fluffy lemon rice",
+  "subtitle": "Sizzling prawns in a garlicky, chilli-kissed butter sauce, ready in 25 minutes",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Raw peeled shrimp or prawns",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скариди обелени",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз дългозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice and simmer with 300 ml water and a pinch of salt under a lid for 12 minutes. Rest, covered, then fluff with a fork, stirring through the zest of half the lemon.",
+      "uses": [
+        1,
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Pat the shrimp dry. Season with salt, pepper and the paprika.",
+      "uses": [
+        0,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Heat the olive oil and half the butter in a large pan over a high heat. Cook the shrimp in a single layer for 1–2 minutes a side until pink and just cooked through. Lift out onto a plate.",
+      "uses": [
+        0,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Lower the heat, add the rest of the butter, the sliced garlic and the chilli flakes. Cook for 45 seconds, until fragrant but not browned.",
+      "uses": [
+        2,
+        5,
+        8
+      ]
+    },
+    {
+      "text": "Return the shrimp with their juices, squeeze in lemon juice and toss in the chopped parsley. Spoon over the rice and pour the butter from the pan on top.",
+      "uses": [
+        0,
+        3,
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 34,
+    "carbs_g": 66,
+    "fat_g": 24,
+    "fiber_g": 2
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (RecipeTin Eats and Serious Eats (garlic butter shrimp) style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

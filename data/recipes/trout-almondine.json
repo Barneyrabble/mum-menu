@@ -1,0 +1,157 @@
+{
+  "id": "trout-almondine",
+  "title": "Crispy trout with brown butter, almonds & lemon",
+  "subtitle": "Truite amandine: golden skin, nutty browned butter, toasted flaked almonds",
+  "time_min": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Trout fillets, skin on",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пъстърва филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "малки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен боб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flaked almonds",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бадеми на люспи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 50,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the potatoes in salted water for 12–15 minutes. Add the trimmed beans for the last 4 minutes. Drain and keep warm.",
+      "uses": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Pat the trout skin very dry, season both sides, and dust the skin side lightly with flour.",
+      "uses": [
+        0,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Heat the oil and 10 g butter in a non-stick pan until hot. Lay the fillets in skin-side down and press flat for 10 seconds. Cook 4 minutes without moving, until the skin is crisp and the flesh is opaque most of the way up.",
+      "uses": [
+        0,
+        6,
+        8
+      ]
+    },
+    {
+      "text": "Flip for 30 seconds only, then move the trout to warm plates, skin up.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Add the rest of the butter to the pan with the almonds over a medium heat. Swirl for 2 minutes until the butter smells nutty and turns hazelnut brown and the almonds are golden.",
+      "uses": [
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Squeeze in half the lemon juice (it will fizz), add the chopped parsley, and spoon it all over the trout. Serve with the potatoes, beans and lemon wedges.",
+      "uses": [
+        4,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 42,
+    "carbs_g": 32,
+    "fat_g": 32,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic French truite meunière amandine; Serious Eats and BBC Good Food style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

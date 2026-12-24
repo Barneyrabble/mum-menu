@@ -1,0 +1,144 @@
+{
+  "id": "garlic-squid",
+  "title": "Quick garlic squid with parsley, lemon & chilli",
+  "subtitle": "Kalamari seared hot and fast so it stays tender, tossed in garlic oil and herbs",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cleaned squid tubes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "калмари",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 50,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the squid tubes into 1 cm rings and pat completely dry with paper towel, since dry squid sears and wet squid stews. Season with salt.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Heat a large frying pan over the highest heat until very hot. Add 2 tbsp oil, then half the squid in a single layer. Cook for 1–2 minutes until just opaque and lightly golden. Tip onto a plate and repeat with the rest.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Turn the heat down, add the last tbsp of oil with the sliced garlic and chilli flakes and cook for 30 seconds without letting the garlic brown.",
+      "uses": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Pour in the wine and bubble for 30 seconds, then return the squid and toss everything for 20 seconds. Longer than this and it will turn rubbery.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Take off the heat and stir in the chopped parsley, the lemon juice and a grind of pepper. Serve at once with bread for mopping the juices.",
+      "uses": [
+        2,
+        3,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 480,
+    "protein_g": 36,
+    "carbs_g": 32,
+    "fat_g": 20,
+    "fiber_g": 2
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic Spanish/Greek calamari ajillo; Serious Eats and Jamie Oliver style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

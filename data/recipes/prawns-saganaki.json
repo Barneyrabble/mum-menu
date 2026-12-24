@@ -1,0 +1,166 @@
+{
+  "id": "prawns-saganaki",
+  "title": "Prawns saganaki in tomato sauce with melting feta",
+  "subtitle": "Greek classic: ouzo-splashed tomato sauce, plump prawns, salty feta, bread to mop up",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Raw peeled prawns",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "скариди обелени",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tinned tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ouzo (or dry white wine)",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "узо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a wide ovenproof pan and cook the finely chopped onion for 6 minutes until soft and sweet. Add the garlic, oregano and chilli flakes for 30 seconds.",
+      "uses": [
+        3,
+        4,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Splash in the ouzo and let it bubble for 30 seconds. Add the tomatoes with salt and pepper and simmer for 10 minutes until thick. Heat the grill to high.",
+      "uses": [
+        1,
+        5,
+        11
+      ]
+    },
+    {
+      "text": "Stir the prawns into the sauce and cook for 3 minutes until just pink.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Crumble the feta over the top and grill for 3–4 minutes until it is soft, browned in patches and the sauce is bubbling.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Scatter with chopped parsley and serve straight from the pan with the bread for scooping.",
+      "uses": [
+        6,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 48,
+    "carbs_g": 52,
+    "fat_g": 22,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Greek classic; Akis Petretzikis-style and BBC Good Food versions style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
