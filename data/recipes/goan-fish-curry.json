@@ -1,0 +1,218 @@
+{
+  "id": "goan-fish-curry",
+  "title": "Goan-style fish curry with coconut and tamarind tang",
+  "subtitle": "Tangy, spicy coconut curry with flaky white fish",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Hake or cod fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "филе от хек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red or brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Large tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mustard seeds",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the fish into 4 cm chunks, pat dry and season with a pinch of salt. Thinly slice the onion, finely chop the garlic and grate the ginger. Chop the tomato and slice the chilli.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        16
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pan over a medium heat, add the mustard seeds and wait for them to pop, about 30 seconds. Add the onion and cook for 5 minutes until golden at the edges.",
+      "uses": [
+        15,
+        7,
+        1
+      ]
+    },
+    {
+      "text": "Add the garlic, ginger, paprika, coriander, turmeric and chilli powder and stir for 1 minute, then the tomato for 2 minutes until it starts to break down.",
+      "uses": [
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        4
+      ]
+    },
+    {
+      "text": "Pour in the coconut milk and 100 ml water, add the sugar and 1/2 tsp salt and the green chilli. Simmer for 6–8 minutes until slightly thickened. Cook the rice while it simmers. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        6,
+        13,
+        16,
+        5,
+        14
+      ]
+    },
+    {
+      "text": "Add the fish, spoon the sauce over it and simmer gently for 3–4 minutes, without stirring much, until the fish turns opaque and flakes easily with a fork.",
+      "uses": []
+    },
+    {
+      "text": "Squeeze in the lemon juice (use 2 tsp tamarind paste instead if you can find it), taste for salt and serve over the rice.",
+      "uses": [
+        12,
+        14
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/goan-fish-curry-indian/) for the sauce method and fish timing (lemon juice stands in for tamarind)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 630,
+    "protein_g": 31,
+    "carbs_g": 67,
+    "fat_g": 26,
+    "fiber_g": 3
+  }
+}

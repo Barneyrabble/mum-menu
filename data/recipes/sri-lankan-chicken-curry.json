@@ -1,0 +1,247 @@
+{
+  "id": "sri-lankan-chicken-curry",
+  "title": "Sri Lankan-style chicken curry with toasted spices",
+  "subtitle": "Dark, fragrant, coconut-rich curry with cinnamon and cardamom",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cinnamon stick",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "канела на пръчки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green cardamom pods",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кардамон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fennel seeds",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 3 cm pieces. Slice the onion, chop the garlic and tomato, grate the ginger and slice the chilli. Lightly crush the cardamom pods.",
+      "uses": [
+        0,
+        1,
+        2,
+        5,
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Warm a large, deep pan over a medium heat. Toast the coriander, cumin, fennel seeds, pepper, cinnamon and cardamom for 1 minute, stirring, until fragrant. Tip them into a bowl and stir in the turmeric and chilli powder.",
+      "uses": [
+        9,
+        10,
+        11,
+        14,
+        7,
+        8,
+        12,
+        13
+      ]
+    },
+    {
+      "text": "Add the oil to the same pan and fry the onion with the bay leaf for 7 minutes until golden. Add the garlic, ginger and chilli for 1 minute, then the tomato for 2 minutes.",
+      "uses": [
+        18,
+        1,
+        15,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Stir in the spices and chicken with 1 tsp salt, coating the chicken well. Pour in the coconut milk and 150 ml water. Simmer gently, partly covered, for 20 minutes, stirring now and then, until the chicken is cooked through with no pink inside (75 °C) and the sauce has thickened.",
+      "uses": [
+        0,
+        19,
+        6
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        17,
+        19
+      ]
+    },
+    {
+      "text": "Squeeze lemon into the curry to taste, fish out the bay leaf and cinnamon stick and serve over the rice.",
+      "uses": [
+        16,
+        17
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Sri Lankan chicken curry, written from the widely published home-cooking method (curry leaves left out as hard to find; a bay leaf stands in)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 700,
+    "protein_g": 39,
+    "carbs_g": 66,
+    "fat_g": 31,
+    "fiber_g": 3
+  }
+}

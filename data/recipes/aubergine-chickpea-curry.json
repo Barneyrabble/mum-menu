@@ -1,0 +1,215 @@
+{
+  "id": "aubergine-chickpea-curry",
+  "title": "Aubergine and chickpea curry with cool yoghurt",
+  "subtitle": "Silky browned aubergine in a spiced tomato sauce",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Aubergine",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "патладжан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chickpeas",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the aubergine into 2 cm cubes. Chop the onion, finely chop the garlic and grate the ginger. Drain and rinse the chickpeas.",
+      "uses": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a large, wide pan over a medium-high heat. Fry the aubergine with a pinch of salt for 8 minutes, turning often, until golden and soft. Lift it onto a plate.",
+      "uses": [
+        13,
+        0,
+        14
+      ]
+    },
+    {
+      "text": "Add the remaining oil and the onion with the cumin seeds and cook on a medium heat for 6 minutes. Stir in the garlic, ginger, coriander and turmeric for 1 minute.",
+      "uses": [
+        13,
+        2,
+        6,
+        3,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Add the tomatoes, chickpeas, 100 ml water and 1 tsp salt, then return the aubergine. Simmer for 15 minutes, stirring now and then, until the sauce is thick and the aubergine is meltingly soft.",
+      "uses": [
+        5,
+        1,
+        0,
+        14
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Stir in the garam masala and a squeeze of lemon. Serve over the rice with a spoonful of yoghurt.",
+      "uses": [
+        9,
+        11,
+        12,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic aubergine and chickpea curry, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 680,
+    "protein_g": 19,
+    "carbs_g": 107,
+    "fat_g": 19,
+    "fiber_g": 14
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "egg-curry",
+  "title": "Egg curry with tomato masala and fresh ginger",
+  "subtitle": "Soft-set boiled eggs in a punchy, spiced tomato sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Lower the eggs gently into a small pan of boiling water and boil for 10 minutes, so the yolks are firmly set. Cool them under cold running water, then peel and make 2–3 shallow slits in each egg so the sauce can get in.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Meanwhile, finely chop the onion and garlic and grate the ginger.",
+      "uses": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pan over a medium heat. Fry the cumin seeds for 20 seconds, then add the onion and cook for 7 minutes until golden. Add the garlic and ginger for 1 minute.",
+      "uses": [
+        12,
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Stir in the coriander, turmeric, paprika and chilli powder for 30 seconds, then add the tomatoes, 100 ml water and 1 tsp salt. Simmer for 12 minutes, stirring now and then, until the sauce is thick and the oil starts to glisten at the edges.",
+      "uses": [
+        6,
+        7,
+        8,
+        9,
+        4,
+        13
+      ]
+    },
+    {
+      "text": "Cook the rice while the sauce simmers. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        11,
+        13
+      ]
+    },
+    {
+      "text": "Slide the eggs into the sauce, spoon it over them and heat for 3 minutes. Sprinkle with the garam masala and serve over the rice.",
+      "uses": [
+        0,
+        10,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Indian egg curry (anda curry), written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 580,
+    "protein_g": 19,
+    "carbs_g": 72,
+    "fat_g": 24,
+    "fiber_g": 4
+  }
+}

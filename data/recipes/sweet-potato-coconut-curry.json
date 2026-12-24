@@ -1,0 +1,197 @@
+{
+  "id": "sweet-potato-coconut-curry",
+  "title": "Sweet potato and spinach coconut curry with lime",
+  "subtitle": "Soft sweet potato in a mild, creamy coconut sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Sweet potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сладки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бейби спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel the sweet potatoes and cut them into 2 cm cubes. Chop the onion, finely chop the garlic and grate the ginger.",
+      "uses": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Fry the onion for 6 minutes until soft, then add the garlic, ginger, cumin, coriander, turmeric and chilli flakes and stir for 1 minute.",
+      "uses": [
+        12,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Add the sweet potato, coconut milk, 200 ml water and 1 tsp salt. Bring to a simmer, cover and cook for 15–18 minutes, until a knife slides into the sweet potato easily.",
+      "uses": [
+        0,
+        5,
+        13
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        11,
+        13
+      ]
+    },
+    {
+      "text": "Stir the spinach into the curry in handfuls until wilted, about 2 minutes. Squeeze in the juice of the lemon, taste for salt and serve over the rice.",
+      "uses": [
+        1,
+        10,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic sweet potato and spinach coconut curry, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 670,
+    "protein_g": 11,
+    "carbs_g": 103,
+    "fat_g": 24,
+    "fiber_g": 9
+  }
+}

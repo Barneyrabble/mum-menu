@@ -1,0 +1,202 @@
+{
+  "id": "keema-matar",
+  "title": "Keema matar: spiced beef mince with peas",
+  "subtitle": "Dry-ish, fragrant mince curry with sweet peas, ready in 35 minutes",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef mince",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Finely chop the onion and garlic, grate the ginger and chop the tomatoes.",
+      "uses": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in a large, wide pan over a medium heat. Fry the cumin seeds for 20 seconds, then add the onion and cook for 7 minutes until golden. Stir in the garlic and ginger for 1 minute.",
+      "uses": [
+        13,
+        6,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Turn the heat up, add the mince and break it up with a spoon. Fry for 8–10 minutes until all the pink has gone and it starts to brown (cooked to 71 °C inside).",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the coriander, turmeric, chilli powder and 1 tsp salt, then add the tomatoes and 100 ml water. Simmer for 8 minutes until the tomatoes have broken down and the sauce is thick.",
+      "uses": [
+        7,
+        8,
+        9,
+        14,
+        5
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Stir the frozen peas into the mince and cook for 4 minutes until hot. Finish with the garam masala and a squeeze of lemon, then serve over the rice.",
+      "uses": [
+        1,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic keema matar, written from the widely published home-cooking method (beef mince in place of lamb)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 660,
+    "protein_g": 37,
+    "carbs_g": 72,
+    "fat_g": 25,
+    "fiber_g": 7
+  }
+}

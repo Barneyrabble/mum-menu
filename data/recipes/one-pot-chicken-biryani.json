@@ -1,0 +1,208 @@
+{
+  "id": "one-pot-chicken-biryani",
+  "title": "One-pot chicken biryani with golden onions",
+  "subtitle": "Spiced yoghurt chicken layered under fluffy basmati and steamed",
+  "time_min": 70,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/one-pot-chicken-biryani.jpg",
+    "credit": "Nrs_Kitchen / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/rice-chicken-food-dinner-4601049/"
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cinnamon stick",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "канела на пръчки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green cardamom pods",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кардамон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Whole cloves",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "карамфил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander or mint",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "пресен кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 3 cm pieces and mix in a bowl with the yoghurt, garlic (grated), ginger (grated), garam masala, turmeric, cumin, chilli powder and 1 tsp salt. Leave for 20 minutes while you slice the onions.",
+      "uses": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        3
+      ]
+    },
+    {
+      "text": "Heat the oil in a large, heavy pot with a tight lid over a medium heat. Fry the sliced onions for 12–15 minutes, stirring often, until deep golden. Scoop half of them onto a plate for the top.",
+      "uses": [
+        14,
+        3
+      ]
+    },
+    {
+      "text": "Add the chicken and its marinade to the pot with 100 ml water. Cover and simmer on a low heat for 10 minutes, until the chicken is almost cooked and the sauce is thick. Spread it flat.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Meanwhile, rinse the rice. Bring a large pan of water to the boil with 1 tbsp salt, the cinnamon, cardamom and cloves. Boil the rice for 5 minutes until it is just short of tender, with a firm centre. Drain well and discard the whole spices.",
+      "uses": [
+        1,
+        15,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Pile the rice over the chicken in an even layer, without stirring. Top with the reserved onions and the herbs. Cover the pot with a tea towel and its lid and cook on the lowest heat for 20 minutes without lifting the lid.",
+      "uses": [
+        13
+      ]
+    },
+    {
+      "text": "Take off the heat and rest, covered, for 10 minutes. Check a piece of chicken is cooked through with no pink inside (75 °C) and the rice is tender, then fluff the rice and chicken together with a fork and serve.",
+      "uses": []
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/biryani/) for the parboil-then-steam method (chicken is simmered in the pot first so it is fully cooked)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 750,
+    "protein_g": 40,
+    "carbs_g": 90,
+    "fat_g": 26,
+    "fiber_g": 4
+  }
+}

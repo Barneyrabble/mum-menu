@@ -1,0 +1,198 @@
+{
+  "id": "black-lentil-dal",
+  "title": "Creamy black lentil dal, slow-simmered makhani style",
+  "subtitle": "Smoky, buttery lentils and kidney beans, hands-off while it bubbles",
+  "time_min": 70,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Black or brown lentils",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кафява леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned red kidney beans",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "червен боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato passata",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked or sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the lentils well. Drain and rinse the kidney beans (the tinned ones are already fully cooked, so they are safe to use straight away). Finely chop the onion and garlic and grate the ginger.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Melt half the butter in a large pot over a medium heat. Fry the onion for 6–8 minutes until soft and golden, then stir in the garlic, ginger, cumin, paprika and garam masala for 1 minute.",
+      "uses": [
+        6,
+        2,
+        3,
+        4,
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "text": "Add the lentils, passata, 700 ml water and 1 tsp salt. Bring to the boil, then cover and simmer on a low heat for 35–40 minutes, stirring every 10 minutes, until the lentils are completely soft.",
+      "uses": [
+        0,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Stir in the kidney beans and simmer uncovered for 10 minutes, pressing a few against the side of the pot to thicken the dal. Add a splash of water if it gets too thick.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Stir in the cream and the rest of the butter and heat gently for 2 minutes without boiling hard. Taste for salt and serve over the rice.",
+      "uses": [
+        7,
+        6,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dal makhani, written from the widely published home-cooking method (black urad dal swapped for brown or black lentils, which are easier to find)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 32,
+    "carbs_g": 126,
+    "fat_g": 21,
+    "fiber_g": 19
+  }
+}

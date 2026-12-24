@@ -1,0 +1,235 @@
+{
+  "id": "beef-rogan-josh",
+  "title": "Beef rogan josh with whole spices and yoghurt",
+  "subtitle": "A slow, hands-off curry: tender beef in a brick-red sauce",
+  "time_min": 140,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef braising steak",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешко за яхния",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cinnamon stick",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "канела на пръчки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green cardamom pods",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кардамон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Whole cloves",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "карамфил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the beef into 3 cm cubes and pat dry. Finely chop the onion and garlic and grate the ginger. Lightly crush the cardamom pods with the flat of a knife.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "text": "Heat the oil in a heavy pot over a medium-high heat and brown the beef in two batches for 3–4 minutes a batch, until well coloured. Lift it onto a plate.",
+      "uses": [
+        16,
+        0
+      ]
+    },
+    {
+      "text": "Turn the heat to medium. Add the cinnamon, cardamom and cloves to the pot and stir for 30 seconds, then add the onion and cook for 7 minutes until golden. Stir in the garlic and ginger for 1 minute.",
+      "uses": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Add the paprika, coriander, cumin, turmeric, chilli powder and tomato purée and stir for 30 seconds. Return the beef, add 300 ml water, 1 tsp salt and stir in half the yoghurt.",
+      "uses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        5,
+        0,
+        4,
+        17
+      ]
+    },
+    {
+      "text": "Bring to a gentle simmer, cover and cook on the lowest heat for 1 hour 30 minutes, stirring now and then, until the beef is very tender and falls apart when pressed with a spoon. Uncover and simmer for 10–15 minutes until the sauce is thick.",
+      "uses": []
+    },
+    {
+      "text": "About 20 minutes before it is ready, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        15,
+        17
+      ]
+    },
+    {
+      "text": "Stir in the garam masala and the rest of the yoghurt off the heat so it does not split. Taste for salt and serve over the rice.",
+      "uses": [
+        14,
+        4,
+        15
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/rogan-josh/) for the spice base, liquid and simmer times (made with beef instead of lamb)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 630,
+    "protein_g": 40,
+    "carbs_g": 66,
+    "fat_g": 23,
+    "fiber_g": 3
+  }
+}

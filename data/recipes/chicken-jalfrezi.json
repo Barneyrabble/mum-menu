@@ -1,0 +1,206 @@
+{
+  "id": "chicken-jalfrezi",
+  "title": "Chicken jalfrezi with blistered peppers and fresh chilli",
+  "subtitle": "Fast, fiery stir-fry curry with a thick tomato-onion sauce",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red or green peppers",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 3 cm pieces. Slice the onion and peppers into chunky strips, thinly slice the garlic and chilli, and grate the ginger.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in a large, deep frying pan over a high heat. Fry the chicken with the cumin seeds, turmeric, chilli powder and 1/2 tsp salt for 4–5 minutes, stirring, until lightly browned. Lift it out onto a plate.",
+      "uses": [
+        13,
+        0,
+        7,
+        8,
+        10,
+        14
+      ]
+    },
+    {
+      "text": "In the same pan, fry the onion on a medium heat for 6–7 minutes until soft and starting to turn golden. Add the ginger, garlic and peppers and cook for 3 minutes, until the pepper edges start to blister.",
+      "uses": [
+        1,
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "text": "Add the tinned tomatoes, ground coriander and garam masala. Return the chicken to the pan with the fresh chilli and 100 ml water. Cover and simmer gently for 15 minutes, until the chicken is cooked through with no pink inside (75 °C in the middle) and the sauce is thick. Season with salt.",
+      "uses": [
+        6,
+        9,
+        11,
+        0,
+        3,
+        14
+      ]
+    },
+    {
+      "text": "While it simmers, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Serve the jalfrezi over the rice. For a milder curry, use half the chilli and remove its seeds.",
+      "uses": [
+        12
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against NHS Healthier Families (https://www.nhs.uk/healthier-families/recipes/chicken-jalfrezi/) for method order and timings"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 38,
+    "carbs_g": 83,
+    "fat_g": 17,
+    "fiber_g": 5
+  }
+}

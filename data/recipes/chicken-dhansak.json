@@ -1,0 +1,229 @@
+{
+  "id": "chicken-dhansak",
+  "title": "Chicken dhansak with red lentils and pumpkin",
+  "subtitle": "Sweet, sour and gently spiced, thickened with lentils",
+  "time_min": 50,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red lentils",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "червена леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pumpkin or butternut squash",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "тиква",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 3 cm pieces. Peel the pumpkin and cut it into 2 cm cubes. Chop the onion and tomatoes, finely chop the garlic and grate the ginger. Rinse the lentils.",
+      "uses": [
+        0,
+        2,
+        3,
+        6,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Fry the onion for 6 minutes until soft, then add the garlic, ginger, cumin, coriander, turmeric, chilli powder and garam masala and stir for 1 minute.",
+      "uses": [
+        15,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Add the chicken and fry for 3–4 minutes until it is no longer pink on the outside. Stir in the tomatoes, lentils, pumpkin, 550 ml water and 1 tsp salt.",
+      "uses": [
+        0,
+        6,
+        1,
+        2,
+        16
+      ]
+    },
+    {
+      "text": "Bring to the boil, then cover and simmer for 25 minutes, stirring now and then, until the lentils have broken down into a thick sauce, the pumpkin is soft and the chicken is cooked through with no pink inside (75 °C).",
+      "uses": []
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        14,
+        16
+      ]
+    },
+    {
+      "text": "Stir the sugar and the juice of the lemon into the curry, taste for salt and serve over the rice. The sweet-sour balance is what makes a dhansak, so add a little more lemon if it tastes flat.",
+      "uses": [
+        13,
+        12,
+        14
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken dhansak, written from the widely published home-cooking method"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 700,
+    "protein_g": 43,
+    "carbs_g": 96,
+    "fat_g": 16,
+    "fiber_g": 7
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "tarka-dal",
+  "title": "Yellow split pea tarka dal with crispy garlic",
+  "subtitle": "Thick, comforting dal finished with sizzling cumin, chilli and garlic",
+  "time_min": 80,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Yellow split peas",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "жълт грах",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "This is a one-pot dal, with a small pan for the rice and the garlic topping. Rinse the split peas in a sieve under cold water until it runs mostly clear. Finely chop the onion and tomato, and grate the ginger.",
+      "uses": [
+        0,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Put the peas in a large pot with 550 ml water, the turmeric, the chopped onion, tomato, ginger and 1 chopped garlic clove. Bring to the boil, skim off any foam, then cover and simmer very gently for 40 minutes, stirring now and then.",
+      "uses": [
+        0,
+        5,
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "text": "Take the lid off and simmer for 15–20 minutes more, stirring often, until the peas are soft and the dal is thick like porridge. Add a splash of hot water if it catches on the bottom. Season with 1 tsp salt.",
+      "uses": [
+        11
+      ]
+    },
+    {
+      "text": "About 20 minutes before the dal is ready, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Slice the remaining 3 garlic cloves thinly. Melt the butter in a small pan over a medium heat, add the cumin seeds and chilli flakes and sizzle for 20 seconds, then add the garlic and fry for 1–2 minutes until golden. Watch it closely, as garlic turns bitter if it goes dark.",
+      "uses": [
+        9,
+        6,
+        7,
+        2
+      ]
+    },
+    {
+      "text": "Squeeze the lemon into the dal and taste for salt. Spoon it over the rice and pour the sizzling garlic butter on top.",
+      "uses": [
+        8,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/dal-indian-lentil-curry/) for split pea ratio and simmer times"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 660,
+    "protein_g": 24,
+    "carbs_g": 106,
+    "fat_g": 16,
+    "fiber_g": 17
+  }
+}

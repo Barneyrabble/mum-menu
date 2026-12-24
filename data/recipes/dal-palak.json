@@ -1,0 +1,189 @@
+{
+  "id": "dal-palak",
+  "title": "Spinach and coconut dal with mustard seed tarka",
+  "subtitle": "Whole brown lentils, wilted spinach and coconut milk",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/dal-palak.jpg",
+    "credit": "Anilsharma26 / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/paneer-gourmet-dining-restaurant-7043102/"
+  },
+  "ingredients": [
+    {
+      "name": "Brown lentils",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кафява леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen leaf spinach",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mustard seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 140,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the lentils. Chop the onion finely, slice 2 garlic cloves and grate the ginger. Leave the spinach to defrost in a bowl while you start.",
+      "uses": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp of the oil in a large pot over a medium heat. Fry the onion for 6 minutes until soft, then add the ginger, 1 sliced garlic clove, turmeric and cumin and stir for 1 minute.",
+      "uses": [
+        11,
+        2,
+        4,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Add the lentils and 500 ml water. Bring to the boil, then cover and simmer gently for 25 minutes until the lentils are tender but still holding their shape.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice. Rinse the rice, then boil it in a large pan of salted water for 10 minutes until tender with a slight bite. Drain in a sieve, return it to the pan, cover and leave for 5 minutes, then fluff with a fork.",
+      "uses": [
+        10,
+        12
+      ]
+    },
+    {
+      "text": "Squeeze the water out of the spinach with your hands, then stir it into the dal with the coconut milk and 1 tsp salt. Simmer for 5 minutes, adding a splash of water if it is too thick.",
+      "uses": [
+        1,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Heat the remaining oil in a small pan, add the mustard seeds and the last sliced garlic clove and fry for 1 minute until the seeds pop and the garlic is golden. Pour it over the dal, squeeze in the lemon and serve with the rice.",
+      "uses": [
+        11,
+        8,
+        3,
+        9,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dal palak, written from the widely published home-cooking method (brown lentils stand in for masoor or toor dal)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24",
+  "nutrition_estimate": {
+    "kcal": 770,
+    "protein_g": 28,
+    "carbs_g": 109,
+    "fat_g": 25,
+    "fiber_g": 17
+  }
+}
