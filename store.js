@@ -2,6 +2,8 @@
 // kg.box     { week, ids }  resets when the week changes
 // kg.shop    { week, ticked }  shopping-list ticks: "r:<recipeId>" | "q:<ebag_query>"
 // kg.favs    [ids]
+// kg.mine    [recipe]  Mum's own recipes (schema shape, ids "mine-…")
+// kg.draft   { title, time, ingredients, steps }  unsaved new-recipe form
 
 const P = 'kg.';
 
@@ -85,4 +87,45 @@ export function toggleFav(id) {
   const ids = favs();
   write('favs', ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id]);
   emit();
+}
+
+// ---------- My recipes ----------
+let persistAsked = false;
+export const mine = () => {
+  const v = read('mine', []);
+  return Array.isArray(v) ? v.filter((r) => r && typeof r.id === 'string') : [];
+};
+export const getMine = (id) => mine().find((r) => r.id === id) || null;
+/** Add or replace (same id keeps its place). */
+export function saveMine(recipe) {
+  const list = mine();
+  const i = list.findIndex((r) => r.id === recipe.id);
+  if (i >= 0) list[i] = recipe;
+  else list.push(recipe);
+  write('mine', list);
+  if (!persistAsked) {
+    persistAsked = true;
+    try {
+      navigator.storage?.persist?.()?.catch?.(() => {});
+    } catch {
+      /* not supported */
+    }
+  }
+  emit();
+}
+export function removeMine(id) {
+  write('mine', mine().filter((r) => r.id !== id));
+  if (box().includes(id)) write('box', { week, ids: box().filter((x) => x !== id) });
+  if (favs().includes(id)) write('favs', favs().filter((x) => x !== id));
+  emit();
+}
+
+export const draft = () => read('draft', null);
+export const setDraft = (d) => write('draft', d);
+export function clearDraft() {
+  try {
+    localStorage.removeItem(P + 'draft');
+  } catch {
+    /* blocked storage */
+  }
 }

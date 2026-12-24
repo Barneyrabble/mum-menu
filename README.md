@@ -20,3 +20,17 @@ A weekly dinner menu that fills an eBag basket.
 
 Static site, no build step. Serve the repo root (`python3 -m http.server`) and open
 `http://localhost:8000`. Data lives in `data/`; check it with `node scripts/validate.mjs`.
+
+## Adding Mum's recipes
+
+When Mum taps **Send to Ryan** on one of her recipes, you get a link like
+`https://barneyrabble.github.io/mum-menu/#/import/eyJ2Ijo…`. Opening it saves the recipe in your
+browser's "My recipes". To put it in the repo for good:
+
+```sh
+node scripts/add-mum-recipe.mjs '<the whole link>'   # writes data/recipes/mine-….json, validates, rebuilds the index
+git add data/recipes/mine-*.json data/index.json && git commit -m "Mum's recipe: …"
+```
+
+Her words and units are kept (units the schema doesn't know move into the name). Add a photo or
+put it in a week file like any other recipe.

@@ -8,6 +8,18 @@ import { ROOT, DATA, readJson, listJson, stem, validateSchema } from './lib.mjs'
 
 const recipeSchema = readJson(join(DATA, 'schema/recipe.schema.json'));
 const weekSchema = readJson(join(DATA, 'schema/week.schema.json'));
+// Mum's own recipes (added_by "mum", via scripts/add-mum-recipe.mjs) keep her words:
+// short titles/steps, one ingredient or step, and short eBag queries are fine.
+const mumSchema = structuredClone(recipeSchema);
+{
+  const p = mumSchema.properties;
+  delete p.title.minLength;
+  delete p.title.maxLength;
+  delete p.ingredients.minItems;
+  delete p.steps.minItems;
+  delete p.steps.items.properties.text.minLength;
+  delete p.ingredients.items.properties.ebag_query.minLength;
+}
 const errors = [];
 const fail = (file, field, reason) => errors.push(`${relative(ROOT, file)}: ${field}: ${reason}`);
 
@@ -25,7 +37,7 @@ const recipes = new Map();
 for (const file of listJson(join(DATA, 'recipes'))) {
   const r = load(file);
   if (!r) continue;
-  for (const e of validateSchema(recipeSchema, r)) fail(file, e.path, e.reason);
+  for (const e of validateSchema(r.added_by === 'mum' ? mumSchema : recipeSchema, r)) fail(file, e.path, e.reason);
   if (r.id !== stem(file)) fail(file, 'id', `"${r.id}" must equal filename "${stem(file)}"`);
   if (Array.isArray(r.tags) && typeof r.time_min === 'number') {
     const quick = r.time_min <= 25;

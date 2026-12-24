@@ -16,6 +16,7 @@ const SHELL_FILES = [
   'store.js',
   'router.js',
   'match.js',
+  'mine.js',
   'manifest.webmanifest',
   'icons/icon-180.png',
   'icons/icon-192.png',

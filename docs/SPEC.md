@@ -9,11 +9,17 @@
 | `#/cook/<id>/<n>` | Cook mode, step n (1-based) |
 | `#/favs` | Любими (from `data/index.json`) |
 | `#/find` | What can I make? ingredient finder (offline, over `data/index.json`) |
+| `#/new`, `#/new/<id>` | Add / edit one of Mum's own recipes |
+| `#/import/<base64url JSON>` | Save a shared recipe to My recipes (dedupe by id), then open it. Bad data → home + gentle message |
 
 ## State (`localStorage`, prefix `kg.`)
 - `kg.box`: `{ week: "2027-W01", ids: [...] }`. Resets automatically when the week changes.
 - `kg.shop`: `{ week, ticked: ["r:<recipeId>", "q:<ebag_query>"] }`: shopping-list ticks. Resets with the week or when the box is cleared. (Replaces `kg.ordered`.)
 - `kg.favs`: ids.
+- `kg.mine`: Mum's own recipes, full recipe objects (schema shape; id `mine-<slug>-<ts36>`,
+  `added_by: "mum"`, `source.type: "mum"`, placeholder image, `tags: []`). If the same id is in
+  `data/index.json` (Ryan added it with `scripts/add-mum-recipe.mjs`), the repo copy is shown instead.
+- `kg.draft`: the unsaved new-recipe form, so nothing she typed is lost.
 
 ## Filters (Home)
 `Всички · Бързо · Протеин · Фибри · Сезонно · Вегетарианско`. Single-select. They filter both
@@ -50,6 +56,14 @@ Score: terms matched, then share of the recipe's non-pantry ingredients covered.
 "Best matches" (every term) then "Also good". Nothing matched → 6 quickest recipes. No terms → this week's menu.
 - `data/ebag_lists.csv`: `recipe_id,list_url`, filled by Ryan, merged by `scripts/merge-ebag-lists.mjs`.
 
+## My recipes (`mine.js`)
+Form lines are trimmed, blanks and bullets (•, -, *, 1.) dropped. Ingredient lines: a leading
+quantity (12, 1.5, ½, 1/2, 1 1/2) + unit (g, kg, ml, l, tbsp, tsp, pc; Bulgarian гр/кг/мл/л/с.л./ч.л./бр)
+is split off for display; the rest is the name and the `ebag_query`. Exact pantry words (salt, pepper,
+oil, water, сол, пипер, олио, зехтин…) are pantry. "Send to Ryan" shares
+`https://barneyrabble.github.io/mum-menu/#/import/<base64url JSON>` (copy fallback). Ryan runs
+`node scripts/add-mum-recipe.mjs '<link>'`; `validate.mjs` relaxes length/count limits for `added_by: "mum"`.
+
 ## Seasonal produce, Bulgaria (approximate)
 Dec–Feb: cabbage & sauerkraut, leeks, carrots, celeriac, beetroot, potatoes, pumpkin, apples,
 pears, citrus, dried beans, lentils · Mar–May: spinach, sorrel, nettles, spring onion, radish,
@@ -57,8 +71,7 @@ peas, asparagus · Jun–Aug: tomatoes, cucumbers, peppers, courgettes, aubergin
 stone fruit · Sep–Nov: roasting peppers, aubergine, pumpkin, mushrooms, grapes, quince, walnuts.
 
 ## Phase 2 (January. Don't build now.)
-Cloudflare Worker that saves favourites/ratings/mum's recipes to the repo · "+ Моя рецепта"
-form · photo-of-what-you-cooked · monthly menu skill + scheduled task that opens a PR.
+Cloudflare Worker that saves favourites/ratings/mum's recipes to the repo · photo-of-what-you-cooked · monthly menu skill + scheduled task that opens a PR.
 
 ## Out of scope
 Cart automation · native app · logins · push · OCR.

@@ -62,6 +62,17 @@ Spacing: 8px grid. Page padding 32px landscape / 24px portrait. Grid gap 24px.
   ink chips with a 44px ✕ (comma or Enter). "Popular ingredients": filter-style pills that toggle a
   term. Results update as she types, no search button: the normal card grid plus one ink-2 line
   "Uses: chicken, leek · +3 more to buy", grouped "Best matches" / "Also good". Never empty.
+- **My recipes (Home):** a section after Inspiration with her cards (normal card, placeholder photo)
+  and always a last tile "Add my own recipe": dashed `#D9CBB8` border, card-sized, a warm ＋ circle.
+- **Recipe form (`#/new`):** one narrow column, no jargon. Four questions in 22px bold: name (64px
+  field), time as filter-style pills (15 min · 30 min · 45 min · 1 hour · 1½ hours+, default 30),
+  ingredients and method as tall textareas (one per line, examples in the placeholder). One full-width
+  72px "Save my recipe"; disabled (line bg) until it has a name, an ingredient and a step, with an
+  ink-2 hint below naming what's missing. No photo, tags or servings.
+- **Her recipe's sheet:** under the CTAs: "Edit" and "Send to Ryan" (secondary buttons) and a quiet
+  "Delete" text button (two-tap confirm, like "Start a new week"). No macros row.
+- **Toast:** short messages ("Saved in My recipes", "Link copied…") in an ink pill above the box bar,
+  4 s, `role="status"`. Never a modal.
 - **Cook mode:** full-screen, cream bg. Top: ✕, recipe title, "Стъпка 3 от 7" + progress dots.
   Centre: step text 30px. Above it, chips for the ingredients this step uses. Bottom: big ‹ ›
   buttons (≥ 72px tall) + swipe. Last step → "Добър апетит!" + ♥. Screen stays awake (Wake Lock).

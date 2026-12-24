@@ -2,6 +2,7 @@ import { S } from './strings.js';
 import * as store from './store.js';
 import * as router from './router.js';
 import { prepare, search, normTerm } from './match.js';
+import * as mine from './mine.js';
 
 const PLACEHOLDER = 'images/placeholder.svg';
 const $app = document.getElementById('app');
@@ -59,8 +60,14 @@ async function getJSON(url) {
 }
 
 const recipes = new Map();
+let repoIds = new Set(); // ids in data/index.json: a repo copy wins over Mum's local one
+let indexById = new Map();
+const isLocalMine = (id) => !repoIds.has(id) && !!store.getMine(id);
 
 function getRecipe(id) {
+  if (isLocalMine(id)) return Promise.resolve(store.getMine(id));
+  // a deleted local recipe: nothing to fetch (repo copies of hers are in the index)
+  if (id.startsWith('mine-') && !repoIds.has(id)) return Promise.reject(new Error('gone'));
   if (!recipes.has(id)) {
     const p = getJSON(`data/recipes/${encodeURIComponent(id)}.json`);
     p.catch(() => recipes.delete(id));
@@ -173,14 +180,35 @@ function renderHome() {
       </a></div>
       <nav class="filters" aria-label="${esc(S.filtersLabel)}">${filters}</nav>
       <p class="wrap home-hint"${store.box().length ? ' hidden' : ''}>${esc(S.homeHint)}</p>
-      <div class="wrap">${sections || `<p class="empty">${esc(S.filterEmpty)}</p>`}</div>
+      <div class="wrap">${sections || `<p class="empty">${esc(S.filterEmpty)}</p>`}${mineSectionHTML()}</div>
     </main>`;
+}
+
+/** Mum's recipes as cards; once Ryan has added one to the repo, its repo card replaces the local one. */
+function mineCards() {
+  return store
+    .mine()
+    .map((r) => (repoIds.has(r.id) ? indexById.get(r.id) : r))
+    .filter(Boolean)
+    .map(card);
+}
+
+function mineSectionHTML() {
+  const tile = `<li class="card-new"><a href="${router.href.new()}">
+      <span class="card-new-photo"><span class="card-new-plus">${icon.plus}</span></span>
+      <span class="card-new-label">${esc(S.newTitle)}</span>
+    </a></li>`;
+  return `<section class="section">
+    <div class="section-head"><h2>${esc(S.mine)}</h2></div>
+    <ul class="grid">${mineCards().map((c) => cardHTML(c)).join('')}${tile}</ul>
+  </section>`;
 }
 
 async function renderFavs() {
   const ids = store.favs();
   const { recipes: idx = [] } = await getIndex();
   const byId = new Map(idx.map((r) => [r.id, r]));
+  store.mine().forEach((r) => byId.has(r.id) || byId.set(r.id, r));
   const cards = ids.map((id) => byId.get(id)).filter(Boolean).map(card);
   $app.innerHTML = `
     <header class="topbar"><div class="wrap">
@@ -466,7 +494,8 @@ document.addEventListener('touchend', (e) => {
 const fmtQty = (q) => (typeof q === 'number' ? q.toLocaleString('en-GB') : q ?? '');
 /** "400 g", "2 tbsp", "2 cloves", "1" (pieces), "to taste". */
 function amount(i) {
-  if (i.unit === 'to taste' || i.qty == null) return S.toTaste;
+  if (i.unit === 'to taste') return S.toTaste;
+  if (i.qty == null || i.qty === '') return ''; // Mum's lines with no amount
   const unit = S.units[i.unit]?.(typeof i.qty === 'number' && i.qty > 1) ?? i.unit;
   return `${fmtQty(i.qty)} ${unit}`.trim();
 }
@@ -515,6 +544,7 @@ function sheetHTML(r) {
         <button class="btn-primary btn-box" type="button" data-add="${esc(r.id)}" aria-pressed="false"></button>
         <a class="btn-secondary" href="${router.href.cook(r.id, 1)}">${esc(S.cook)}</a>
       </div>
+      ${mineActionsHTML(r)}
       <section class="block">
         <div class="block-head"><h2>${esc(S.ingredients)}</h2><span>${esc(S.servings(r.servings))}</span></div>
         <ul class="ings">${own.map(ingRow).join('')}</ul>
@@ -532,6 +562,18 @@ function sheetHTML(r) {
       ${credit}
     </div>
   </div>`;
+}
+
+/** Edit / Send to Ryan / Delete, only on Mum's own (local) recipes. */
+function mineActionsHTML(r) {
+  if (!store.getMine(r.id)) return '';
+  const local = isLocalMine(r.id);
+  return `<div class="mine-actions">
+      ${local ? `<a class="btn-secondary" href="${router.href.new(r.id)}">${esc(S.mineEdit)}</a>` : ''}
+      ${local ? `<button class="btn-secondary" type="button" data-share="${esc(r.id)}">${esc(S.mineSend)}</button>` : ''}
+      <button class="btn-text" type="button" data-del="${esc(r.id)}">${esc(S.mineDelete)}</button>
+    </div>
+    <div class="share-fallback" hidden></div>`;
 }
 
 let sheet = null; // { id, el, opener }
@@ -635,15 +677,43 @@ function bindSwipeDown(el) {
   });
 }
 
+// ---------- toast (gentle one-line messages) ----------
+let toastTimer = null;
+function toast(msg) {
+  let el = document.querySelector('.toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.className = 'toast';
+    el.setAttribute('role', 'status');
+    document.body.append(el);
+  }
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 4000);
+}
+
 // ---------- finder (#/find) ----------
 let findTerms = []; // committed chips, kept while she opens recipes and comes back
 let findTimer = null;
 
-/** Index entries, ready to search. */
+/** Index entries plus her own local recipes, ready to search. */
 async function findPool() {
   const { recipes: idx = [] } = await getIndex();
-  return idx.map(prepare);
+  const own = store
+    .mine()
+    .filter((r) => !repoIds.has(r.id))
+    .map((r) => ({
+      id: r.id,
+      title: r.title,
+      image: r.image?.src,
+      tags: r.tags || [],
+      time_min: r.time_min,
+      ing: (r.ingredients || []).filter((i) => !i.pantry).map((i) => `${i.name} / ${i.ebag_query || ''}`.toLowerCase()),
+    }));
+  return [...idx, ...own].map(prepare);
 }
+
 function termChipsHTML() {
   return findTerms
     .map(
@@ -737,6 +807,163 @@ async function renderFindResults() {
   box.innerHTML = html;
 }
 
+// ---------- my recipe form (#/new, #/new/<id>) ----------
+let formTime = 30;
+let formEditing = null; // the recipe being changed, or null for a new one
+
+function formValues() {
+  const f = $app.querySelector('.rform');
+  if (!f) return null;
+  return { title: f.elements.title.value, time: formTime, ingredients: f.elements.ingredients.value, steps: f.elements.steps.value };
+}
+
+function syncForm() {
+  const v = formValues();
+  if (!v) return;
+  const need = [];
+  if (!v.title.trim()) need.push(S.formNeedName);
+  if (!mine.lines(v.ingredients).length) need.push(S.formNeedIng);
+  if (!mine.lines(v.steps).length) need.push(S.formNeedStep);
+  $app.querySelector('.btn-save').disabled = need.length > 0;
+  $app.querySelector('.form-hint').textContent = need.length ? S.formNeed(need) : S.formReady;
+  if (!formEditing) store.setDraft(v);
+}
+
+function autosize(el) {
+  el.style.height = 'auto';
+  el.style.height = `${el.scrollHeight + 2}px`;
+}
+
+function renderNew(r) {
+  formEditing = r.id ? store.getMine(r.id) : null;
+  if (r.id && !formEditing) {
+    location.replace(router.href.new());
+    return;
+  }
+  const d = formEditing
+    ? {
+        title: formEditing.title,
+        time: formEditing.time_min,
+        ingredients: formEditing.ingredients.map(mine.ingredientLine).join('\n'),
+        steps: formEditing.steps.map((s) => s.text).join('\n'),
+      }
+    : { title: '', time: 30, ingredients: '', steps: '', ...(store.draft() || {}) };
+  formTime = mine.TIMES.includes(d.time) ? d.time : 30;
+  const times = S.formTimes
+    .map((t) => `<button class="filter tchoice" type="button" data-time="${t.min}" aria-pressed="${t.min === formTime}">${esc(t.label)}</button>`)
+    .join('');
+  $app.innerHTML = `
+    <header class="topbar"><div class="wrap narrow">
+      <h1 class="topbar-title"><button class="icon-btn plain" type="button" data-back aria-label="${esc(S.back)}">${icon.back}</button>${esc(formEditing ? S.editTitle : S.newTitle)}</h1>
+    </div></header>
+    <main class="wrap form">
+      <form class="rform" novalidate>
+        <label class="field">
+          <span class="field-label">${esc(S.formName)}</span>
+          <input class="input" name="title" type="text" maxlength="80" autocomplete="off" enterkeyhint="next" placeholder="${esc(S.formNamePh)}" value="${esc(d.title)}">
+        </label>
+        <div class="field" role="group" aria-labelledby="time-label">
+          <span class="field-label" id="time-label">${esc(S.formTime)}</span>
+          <div class="qchips">${times}</div>
+        </div>
+        <label class="field">
+          <span class="field-label">${esc(S.formIngs)}</span>
+          <textarea class="input area" name="ingredients" rows="6" placeholder="${esc(S.formIngsPh)}">${esc(d.ingredients)}</textarea>
+        </label>
+        <label class="field">
+          <span class="field-label">${esc(S.formSteps)}</span>
+          <textarea class="input area" name="steps" rows="6" placeholder="${esc(S.formStepsPh)}">${esc(d.steps)}</textarea>
+        </label>
+        <div class="form-foot">
+          <button class="btn-primary btn-save" type="submit" disabled>${esc(S.formSave)}</button>
+          <p class="form-hint" aria-live="polite"></p>
+        </div>
+      </form>
+    </main>`;
+  $app.querySelectorAll('textarea').forEach(autosize);
+  syncForm();
+}
+
+function saveForm() {
+  const v = formValues();
+  if (!v || $app.querySelector('.btn-save').disabled) return;
+  const r = mine.fromForm(v, formEditing);
+  store.saveMine(r);
+  toast(S.mineSaved);
+  if (formEditing) {
+    formEditing = null;
+    if (cameInApp) history.back();
+    else location.replace(router.href.recipe(r.id));
+  } else {
+    store.clearDraft();
+    location.replace(router.href.recipe(r.id));
+  }
+}
+
+function leaveForm() {
+  if (cameInApp) history.back();
+  else location.replace(router.href.home());
+}
+
+// ---------- import (#/import/<data>) and share ----------
+function handleImport(data) {
+  const r = mine.decode(data);
+  if (!r) {
+    location.replace(router.href.home());
+    toast(S.mineBadLink);
+    return;
+  }
+  if (!repoIds.has(r.id) && !store.getMine(r.id)) store.saveMine(r);
+  location.replace(router.href.recipe(r.id));
+  toast(S.mineImported);
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    /* fall back below */
+  }
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.append(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
+async function shareMine(id) {
+  const r = store.getMine(id);
+  if (!r) return;
+  const url = mine.shareLink(r);
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: r.title, text: S.mineShareText(r.title), url });
+      return;
+    } catch (e) {
+      if (e?.name === 'AbortError') return; // she closed the share sheet
+    }
+  }
+  if (await copyText(url)) {
+    toast(S.mineCopied);
+    return;
+  }
+  // last resort: show the link so it can be copied by hand
+  const box = sheet?.el.querySelector('.share-fallback');
+  if (!box) return;
+  box.hidden = false;
+  box.innerHTML = `<p>${esc(S.mineCopyHere)}</p><input class="input" readonly value="${esc(url)}">`;
+  box.querySelector('input').select();
+}
+
 // ---------- routing ----------
 let lastScreen = null;
 let cameInApp = false; // true once we've navigated within this session
@@ -749,15 +976,20 @@ async function onRoute(r) {
     keepAwake(false);
     cookPrev = null;
   }
+  if (r.name === 'import') {
+    handleImport(r.data);
+    return;
+  }
   const behind = ['home', 'favs', 'find', 'order'].includes(lastScreen) ? lastScreen : 'home';
-  const screen = ['favs', 'order', 'cook', 'find'].includes(r.name) ? r.name : r.name === 'recipe' ? behind : 'home';
-  if (screen !== lastScreen || r.name === 'order' || r.name === 'cook') {
+  const screen = ['favs', 'order', 'cook', 'find', 'new'].includes(r.name) ? r.name : r.name === 'recipe' ? behind : 'home';
+  if (screen !== lastScreen || r.name === 'order' || r.name === 'cook' || r.name === 'new') {
     const moved = screen !== lastScreen;
     lastScreen = screen;
     if (screen === 'favs') await renderFavs();
     else if (screen === 'order') await renderOrder();
     else if (screen === 'cook') await renderCook(r);
     else if (screen === 'find') await renderFind();
+    else if (screen === 'new') renderNew(r);
     else renderHome();
     if (moved) scrollTo(0, 0);
   }
@@ -851,6 +1083,40 @@ document.addEventListener('click', (e) => {
     $app.querySelector('#find-input')?.focus();
     return;
   }
+  const time = e.target.closest('[data-time]');
+  if (time) {
+    formTime = Number(time.dataset.time);
+    $app.querySelectorAll('[data-time]').forEach((b) => b.setAttribute('aria-pressed', b === time));
+    syncForm();
+    return;
+  }
+  if (e.target.closest('[data-back]')) {
+    leaveForm();
+    return;
+  }
+  const share = e.target.closest('[data-share]');
+  if (share) {
+    shareMine(share.dataset.share);
+    return;
+  }
+  const del = e.target.closest('[data-del]');
+  if (del) {
+    // two-tap confirm, no dialog
+    if (!del.dataset.armed) {
+      del.dataset.armed = '1';
+      del.textContent = S.mineDeleteConfirm;
+      setTimeout(() => {
+        if (!del.isConnected) return;
+        delete del.dataset.armed;
+        del.textContent = S.mineDelete;
+      }, 4000);
+      return;
+    }
+    store.removeMine(del.dataset.del);
+    lastScreen = null; // the screen behind still shows it: redraw
+    dismiss();
+    return;
+  }
   if (e.target.closest('[data-retry]')) boot();
 });
 
@@ -864,7 +1130,18 @@ document.addEventListener('input', (e) => {
     }
     clearTimeout(findTimer);
     findTimer = setTimeout(renderFindResults, 150);
+    return;
   }
+  if (e.target.closest('.rform')) {
+    if (e.target.tagName === 'TEXTAREA') autosize(e.target);
+    syncForm();
+  }
+});
+
+document.addEventListener('submit', (e) => {
+  if (!e.target.closest('.rform')) return;
+  e.preventDefault();
+  saveForm();
 });
 
 document.addEventListener(
@@ -884,6 +1161,11 @@ document.addEventListener('keydown', (e) => {
       findTerms = findTerms.slice(0, -1);
       syncFindTerms();
     }
+    return;
+  }
+  if (e.key === 'Enter' && e.target.name === 'title' && e.target.closest('.rform')) {
+    e.preventDefault();
+    e.target.form.elements.ingredients.focus();
     return;
   }
   if (e.key === 'Escape' && sheet) dismiss();
@@ -959,7 +1241,9 @@ function warmCache(srcs) {
 // ---------- boot ----------
 async function boot() {
   try {
-    const [w] = await Promise.all([loadWeek(), getIndex()]); // index: warm for the finder
+    const [w, idx] = await Promise.all([loadWeek(), getIndex()]);
+    repoIds = new Set((idx.recipes || []).map((r) => r.id));
+    indexById = new Map((idx.recipes || []).map((r) => [r.id, r]));
     const load = (ids) => Promise.all(ids.map((id) => getRecipe(id).then(card).catch(() => null)));
     const [weekly, inspiration] = await Promise.all([load(w.weekly), load(w.inspiration)]);
     week = { id: w.id, starts: w.starts, weekly: weekly.filter(Boolean), inspiration: inspiration.filter(Boolean) };
