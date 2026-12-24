@@ -118,7 +118,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 190 °C. Peel the potatoes and cut them into 1 cm cubes or slices. Season with salt and toss with 1 tbsp of the oil.",
+      "text": "Heat the oven to 190 °C (170 °C fan). Peel the potatoes and cut them into 1 cm cubes or slices. Season with salt and toss with 1 tbsp of the oil.",
       "uses": [
         0,
         6,
@@ -155,7 +155,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ]
     },
     {

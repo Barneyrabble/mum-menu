@@ -2,7 +2,7 @@
   "id": "lahmacun-flatbread",
   "title": "Crispy lahmacun-style flatbreads with lemony herb salad",
   "subtitle": "Paper-thin Turkish flatbreads topped with spiced mince, baked until crisp at the edges",
-  "time_min": 60,
+  "time_min": 75,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "text": "Heat the oven to 240 °C (or as hot as it goes) with a baking tray inside to heat up.",
+      "text": "While the dough rests, heat the oven to 240 °C (220 °C fan), or as hot as it goes, with a baking tray inside to heat up.",
       "uses": []
     },
     {
@@ -170,13 +170,13 @@
       ]
     },
     {
-      "text": "Divide the dough into 4 and roll each into a very thin oval, about 3 mm. Spread a thin, even layer of the topping edge to edge.",
+      "text": "Divide the dough into 4 and roll each into a very thin oval, about 3 mm, on a sheet of baking paper. Spread a thin, even layer of the topping edge to edge.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Slide onto the hot tray, 2 at a time, and bake for 6 to 8 minutes until the edges are crisp and the mince is cooked through with no pink.",
+      "text": "Slide 2 flatbreads, still on their paper, onto the hot tray and bake for 6 to 8 minutes until the edges are crisp and the mince is cooked through with no pink. Repeat with the other 2.",
       "uses": [
         2
       ]

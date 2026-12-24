@@ -108,7 +108,7 @@
       ]
     },
     {
-      "text": "Beat the eggs lightly and pour them over. Stir slowly for 2 minutes until just set but still creamy.",
+      "text": "Beat the eggs lightly and pour them over. Stir slowly for 2 minutes until just set but still creamy. If anyone eating is pregnant, elderly or unwell, stir for 3–4 minutes until no runny egg is left.",
       "uses": [
         3
       ]
@@ -132,7 +132,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (mish-mash, Bulgarian peppers, tomato and egg)"
+    "ref": "Checked against Travel Food Atlas (https://travelfoodatlas.com/bulgarian-mish-mash-recipe)"
   },
   "status": "live",
   "added_by": "claude",

@@ -135,7 +135,7 @@
   ],
   "steps": [
     {
-      "text": "Put the couscous in a bowl with the cumin. Dissolve the stock cube in 200 ml boiling water, pour it over, cover and leave for 5 minutes.",
+      "text": "Put the couscous in a bowl with the cumin. Dissolve the stock cube in 180 ml boiling water, pour it over, cover and leave for 5 minutes.",
       "uses": [
         0,
         10,
@@ -185,7 +185,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chickpea and feta couscous salad, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/couscous-salad-feta/)"
   },
   "status": "live",
   "added_by": "claude",

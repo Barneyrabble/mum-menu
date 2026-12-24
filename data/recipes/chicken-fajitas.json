@@ -147,7 +147,7 @@
       ]
     },
     {
-      "text": "Fry the chicken in the same hot pan for 5–6 minutes until golden and no pink remains in the middle. Return the vegetables to the pan and toss together.",
+      "text": "Fry the chicken in the same hot pan for 5–6 minutes until golden, the juices run clear and no pink remains in the middle. Return the vegetables to the pan and toss together.",
       "uses": [
         0,
         1
@@ -171,7 +171,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken fajitas, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-fajitas/)"
   },
   "nutrition_estimate": {
     "kcal": 660,

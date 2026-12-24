@@ -2,7 +2,7 @@
   "id": "ratatouille-white-beans",
   "title": "Ratatouille with white beans and torn basil",
   "subtitle": "Slow-simmered summer vegetables, made a meal with beans",
-  "time_min": 55,
+  "time_min": 70,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -189,7 +189,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic ratatouille with beans added, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/ratatouille/); white beans added"
   },
   "status": "live",
   "added_by": "claude",

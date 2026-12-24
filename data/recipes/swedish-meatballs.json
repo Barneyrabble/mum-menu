@@ -154,7 +154,7 @@
       ]
     },
     {
-      "text": "Wet your hands and roll into walnut-sized balls (about 16). Fry in 15 g butter over a medium heat for 8 minutes, turning, until browned all over and cooked through, with no pink inside (75 °C). Lift out.",
+      "text": "Wet your hands and roll into walnut-sized balls (about 16). Fry in 15 g butter over a medium heat in two batches, 8 minutes each, turning, until browned all over and cooked through, with no pink inside (75 °C). Lift out.",
       "uses": [
         0,
         10
@@ -197,7 +197,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic swedish meatballs in cream gravy with mash & lingonberry, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/swedish-meatballs/) for gravy proportions and timings"
   },
   "status": "live",
   "added_by": "claude",

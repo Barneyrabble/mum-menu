@@ -89,7 +89,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes. Spread it out on a tray and leave 10 minutes to cool and dry. Leftover cold rice is even better, so use it if you have it.",
+      "text": "Rinse the rice, then put it in a pan with 250 ml water and a pinch of salt. Bring to the boil, cover, turn the heat to its lowest and cook for 12 minutes. Spread it out on a tray and leave 10 minutes to cool and dry. Leftover cold rice from the fridge is even better, so use it if you have it. Never leave cooked rice at room temperature for more than 1 hour.",
       "uses": [
         0
       ]
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "text": "Turn up the heat, add 1 tbsp oil and pour in the eggs. Stir for 30 seconds until just set and push to one side.",
+      "text": "Turn up the heat, add 1 tbsp oil and pour in the eggs. Stir for about 1 minute until fully set and push to one side.",
       "uses": [
         7,
         1
@@ -139,7 +139,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic egg fried rice, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://recipetineats.com/egg-fried-rice/)"
   },
   "nutrition_estimate": {
     "kcal": 610,

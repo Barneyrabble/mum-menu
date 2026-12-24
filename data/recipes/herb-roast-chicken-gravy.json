@@ -81,7 +81,7 @@
     },
     {
       "name": "Plain flour",
-      "qty": 1,
+      "qty": 2,
       "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "text": "Roast for 20 minutes, then reduce to 180 °C (160 °C fan) for 50–60 minutes more, until the skin is deep gold, juices run clear when the thigh is pierced and the thickest part reads 75 °C.",
+      "text": "Roast for 20 minutes, then reduce to 180 °C (160 °C fan) for 50–60 minutes more, until the skin is deep gold, the juices run clear when the thigh is pierced and the thickest part reads 75 °C.",
       "uses": [
         0
       ]
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "text": "For the gravy, pour off most of the fat from the tin, keeping the onions and squeezed garlic. Stir in the flour over a medium heat for 1 minute, add the wine, then 300 ml water with the crumbled stock cube. Simmer 5 minutes, scraping the base, and strain. Carve the chicken and serve.",
+      "text": "For the gravy, pour off most of the fat from the tin, keeping the onions and squeezed garlic. Stir in the flour over a medium heat for 1 minute, add the wine and let it bubble for 1 minute, then add 300 ml water with the crumbled stock cube. Simmer 5 minutes, scraping the base, and strain. Carve the chicken and serve.",
       "uses": [
         2,
         3,

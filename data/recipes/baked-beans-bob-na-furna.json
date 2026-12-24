@@ -115,7 +115,7 @@
       ]
     },
     {
-      "text": "Heat the oven to 180 °C. Soften the sliced onions in the oil for 8 minutes, then add the diced pepper, paprika and savory for 2 minutes.",
+      "text": "Heat the oven to 180 °C (160 °C fan). Soften the sliced onions in the oil for 8 minutes, then add the diced pepper, paprika and savory for 2 minutes.",
       "uses": [
         1,
         2,
@@ -125,10 +125,11 @@
       ]
     },
     {
-      "text": "Mix the onion mixture with the beans and chopped tomatoes in a deep clay pot or baking dish. Add 250 ml of the bean water and season with salt and pepper.",
+      "text": "Mix the onion mixture with the beans and chopped tomatoes in a deep clay pot or baking dish. Fish out the bay leaf. Add 250 ml of the bean water and season with salt and pepper.",
       "uses": [
         3,
-        9
+        9,
+        7
       ]
     },
     {
@@ -154,7 +155,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Checked against Honest Cooking (https://honestcooking.com/bulgarian-baked-beans); Bulgarian bean timings otherwise from the widely published home-cooking method"
+    "ref": "Checked against Honest Cooking (https://honestcooking.com/bulgarian-baked-beans) for oven temperature, bake time and paprika; bean quantities and timings from the widely published Bulgarian home method (not on that page)"
   },
   "status": "live",
   "added_by": "claude",

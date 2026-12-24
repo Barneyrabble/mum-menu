@@ -154,7 +154,7 @@
   ],
   "steps": [
     {
-      "text": "Slice the red onion thinly and put in a bowl with the vinegar, sugar and a pinch of salt. Squeeze with your fingers and leave to pickle while you do everything else.",
+      "text": "Slice the red onion thinly and put in a bowl with the vinegar, 2 tbsp water, the sugar and a pinch of salt. Squeeze with your fingers and leave to pickle while you do everything else.",
       "uses": [
         5,
         14,
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "text": "Mix the yoghurt, 1 crushed garlic clove, half the lemon juice, the cumin, coriander, paprika, turmeric, allspice and salt. Add the chicken cut into thin strips and leave for 15 minutes.",
+      "text": "Mix the yoghurt, 1 crushed garlic clove, half the lemon juice, the cumin, coriander, paprika, turmeric, allspice and salt. Add the chicken cut into thin strips and leave for at least 15 minutes (longer, even overnight in the fridge, is better).",
       "uses": [
         1,
         2,
@@ -187,7 +187,7 @@
       ]
     },
     {
-      "text": "Heat the oil in a large frying pan until very hot. Cook the chicken in a single layer for 8 minutes, turning once, until deeply browned with crisp edges and no pink in the middle.",
+      "text": "Heat the oil in a large frying pan until very hot. Cook the chicken in a single layer (in two batches if the pan is small) for 8 minutes, turning once, until deeply browned with crisp edges and no pink in the middle.",
       "uses": [
         16,
         0
@@ -223,7 +223,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken shawarma wraps, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-sharwama-middle-eastern/) for the spices, marinade and cooking method; pickled onions and tahini sauce are my own simple versions"
   },
   "status": "live",
   "added_by": "claude",

@@ -2,7 +2,7 @@
   "id": "tomato-pepper-soup-grilled-cheese",
   "title": "Roasted tomato & pepper soup with mustardy cheese toasties",
   "subtitle": "Sweet roasted veg soup and golden toasties for dunking",
-  "time_min": 50,
+  "time_min": 55,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -126,7 +126,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 210 °C. Quarter the tomatoes, deseed and quarter the peppers, wedge the onion and leave the garlic in its skins. Tip onto a tray with the oil, thyme, salt and pepper.",
+      "text": "Heat the oven to 210 °C (190 °C fan). Quarter the tomatoes, deseed and quarter the peppers, wedge the onion and leave the garlic in its skins. Tip onto a tray with the oil, thyme, salt and pepper.",
       "uses": [
         0,
         1,
@@ -148,12 +148,11 @@
       "uses": [
         3,
         6,
-        7,
-        1
+        7
       ]
     },
     {
-      "text": "Blitz with a stick blender until smooth, then taste and season. Keep warm.",
+      "text": "Let the soup cool for a few minutes, then blitz with a stick blender until smooth, taste and season. Keep warm.",
       "uses": [
         12
       ]

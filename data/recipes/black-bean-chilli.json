@@ -168,11 +168,12 @@
       ]
     },
     {
-      "text": "Squeeze in half the lime, taste and adjust the salt. Serve over the rice with a spoonful of yoghurt and a lime wedge on the side.",
+      "text": "Grate the zest of the lime into the yoghurt and stir. Cut the lime in half, squeeze one half into the chilli, taste and adjust the salt. Serve over the rice with a spoonful of lime yoghurt and a wedge cut from the other half.",
       "uses": [
         13,
         12,
-        11
+        11,
+        14
       ]
     }
   ],
@@ -186,7 +187,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic vegetarian black bean chilli, written from the widely published home-cooking method"
+    "ref": "Checked against BBC Good Food Middle East (https://www.bbcgoodfoodme.com/recipes/black-bean-chilli/)"
   },
   "status": "live",
   "added_by": "claude",

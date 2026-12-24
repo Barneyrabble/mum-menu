@@ -120,7 +120,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Leave it covered.",
+      "text": "Rinse the rice, then put it in a pan with 225 ml water and a pinch of salt. Bring to the boil, cover, turn the heat to its lowest and cook for 12 minutes. Leave it covered off the heat.",
       "uses": [
         6,
         12
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "text": "Pour the sauce into the pan and bubble for 2 minutes. Stir in the cornflour paste and cook for 30 seconds until glossy and thick enough to coat, and the chicken has no pink inside.",
+      "text": "Pour the sauce into the pan and bubble for 2 minutes. Stir in the cornflour paste and cook for 30 seconds until glossy and thick enough to coat. Cut the thickest piece of chicken open: the juices must run clear with no pink inside (75 °C).",
       "uses": [
         5,
         0
@@ -178,7 +178,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic teriyaki chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/teriyaki-chicken/) for the chicken cooking times; the honey sauce and cornflour thickener are my own adaptation"
   },
   "status": "live",
   "added_by": "claude",
