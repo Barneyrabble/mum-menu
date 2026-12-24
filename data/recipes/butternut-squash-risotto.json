@@ -1,0 +1,185 @@
+{
+  "id": "butternut-squash-risotto",
+  "title": "Butternut squash risotto with crispy fried sage",
+  "subtitle": "Roasted squash melted into creamy, golden rice",
+  "time_min": 50,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "seasonal",
+    "classic"
+  ],
+  "season_months": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Butternut squash",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "тиква бътърнът",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Risotto rice (arborio)",
+      "qty": 160,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз за ризото",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh sage",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "градински чай",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 210 °C. Cut the squash into 1.5 cm cubes, toss with half the oil, salt and pepper and roast for 25 minutes until soft and caramelised.",
+      "uses": [
+        0,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Dissolve the stock cube in 800 ml boiling water and keep it hot on a low heat beside the pan.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Soften the finely chopped onion in the rest of the oil and half the butter for 6 minutes. Add the garlic and the rice and stir for 2 minutes until the grains turn glossy.",
+      "uses": [
+        2,
+        9,
+        7,
+        3,
+        1
+      ]
+    },
+    {
+      "text": "Pour in the wine and let it bubble away. Add the hot stock a ladle at a time, stirring often and waiting until each is absorbed. After 18 to 20 minutes the rice should be tender with a slight bite.",
+      "uses": [
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "text": "Mash a third of the roasted squash into the rice and fold in the rest. Beat in the remaining butter and most of the grated kashkaval.",
+      "uses": [
+        0,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Fry the sage leaves in a little oil for 30 seconds until crisp. Serve the risotto with the sage and the last of the cheese on top.",
+      "uses": [
+        6,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 770,
+    "protein_g": 19,
+    "carbs_g": 115,
+    "fat_g": 25,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic butternut squash risotto; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

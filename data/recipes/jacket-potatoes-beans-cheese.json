@@ -1,0 +1,149 @@
+{
+  "id": "jacket-potatoes-beans-cheese",
+  "title": "Crispy-skin jacket potatoes with beans and molten cheese",
+  "subtitle": "Crispy-skinned baked potatoes piled high",
+  "time_min": 75,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Large baking potatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "картофи за печене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baked beans in tomato sauce",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "боб в доматен сос консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cheddar or kashkaval",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "маруля",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Scrub the potatoes, prick them all over with a fork, rub with the oil and a good pinch of salt.",
+      "uses": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "text": "Bake directly on the oven shelf for 1 hour to 1 hour 10 minutes, until the skins are crisp and the middle feels soft when squeezed (use a tea towel).",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Warm the beans in a small pan for 5 minutes, stirring now and then.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Split the potatoes open, fluff the insides with a fork and mash in the butter, salt and pepper.",
+      "uses": [
+        0,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Pile on the hot beans and grated cheese, and return to the oven for 5 minutes until the cheese melts.",
+      "uses": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Serve with a simple salad of torn lettuce and halved cherry tomatoes.",
+      "uses": [
+        5,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 700,
+    "protein_g": 30,
+    "carbs_g": 100,
+    "fat_g": 20,
+    "fiber_g": 15
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic British jacket potato with beans and cheese; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

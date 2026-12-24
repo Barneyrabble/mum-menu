@@ -1,0 +1,185 @@
+{
+  "id": "spinach-ricotta-cannelloni",
+  "title": "Spinach and ricotta cannelloni with bubbling mozzarella",
+  "subtitle": "Creamy filled pasta tubes baked under melted mozzarella",
+  "time_min": 65,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cannelloni tubes",
+      "qty": 8,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "канелони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ricotta",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "рикота",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen spinach",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "замразен спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kashkaval",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mozzarella",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "моцарела",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Passata",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "доматен сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground nutmeg",
+      "qty": "1/4",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Thaw the spinach, then squeeze out as much water as you can with your hands. This stops the filling going watery. Chop it roughly.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Mix the spinach with the ricotta, egg, grated kashkaval, nutmeg, salt and pepper until well combined.",
+      "uses": [
+        2,
+        1,
+        3,
+        4,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Heat the oven to 190 °C. Warm the oil, fry the crushed garlic for 30 seconds, add the passata and a pinch of salt and simmer for 5 minutes. Stir in torn basil.",
+      "uses": [
+        10,
+        7,
+        6,
+        8
+      ]
+    },
+    {
+      "text": "Spread half the sauce in a baking dish. Spoon the filling into the dry cannelloni tubes (a teaspoon or a piping bag makes this easy) and lay them side by side.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Pour over the rest of the sauce, making sure every tube is covered, so the pasta can soften. Top with torn mozzarella and cover with foil.",
+      "uses": [
+        6,
+        5
+      ]
+    },
+    {
+      "text": "Bake for 30 minutes, remove the foil and bake for 10 minutes more until golden and bubbling. Rest for 5 minutes before serving.",
+      "uses": [
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 44,
+    "carbs_g": 78,
+    "fat_g": 36,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic spinach and ricotta cannelloni; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

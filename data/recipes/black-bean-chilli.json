@@ -1,0 +1,194 @@
+{
+  "id": "black-bean-chilli",
+  "title": "Smoky black bean chilli with lime-spiked yoghurt",
+  "subtitle": "A thick, hearty meat-free chilli with smoked paprika",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Tinned black beans",
+      "qty": 800,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "черен боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз дълго зърно",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in plenty of boiling salted water for 12 minutes, drain and keep warm.",
+      "uses": [
+        11,
+        14
+      ]
+    },
+    {
+      "text": "Soften the chopped onion and pepper in the oil for 8 minutes. Add the crushed garlic, smoked paprika, cumin, chilli powder and oregano and stir for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        10,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Stir in the tomato purée for 1 minute, then add the tomatoes, the drained and rinsed beans, 200 ml water and a pinch of salt.",
+      "uses": [
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "text": "Simmer for 20 minutes, stirring now and then, until thick. Crush a few beans with the back of your spoon to make it creamy.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Squeeze in half the lime, taste and adjust the salt. Serve over the rice with a spoonful of yoghurt and a lime wedge on the side.",
+      "uses": [
+        13,
+        12,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 32,
+    "carbs_g": 140,
+    "fat_g": 12,
+    "fiber_g": 26
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic vegetarian black bean chilli; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

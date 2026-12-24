@@ -1,0 +1,220 @@
+{
+  "id": "vegetable-biryani",
+  "title": "Vegetable biryani with crispy fried onions",
+  "subtitle": "Fragrant layered rice with spiced vegetables",
+  "time_min": 60,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Basmati rice",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cauliflower",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "цветно зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bulgarian yoghurt",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cinnamon stick",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice until the water runs clear. Bring a big pan of water to the boil with the cinnamon, bay and a good pinch of salt, add the rice and boil for 5 minutes only. Drain.",
+      "uses": [
+        0,
+        12,
+        13,
+        16
+      ]
+    },
+    {
+      "text": "Slice 1 onion thinly and fry in 2 tablespoons of oil for 12 minutes, stirring, until dark golden and crisp. Lift out and set aside.",
+      "uses": [
+        1,
+        15
+      ]
+    },
+    {
+      "text": "In the same pan fry the chopped second onion for 5 minutes. Add the garlic, ginger, cumin seeds, turmeric and garam masala and stir for 1 minute.",
+      "uses": [
+        1,
+        7,
+        8,
+        11,
+        10,
+        9
+      ]
+    },
+    {
+      "text": "Add the diced carrot, potato and small cauliflower florets with the yoghurt, 100 ml water and salt. Cover and cook for 12 minutes, until the vegetables are nearly tender. Stir in the peas.",
+      "uses": [
+        2,
+        4,
+        3,
+        6,
+        5,
+        16
+      ]
+    },
+    {
+      "text": "Spread the vegetables evenly in the pan, scatter over half the crispy onions and chopped coriander, then pile the part-cooked rice on top.",
+      "uses": [
+        14,
+        0
+      ]
+    },
+    {
+      "text": "Cover with a tight lid or foil and cook on the lowest heat for 15 minutes. Rest for 5 minutes, then gently fork through. Top with the remaining crispy onions.",
+      "uses": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 22,
+    "carbs_g": 128,
+    "fat_g": 20,
+    "fiber_g": 11
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic vegetable biryani (dum method); cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

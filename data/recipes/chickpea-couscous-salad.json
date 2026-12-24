@@ -1,0 +1,193 @@
+{
+  "id": "chickpea-couscous-salad",
+  "title": "Chickpea couscous salad with feta and lemon-mint dressing",
+  "subtitle": "Fluffy couscous, crunchy veg and salty feta, ready in 20 minutes",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Couscous",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кускус",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chickpeas",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": "1/2",
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh mint",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "мента",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the couscous in a bowl with the cumin. Dissolve the stock cube in 200 ml boiling water, pour it over, cover and leave for 5 minutes.",
+      "uses": [
+        0,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Whisk the juice of the lemon with the olive oil, salt and pepper in a large bowl.",
+      "uses": [
+        8,
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "text": "Fluff the couscous with a fork and tip it into the dressing while still warm so it soaks it up.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Add the drained chickpeas, diced cucumber, halved tomatoes and finely sliced red onion.",
+      "uses": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Fold in plenty of chopped parsley and mint, taste and add more lemon or salt. Crumble the feta on top and serve.",
+      "uses": [
+        6,
+        7,
+        2
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 28,
+    "carbs_g": 84,
+    "fat_g": 27,
+    "fiber_g": 12
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chickpea and feta couscous salad; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "aloo-gobi",
+  "title": "Aloo gobi with green chilli and fresh coriander",
+  "subtitle": "Dry-spiced potato and cauliflower, a North Indian classic",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cauliflower",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "цветно зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green chilli",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cumin seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water, lid on, over a low heat for 12 minutes. Keep it covered.",
+      "uses": [
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Cut the potatoes into 2 cm cubes and the cauliflower into small florets.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Heat the oil in a wide pan with a lid and sizzle the cumin seeds for 20 seconds. Add the chopped onion and cook for 8 minutes until golden.",
+      "uses": [
+        11,
+        7,
+        2
+      ]
+    },
+    {
+      "text": "Stir in the garlic, ginger, sliced chilli, turmeric and ground coriander for 1 minute, then add the chopped tomatoes and cook for 4 minutes until they break down.",
+      "uses": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        3
+      ]
+    },
+    {
+      "text": "Add the potatoes, cauliflower, 100 ml water and 1 teaspoon of salt. Cover and cook on a low heat for 20 minutes, stirring gently, until the potatoes are tender.",
+      "uses": [
+        0,
+        1,
+        14
+      ]
+    },
+    {
+      "text": "Uncover and cook for 3 minutes to dry it off. Stir in the garam masala and half the chopped coriander, and serve with the rice and the rest of the coriander.",
+      "uses": [
+        10,
+        13,
+        12
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 17,
+    "carbs_g": 114,
+    "fat_g": 15,
+    "fiber_g": 13
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic aloo gobi; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

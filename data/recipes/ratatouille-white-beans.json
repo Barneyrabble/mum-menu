@@ -1,0 +1,197 @@
+{
+  "id": "ratatouille-white-beans",
+  "title": "Ratatouille with white beans and torn basil",
+  "subtitle": "Slow-simmered summer vegetables, made a meal with beans",
+  "time_min": 55,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "seasonal",
+    "classic"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Aubergine",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "патладжан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned white beans",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бял боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread",
+      "qty": "1/2",
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the aubergine, courgettes and pepper into 2 cm chunks. Salt the aubergine and leave it in a colander for 10 minutes, then pat dry.",
+      "uses": [
+        0,
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "text": "Heat 2 tablespoons of oil in a large, wide pan and brown the aubergine for 8 minutes. Lift it out onto a plate.",
+      "uses": [
+        9,
+        0
+      ]
+    },
+    {
+      "text": "Add 1 more tablespoon of oil and brown the courgettes and pepper for 6 minutes. Set them aside with the aubergine.",
+      "uses": [
+        9,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Add the last of the oil and soften the sliced onion for 6 minutes. Add the garlic and thyme for 1 minute, then pour in the tomatoes and simmer for 5 minutes.",
+      "uses": [
+        9,
+        3,
+        4,
+        8,
+        5
+      ]
+    },
+    {
+      "text": "Return all the vegetables to the pan with the drained and rinsed beans. Cover and simmer gently for 20 minutes, stirring now and then, until everything is soft but still holds its shape.",
+      "uses": [
+        0,
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "text": "Season with salt and pepper, stir in torn basil and serve warm with chunks of crusty bread.",
+      "uses": [
+        7,
+        12,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 20,
+    "carbs_g": 76,
+    "fat_g": 22,
+    "fiber_g": 19
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic ratatouille with beans added; cross-checked against typical published versions"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

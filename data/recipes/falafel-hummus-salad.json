@@ -1,0 +1,212 @@
+{
+  "id": "falafel-hummus-salad",
+  "title": "Crispy falafel with garlicky lemon-tahini hummus",
+  "subtitle": "Herby chickpea falafel, creamy hummus, warm pitta",
+  "time_min": 50,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Dried chickpeas",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 4,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baking powder",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chickpeas",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tahini",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "тахан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitta breads",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пита хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "The night before, cover the dried chickpeas with plenty of cold water and soak for 12 hours. Drain well. Never use tinned chickpeas for the falafel itself, as the mix turns to paste.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Blitz the soaked chickpeas, onion, 3 garlic cloves, most of the parsley, cumin, coriander and a teaspoon of salt in a food processor to a coarse, crumbly mix. Stir in the flour and baking powder, then chill for 20 minutes.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        15
+      ]
+    },
+    {
+      "text": "For the hummus, blitz the tinned chickpeas (drained) with the tahini, the juice of half the lemon, 1 garlic clove, a pinch of salt and 3 to 4 tablespoons cold water until silky.",
+      "uses": [
+        9,
+        10,
+        11,
+        2,
+        15
+      ]
+    },
+    {
+      "text": "Chop the cucumber and tomatoes, toss with the rest of the lemon juice, chopped parsley and a pinch of salt.",
+      "uses": [
+        12,
+        13,
+        11,
+        3
+      ]
+    },
+    {
+      "text": "Shape the falafel mix into 10 to 12 small patties. Heat the oil in a wide frying pan over a medium-high heat.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Fry the falafel for 3 to 4 minutes per side until deep golden and crisp, then drain on kitchen paper. Warm the pittas and serve everything together.",
+      "uses": [
+        8,
+        14
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 930,
+    "protein_g": 34,
+    "carbs_g": 112,
+    "fat_g": 38,
+    "fiber_g": 24
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic falafel and hummus; cross-checked against typical published versions (dried soaked chickpeas, not tinned)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

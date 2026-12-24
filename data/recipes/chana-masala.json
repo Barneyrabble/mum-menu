@@ -1,0 +1,200 @@
+{
+  "id": "chana-masala",
+  "title": "Chana masala with sharp lemon and fresh coriander",
+  "subtitle": "Chickpeas in a spiced tomato sauce, ready in one pan",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Tinned chickpeas",
+      "qty": 800,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tinned chopped tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "гарам масала",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": "1/2",
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": "1/2",
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": "1/2",
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice and cook it in 300 ml salted water, lid on, over a low heat for 12 minutes. Leave it covered until you serve.",
+      "uses": [
+        11,
+        14
+      ]
+    },
+    {
+      "text": "Finely chop the onion and fry it in the oil over a medium heat for 8 minutes, until deep golden. This is where the flavour comes from, so do not rush it.",
+      "uses": [
+        1,
+        10
+      ]
+    },
+    {
+      "text": "Stir in the grated garlic and ginger, the sliced chilli, cumin, ground coriander and turmeric. Cook for 1 minute until it smells wonderful.",
+      "uses": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Add the tomatoes, the drained and rinsed chickpeas, 150 ml water and a good pinch of salt. Simmer for 15 minutes, uncovered, until the sauce is thick.",
+      "uses": [
+        4,
+        0
+      ]
+    },
+    {
+      "text": "Mash a few chickpeas against the side of the pan to thicken the sauce, then stir in the garam masala and cook for 2 minutes.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Squeeze in the lemon juice, taste and add more salt if needed. Scatter with chopped coriander and serve over the rice.",
+      "uses": [
+        12,
+        13,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 740,
+    "protein_g": 27,
+    "carbs_g": 118,
+    "fat_g": 16,
+    "fiber_g": 21
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chana masala; cross-checked against typical published versions (tinned chickpea method)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
