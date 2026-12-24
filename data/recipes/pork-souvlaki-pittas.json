@@ -2,7 +2,7 @@
   "id": "pork-souvlaki-pittas",
   "title": "Pork souvlaki pittas with garlicky tzatziki",
   "subtitle": "Lemon and oregano pork, charred on the pan, tucked into warm pittas",
-  "time_min": 30,
+  "time_min": 40,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -112,7 +112,7 @@
   ],
   "steps": [
     {
-      "text": "Cut the pork into 2 cm cubes. Mix with half the lemon juice, 1 tbsp oil, the oregano, 2 crushed garlic cloves, salt and pepper. Leave for 15 minutes, or longer if you have time.",
+      "text": "Cut the pork into 2 cm cubes. Mix with half the lemon juice, 1 tbsp oil, the oregano, 2 crushed garlic cloves, salt and pepper. Leave for 30 minutes, or longer in the fridge if you have time.",
       "uses": [
         0,
         1,
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "text": "Heat a large frying pan or griddle over a high heat with the remaining oil. Fry the pork for 8–10 minutes, turning, until browned with charred edges and cooked through with no pink inside.",
+      "text": "Heat a large frying pan or griddle over a high heat with the remaining oil. Fry the pork for 8–10 minutes, turning, until browned with charred edges and cooked through with no pink inside (70 °C).",
       "uses": [
         0,
         9
@@ -166,7 +166,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic pork souvlaki, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s pork souvlaki (https://www.jamieoliver.com/recipes/pork/souvlaki-wicked-kebabs/)"
   },
   "nutrition_estimate": {
     "kcal": 690,

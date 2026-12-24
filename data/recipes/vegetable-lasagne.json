@@ -2,7 +2,7 @@
   "id": "vegetable-lasagne",
   "title": "Vegetable lasagne with roasted veg and cheesy béchamel",
   "subtitle": "Layers of roasted vegetables, rich tomato and golden sauce",
-  "time_min": 90,
+  "time_min": 100,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -149,7 +149,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Dice the courgette, pepper and mushrooms, toss with 2 tablespoons of oil, salt and pepper, and roast on a tray for 20 minutes.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Dice the courgette, pepper and mushrooms, toss with 2 tablespoons of oil, salt and pepper, and roast on a tray for 20 minutes.",
       "uses": [
         1,
         2,
@@ -179,7 +179,7 @@
       ]
     },
     {
-      "text": "Lower the oven to 180 °C. In a baking dish layer sauce, lasagne sheets and béchamel, repeating twice and finishing with béchamel.",
+      "text": "Lower the oven to 180 °C (160 °C fan). In a baking dish about 20 × 30 cm layer sauce, lasagne sheets and béchamel, repeating twice and finishing with béchamel.",
       "uses": [
         0,
         6,
@@ -187,7 +187,7 @@
       ]
     },
     {
-      "text": "Top with torn mozzarella and grated kashkaval. Bake for 40 minutes until golden and bubbling. Rest for 10 minutes before cutting.",
+      "text": "Top with torn mozzarella and grated kashkaval. Cover loosely with foil and bake for 25 minutes, then remove the foil and bake 15 minutes more until golden and bubbling. A knife should slide easily through the sheets. Rest for 10 minutes before cutting.",
       "uses": [
         12,
         13
@@ -204,7 +204,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic vegetable lasagne, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s aubergine and courgette lasagne (https://www.jamieoliver.com/recipes/pasta/aubergine-courgette-lasagne/) and RecipeTin Eats’ vegetarian lasagna (https://www.recipetineats.com/vegetarian-lasagna/)"
   },
   "status": "live",
   "added_by": "claude",

@@ -136,7 +136,7 @@
   ],
   "steps": [
     {
-      "text": "Soften the diced onion, carrot and celery in the oil for 8 minutes. Add the garlic and tomato purée for 1 minute.",
+      "text": "Soften the diced onion, carrot and celery in the oil in a large pot over a medium heat for 8 minutes, stirring now and then. Add the garlic and tomato purée and stir for 1 minute.",
       "uses": [
         4,
         1,
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "text": "Add the diced courgette, the drained and rinsed beans and the pasta. Simmer for 10 minutes until the pasta is tender.",
+      "text": "Add the diced courgette, the drained and rinsed beans and the pasta. Simmer for 10 minutes, stirring now and then, until the pasta is tender. The soup should be thick and chunky; add a splash of water if the pasta has soaked up too much.",
       "uses": [
         3,
         0,
@@ -186,7 +186,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic bean soup with pistou-style pesto, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s cannellini bean and pasta soup (https://www.jamieoliver.com/recipes/soup/cannellini-bean-and-pasta-soup) for bean, stock and pasta proportions and timings"
   },
   "status": "live",
   "added_by": "claude",

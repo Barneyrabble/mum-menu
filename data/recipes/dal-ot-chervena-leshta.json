@@ -2,7 +2,7 @@
   "id": "dal-ot-chervena-leshta",
   "title": "Red lentil dal with spinach and garlic butter",
   "subtitle": "Creamy spiced lentils, rice and crispy garlic on top",
-  "time_min": 35,
+  "time_min": 40,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -135,14 +135,7 @@
   ],
   "steps": [
     {
-      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat, for 12 minutes.",
-      "uses": [
-        10,
-        13
-      ]
-    },
-    {
-      "text": "Chop the onion and soften it in half the butter for 5 minutes. Add 2 chopped garlic cloves, the grated ginger, turmeric and garam masala and stir for 1 minute.",
+      "text": "Chop the onion and soften it in half the butter in a large pot over a medium heat for 8 minutes. Add 2 chopped garlic cloves, the grated ginger, turmeric and garam masala and stir for 1 minute.",
       "uses": [
         1,
         9,
@@ -153,14 +146,21 @@
       ]
     },
     {
-      "text": "Rinse the lentils and add them with the tomatoes and 600 ml water. Simmer for 20 minutes, stirring, until they collapse into a thick purée.",
+      "text": "Rinse the lentils well and add them with the tomatoes and 600 ml water. Bring to the boil, then simmer gently for 20–25 minutes, stirring often, until the lentils collapse into a thick purée. Add a splash of water if it starts to stick.",
       "uses": [
         0,
         4
       ]
     },
     {
-      "text": "Stir in the spinach until it wilts, season with salt and squeeze in the lemon.",
+      "text": "When the lentils have about 15 minutes to go, cook the rice. Rinse the rice, then put it in a small pan with 300 ml of cold water and a pinch of salt. Bring to the boil, put the lid on, turn the heat right down and cook for 10–12 minutes until the water has been absorbed. Leave it covered off the heat for 5 minutes, then fluff with a fork.",
+      "uses": [
+        10,
+        13
+      ]
+    },
+    {
+      "text": "Stir the spinach into the dal until it wilts, season with salt and squeeze in the lemon.",
       "uses": [
         5,
         13,
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "text": "Melt the rest of the butter and fry the last garlic clove, thinly sliced, with the cumin for 1 minute until golden. Pour over the dal.",
+      "text": "Melt the rest of the butter in a small pan and fry the last garlic clove, thinly sliced, with the cumin for 1 minute until golden. Pour over the dal.",
       "uses": [
         9,
         2,
@@ -186,7 +186,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Indian red lentil dal"
+    "ref": "Checked against RecipeTin Eats’ lentil curry (https://www.recipetineats.com/lentil-curry-mega-flavour-lentil-recipe/) for lentil, liquid and timing ratios"
   },
   "status": "live",
   "added_by": "claude",

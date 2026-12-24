@@ -106,8 +106,8 @@
     },
     {
       "name": "Sugar",
-      "qty": 2,
-      "unit": "tsp",
+      "qty": 1,
+      "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
     },
@@ -135,7 +135,7 @@
   ],
   "steps": [
     {
-      "text": "Cut the chicken into 2 cm cubes. Toss with 1 tbsp soy sauce, 1 tsp cornflour and a pinch of pepper. Leave for 10 minutes while you start the rice in 300 ml salted water, lid on, over a low heat for 12 minutes.",
+      "text": "Cut the chicken into 2 cm cubes. Toss with 1 tbsp soy sauce, 1 tsp cornflour and a pinch of pepper and leave for 10 minutes. Meanwhile cook the rice. Rinse the rice, then put it in a small pan with 300 ml of cold water and a pinch of salt. Bring to the boil, put the lid on, turn the heat right down and cook for 10–12 minutes until the water has been absorbed. Leave it covered off the heat for 5 minutes, then fluff with a fork.",
       "uses": [
         0,
         9,
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "text": "Whisk the remaining soy sauce, sugar, vinegar (balsamic or cider vinegar works well) and 1 tsp cornflour with 3 tbsp water for the sauce.",
+      "text": "Whisk the remaining soy sauce, sugar, vinegar (balsamic or cider vinegar works well) and 1 tsp cornflour with 4 tbsp water for the sauce.",
       "uses": [
         9,
         11,
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "text": "Heat the oil in a wok over a high heat. Fry the chillies and crushed peppercorns for 20 seconds until fragrant. Skip the peppercorns if you cannot find them; add a little extra black pepper instead.",
+      "text": "Heat the oil in a wok or large frying pan over a high heat until it shimmers. Fry the chillies and crushed peppercorns for 20 seconds until fragrant, taking care they do not turn black. Skip the peppercorns if you cannot find them; add a little extra black pepper instead.",
       "uses": [
         13,
         2,
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "text": "Add the chicken and stir-fry for 5 minutes until golden and cooked through, with no pink inside.",
+      "text": "Add the chicken and stir-fry for 4–5 minutes until golden and cooked through, with no pink inside.",
       "uses": [
         0
       ]
@@ -195,7 +195,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic kung pao chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/kung-pao-chicken/)"
   },
   "status": "live",
   "added_by": "claude",

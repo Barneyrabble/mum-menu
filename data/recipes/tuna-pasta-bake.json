@@ -2,7 +2,7 @@
   "id": "tuna-pasta-bake",
   "title": "Tuna pasta bake with a crunchy cheesy crust",
   "subtitle": "Garlicky tomato sauce, flaky tuna and sweetcorn under bubbling golden cheese",
-  "time_min": 30,
+  "time_min": 40,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -104,7 +104,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 220 °C or turn on the grill. Cook the pasta in well-salted boiling water for 2 minutes less than the packet says. Drain.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Cook the pasta in well-salted boiling water for 2 minutes less than the packet says. Scoop out a mugful of the pasta water, then drain.",
       "uses": [
         0,
         10
@@ -120,13 +120,13 @@
       ]
     },
     {
-      "text": "Pour in the passata, season and simmer for 5 minutes until thickened.",
+      "text": "Pour in the passata and 100 ml of the pasta water, season and simmer for 5 minutes until slightly thickened.",
       "uses": [
         3
       ]
     },
     {
-      "text": "Stir in the drained tuna, sweetcorn and the pasta and half the cheese. Tip into an ovenproof dish.",
+      "text": "Stir in the drained tuna, sweetcorn, the pasta and half the cheese. Tip into an ovenproof dish about 20 × 30 cm.",
       "uses": [
         1,
         2,
@@ -142,14 +142,14 @@
       ]
     },
     {
-      "text": "Bake for 12–15 minutes until bubbling at the edges and golden and crunchy on top.",
+      "text": "Bake for 15–20 minutes until bubbling at the edges and golden and crunchy on top.",
       "uses": []
     }
   ],
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic tuna pasta bake, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/tuna-pasta-bake/)"
   },
   "nutrition_estimate": {
     "kcal": 720,

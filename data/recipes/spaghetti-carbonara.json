@@ -87,7 +87,7 @@
       ]
     },
     {
-      "text": "Tip the drained spaghetti into the pancetta pan, still off the heat, and toss to coat in the fat.",
+      "text": "Tip the drained spaghetti into the pancetta pan, still off the heat. Leave it for 1 minute so the pan cools a little, then toss to coat in the fat.",
       "uses": [
         0
       ]
@@ -109,7 +109,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic carbonara, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/carbonara/)"
   },
   "nutrition_estimate": {
     "kcal": 790,

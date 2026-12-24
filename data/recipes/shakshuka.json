@@ -2,11 +2,10 @@
   "id": "shakshuka",
   "title": "Smoky shakshuka with feta and a chilli-oil drizzle",
   "subtitle": "Eggs baked in a spiced pepper and tomato sauce, with bread for scooping",
-  "time_min": 25,
+  "time_min": 30,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "quick",
     "inspiration",
     "vegetarian",
     "fibre"
@@ -176,7 +175,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic shakshuka, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/shakshuka-baked-eggs/)"
   },
   "nutrition_estimate": {
     "kcal": 520,

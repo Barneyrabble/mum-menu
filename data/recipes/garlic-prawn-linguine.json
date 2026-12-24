@@ -97,23 +97,24 @@
   ],
   "steps": [
     {
-      "text": "Cook the linguine in well-salted boiling water until al dente, about 10 minutes. Keep a mugful of pasta water, then drain.",
+      "text": "Pat the prawns dry (if frozen, thaw them fully first) and season them. Slice the garlic thinly, deseed and finely chop the chilli, and chop the parsley.",
+      "uses": [
+        1,
+        2,
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "text": "Cook the linguine in a large pan of well-salted boiling water until al dente, about 10 minutes. Keep a mugful of pasta water, then drain.",
       "uses": [
         0,
         9
       ]
     },
     {
-      "text": "Meanwhile, pat the prawns dry and season them. Slice the garlic thinly, deseed and finely chop the chilli, and chop the parsley.",
-      "uses": [
-        1,
-        2,
-        3,
-        5
-      ]
-    },
-    {
-      "text": "Heat the oil in a large frying pan over a high heat and fry the prawns for 1–2 minutes a side until pink and opaque all the way through. Lift them onto a plate.",
+      "text": "When the pasta has about 5 minutes to go, heat the oil in a large frying pan over a high heat and fry the prawns for 1–2 minutes a side until pink and opaque all the way through. Lift them onto a plate.",
       "uses": [
         8,
         1
@@ -147,7 +148,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic garlic prawn linguine, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats’ lemon prawn pasta (https://www.recipetineats.com/lemon-prawn-shrimp-pasta-restaurant-style/)"
   },
   "nutrition_estimate": {
     "kcal": 640,

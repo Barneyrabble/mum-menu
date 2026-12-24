@@ -2,7 +2,7 @@
   "id": "massaman-beef-curry",
   "title": "Massaman beef curry with melting beef and peanuts",
   "subtitle": "Rich, mellow coconut curry of slow-cooked beef and potatoes with a nutty sweetness",
-  "time_min": 110,
+  "time_min": 130,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, and rest.",
+      "text": "About 20 minutes before the curry is ready, cook the rice. Rinse the rice, then put it in a small pan with 300 ml of cold water and a pinch of salt. Bring to the boil, put the lid on, turn the heat right down and cook for 10–12 minutes until the water has been absorbed. Leave it covered off the heat for 5 minutes, then fluff with a fork.",
       "uses": [
         6,
         11
@@ -175,7 +175,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic massaman beef curry, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/massaman-curry/)"
   },
   "status": "live",
   "added_by": "claude",

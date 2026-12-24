@@ -2,7 +2,7 @@
   "id": "chicken-noodle-soup",
   "title": "Chicken noodle soup with lemon and dill",
   "subtitle": "A proper, comforting broth with tender chicken, vegetables and a fresh herby lift",
-  "time_min": 30,
+  "time_min": 40,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "text": "Pour in 900 ml water, crumble in the stock cube, add the bay leaf and the whole chicken breasts and bring to a gentle simmer.",
+      "text": "Pour in 1 litre of water, crumble in the stock cube, add the bay leaf and the whole chicken breasts and bring to a gentle simmer.",
       "uses": [
         8,
         9,
@@ -161,7 +161,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken noodle soup, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats’ easy chicken noodle soup (https://www.recipetineats.com/chicken-and-vegetable-noodle-soup/)"
   },
   "nutrition_estimate": {
     "kcal": 430,

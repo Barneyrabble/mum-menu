@@ -88,7 +88,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Scrub the potatoes, prick them all over with a fork, rub with the oil and a good pinch of salt.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Scrub the potatoes, prick them all over with a fork, rub with the oil and a good pinch of salt.",
       "uses": [
         0,
         4,
@@ -102,13 +102,13 @@
       ]
     },
     {
-      "text": "Warm the beans in a small pan for 5 minutes, stirring now and then.",
+      "text": "About 10 minutes before the potatoes are ready, warm the beans in a small pan over a medium heat for 5 minutes, stirring now and then.",
       "uses": [
         1
       ]
     },
     {
-      "text": "Split the potatoes open, fluff the insides with a fork and mash in the butter, salt and pepper.",
+      "text": "Let the potatoes cool for 2 minutes (the steam is very hot), then split them open, fluff the insides with a fork and mash in the butter, salt and pepper.",
       "uses": [
         0,
         3,
@@ -141,7 +141,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic British jacket potato with beans and cheese, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s jacket spuds (https://www.jamieoliver.com/recipes/vegetables/jacket-spuds-and-homemade-beans/) for oven temperature and bake time"
   },
   "status": "live",
   "added_by": "claude",

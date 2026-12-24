@@ -85,7 +85,7 @@
       "qty": 100,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "кисело мляко гръцко",
+      "ebag_query": "гръцко кисело мляко",
       "ebag_product_url": null
     },
     {
@@ -121,13 +121,13 @@
   ],
   "steps": [
     {
-      "text": "Boil the eggs for 9 minutes, cool in cold water, then peel and slice.",
+      "text": "Lower the eggs into a pan of boiling water and boil for 9 minutes. Cool in cold water for 5 minutes, then peel and slice.",
       "uses": [
         2
       ]
     },
     {
-      "text": "Season the chicken and fry in the oil for 5 to 6 minutes per side until golden and no pink remains (75 °C). Rest 5 minutes and slice.",
+      "text": "Slice each chicken breast in half horizontally to make thinner steaks. Season and fry in the oil over a medium-high heat for 4–5 minutes per side until golden and no pink remains (75 °C in the middle). Rest 5 minutes and slice.",
       "uses": [
         0,
         10,
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "text": "Shred the lettuce onto a platter. Lay rows of chicken, bacon, eggs, diced tomato and sliced avocado on top, with the spring onions and the rest of the blue cheese crumbled over. Spoon on the dressing.",
+      "text": "Shred the lettuce onto a platter. Lay rows of chicken, bacon, eggs, diced tomato and avocado (halved, stoned, peeled and sliced) on top, with the sliced spring onions and the rest of the blue cheese crumbled over. Spoon on the dressing.",
       "uses": [
         5,
         0,
@@ -164,7 +164,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic Cobb salad, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/cobb-salad/)"
   },
   "nutrition_estimate": {
     "kcal": 760,

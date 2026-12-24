@@ -187,7 +187,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic pasta e fagioli, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s cannellini bean and pasta soup (https://www.jamieoliver.com/recipes/soup/cannellini-bean-and-pasta-soup) for bean, stock and pasta proportions and timings"
   },
   "status": "live",
   "added_by": "claude",

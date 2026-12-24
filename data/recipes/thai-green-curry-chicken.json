@@ -26,7 +26,7 @@
     },
     {
       "name": "Thai green curry paste",
-      "qty": 3,
+      "qty": 4,
       "unit": "tbsp",
       "pantry": false,
       "ebag_query": "зелена къри паста",
@@ -112,14 +112,14 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Rest it off the heat.",
+      "text": "Rinse the rice, then put it in a small pan with 300 ml of cold water and a pinch of salt. Bring to the boil, put the lid on, turn the heat right down and cook for 10–12 minutes until the water has been absorbed. Leave it covered off the heat for 5 minutes, then fluff with a fork.",
       "uses": [
         5,
         11
       ]
     },
     {
-      "text": "Heat the oil in a wok or wide pan over a medium-high heat. Fry the curry paste for 1 minute until it smells amazing. No paste? Blitz 2 green chillies, 2 garlic cloves, a thumb of ginger, a handful of coriander stalks, lime zest and 1 tsp each ground cumin and coriander.",
+      "text": "Heat the oil in a wok or wide pan over a medium-high heat. Fry the curry paste for 2 minutes until it smells amazing. No paste? Blitz 2 green chillies, 2 garlic cloves, a thumb of ginger, a handful of coriander stalks, lime zest and 1 tsp each ground cumin and coriander.",
       "uses": [
         10,
         1
@@ -172,7 +172,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic thai green curry, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/thai-green-curry/)"
   },
   "status": "live",
   "added_by": "claude",

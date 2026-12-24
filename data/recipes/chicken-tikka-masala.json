@@ -2,7 +2,7 @@
   "id": "chicken-tikka-masala",
   "title": "Chicken tikka masala with smoky, charred chicken",
   "subtitle": "Yoghurt-marinated chicken in a creamy, gently spiced tomato sauce, over fluffy basmati",
-  "time_min": 50,
+  "time_min": 55,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -155,7 +155,7 @@
   ],
   "steps": [
     {
-      "text": "Mix the yoghurt with the lemon juice, half the garlic, half the ginger, the cumin, coriander, 1 tsp of the paprika, turmeric, 1 tsp garam masala and a good pinch of salt. Stir in the chicken cut into big chunks and leave for 20 minutes (longer is even better).",
+      "text": "Mix the yoghurt with the lemon juice, half the garlic, half the ginger, the cumin, coriander, 1 tsp of the paprika, turmeric, 1 tsp garam masala and a good pinch of salt. Stir in the chicken cut into big chunks and leave for at least 20 minutes (up to overnight in the fridge is even better).",
       "uses": [
         1,
         8,
@@ -167,13 +167,6 @@
         12,
         13,
         0,
-        16
-      ]
-    },
-    {
-      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat for 12 minutes, then let it rest off the heat.",
-      "uses": [
-        7,
         16
       ]
     },
@@ -195,7 +188,7 @@
       ]
     },
     {
-      "text": "Stir in the remaining paprika and garam masala, then pour in the passata. Simmer for 8 minutes until thickened and the oil begins to glisten at the edges.",
+      "text": "Stir in the remaining paprika and garam masala, then pour in the passata and 100 ml water. Cover and simmer gently for 10 minutes, stirring now and then, until thickened and the oil begins to glisten at the edges.",
       "uses": [
         11,
         13,
@@ -203,7 +196,14 @@
       ]
     },
     {
-      "text": "Add the cream and the chicken with any juices. Simmer gently for 3 minutes and taste for salt. A pinch of sugar or a squeeze more lemon will balance it if needed.",
+      "text": "When the sauce is simmering, cook the rice. Rinse the rice, then put it in a small pan with 300 ml of cold water and a pinch of salt. Bring to the boil, put the lid on, turn the heat right down and cook for 10–12 minutes until the water has been absorbed. Leave it covered off the heat for 5 minutes, then fluff with a fork.",
+      "uses": [
+        7,
+        16
+      ]
+    },
+    {
+      "text": "Stir in the cream, then add the chicken with any juices. Simmer gently for 3 minutes and taste for salt. A pinch of sugar or a squeeze more lemon will balance it if needed.",
       "uses": [
         6,
         0,
@@ -227,7 +227,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken tikka masala, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-tikka-masala/)"
   },
   "status": "live",
   "added_by": "claude",

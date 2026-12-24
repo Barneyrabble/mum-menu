@@ -102,7 +102,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Cut the cauliflower into large florets and boil in salted water for 5 minutes, then drain well and steam-dry in the colander.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Cut the cauliflower into large florets and boil in salted water for 5 minutes, then drain well and leave in the colander for a few minutes so the steam escapes.",
       "uses": [
         0,
         8
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "text": "Arrange the florets in a baking dish and pour over the sauce.",
+      "text": "Arrange the florets in a baking dish about 20 × 30 cm and pour over the sauce.",
       "uses": [
         0
       ]
@@ -150,7 +150,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic cauliflower cheese, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s cauliflower cheese (https://www.jamieoliver.com/recipes/cheese/cauliflower-cheese/) for the sauce proportions and bake time"
   },
   "status": "live",
   "added_by": "claude",

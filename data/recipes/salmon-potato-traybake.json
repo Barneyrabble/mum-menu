@@ -105,7 +105,7 @@
       ]
     },
     {
-      "text": "Toss the potatoes on a large tray with 2 tbsp olive oil, the paprika, the sliced garlic, salt and pepper. Roast for 25 minutes, turning once, until golden at the edges.",
+      "text": "Toss the potatoes on a large tray with 2 tbsp olive oil, the paprika, the sliced garlic, salt and pepper. Roast for 25 minutes, turning once, until golden at the edges. A knife should slide into the largest piece fairly easily; if not, give them 5 more minutes before adding the salmon.",
       "uses": [
         0,
         3,
@@ -158,7 +158,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic salmon traybake with crispy potatoes & dill yoghurt, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver’s summer tray-baked salmon (https://www.jamieoliver.com/recipes/fish-recipes/summer-tray-baked-salmon/)"
   },
   "status": "live",
   "added_by": "claude",

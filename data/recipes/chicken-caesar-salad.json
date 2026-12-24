@@ -106,7 +106,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Tear the bread into bite-size chunks, toss with 1 tbsp oil, one crushed garlic clove and a pinch of salt, and bake for 8–10 minutes until golden and crunchy.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Tear the bread into bite-size chunks, toss with 1 tbsp oil, one crushed garlic clove and a pinch of salt, spread on a tray and bake for 8–12 minutes, shaking the tray once, until golden and crunchy.",
       "uses": [
         2,
         9,
@@ -118,7 +118,8 @@
       "text": "Flatten the chicken to an even thickness, about 2 cm, and season. Fry in 1 tbsp oil over a medium-high heat for 5–6 minutes a side until golden and no pink remains, 75 °C in the middle. Rest for 5 minutes, then slice.",
       "uses": [
         0,
-        9
+        9,
+        10
       ]
     },
     {
@@ -151,7 +152,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken Caesar salad, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-caesar-salad/)"
   },
   "nutrition_estimate": {
     "kcal": 640,
