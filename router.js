@@ -2,7 +2,12 @@
 // #/  #/r/<id>  #/order  #/cook/<id>/<n>  #/favs  #/find  #/new[/<id>]  #/import/<data>
 
 export function parse(hash = location.hash) {
-  const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  let parts;
+  try {
+    parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  } catch {
+    return { name: 'bad' }; // a stray % in a pasted link
+  }
   const [head, a, b] = parts;
   if (head === 'r' && a) return { name: 'recipe', id: a };
   if (head === 'order') return { name: 'order' };

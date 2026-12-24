@@ -317,7 +317,9 @@ function listCardHTML(r, on) {
 }
 
 function itemHTML(it, on) {
-  const names = it.recipes.slice(0, it.recipes.length > 3 ? 2 : 3);
+  // "Leeks · for Leeks" says nothing: drop recipe names that just repeat the item
+  const others = it.recipes.filter((t) => t.toLowerCase() !== it.name.toLowerCase());
+  const names = others.slice(0, others.length > 3 ? 2 : 3);
   const qty = mergedAmount(it.parts);
   return `<li class="srow${on ? ' ticked' : ''}">
     ${on ? undoBtn(it.key, it.name) : ''}
@@ -325,7 +327,7 @@ function itemHTML(it, on) {
       ${on ? '' : circle}
       <span class="srow-text">
         <span class="srow-name">${esc(it.name)}</span>
-        <span class="srow-meta">${qty ? `${esc(qty)} · ` : ''}${esc(S.shopFor(names, it.recipes.length - names.length))}</span>
+        <span class="srow-meta">${[qty, names.length ? S.shopFor(names, others.length - names.length) : ''].filter(Boolean).map(esc).join(' · ')}</span>
       </span>
       <span class="srow-go">${esc(S.shopEbag)}</span>
     </a>
@@ -600,7 +602,13 @@ async function openSheet(id) {
   try {
     r = await getRecipe(id);
   } catch {
-    location.replace(router.href.home());
+    if (route.name !== 'recipe' || route.id !== id) return;
+    if (navigator.onLine === false) {
+      // not saved for offline yet: stay where she was and say why
+      if (cameInApp) history.back();
+      else location.replace(router.href.home());
+      toast(S.needsInternet);
+    } else location.replace(router.href.home());
     return;
   }
   if (route.name !== 'recipe' || route.id !== id) return;
@@ -978,6 +986,11 @@ async function onRoute(r) {
   }
   if (r.name === 'import') {
     handleImport(r.data);
+    return;
+  }
+  if (r.name === 'bad') {
+    location.replace(router.href.home());
+    toast(S.mineBadLink);
     return;
   }
   const behind = ['home', 'favs', 'find', 'order'].includes(lastScreen) ? lastScreen : 'home';

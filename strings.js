@@ -152,4 +152,5 @@ export const S = {
   mineSaved: 'Saved in My recipes',
   mineImported: 'Added to My recipes',
   mineBadLink: 'That recipe link didn’t open. Ask Ryan to send it again.',
+  needsInternet: 'This recipe needs the internet to open. Try again when you’re online.',
 };

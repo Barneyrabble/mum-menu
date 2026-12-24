@@ -22,6 +22,60 @@ const PANTRY = new Set([
 ]);
 const FRACTIONS = '½¼¾⅓⅔';
 
+// Measure words that stay in her text but never go into an eBag search.
+const MEASURE_WORDS = new Set([
+  'глава', 'глави', 'ч.ч.', 'чч', 'с.л.', 'сл', 'ч.л.', 'чл', 'кофичка', 'кофички', 'скилидка', 'скилидки',
+  'щипка', 'щипки', 'бр', 'бр.', 'пакет', 'пакета', 'пакетче', 'връзка', 'връзки', 'кг', 'г', 'гр', 'мл', 'л',
+  'консерва', 'буркан', 'шепа', 'парче', 'парчета', 'филия', 'филии',
+  'g', 'gr', 'kg', 'ml', 'l', 'tbsp', 'tbs', 'tsp', 'pc', 'pcs', 'cup', 'cups', 'clove', 'cloves', 'pinch',
+  'bunch', 'bunches', 'tin', 'tins', 'can', 'cans', 'pack', 'packs', 'packet', 'packets', 'jar', 'jars',
+  'slice', 'slices', 'handful', 'head', 'heads', 'pot', 'pots', 'large', 'small', 'medium', 'of',
+]);
+// "to taste" lines and pinches are pantry, like the library's salt and spices.
+const TASTE_RE = /(?:на вкус|to taste|щипк|\bpinch)/i;
+
+// Common English food words → Bulgarian, because eBag's catalogue is Bulgarian.
+const BG = {
+  egg: 'яйца', cheese: 'сирене', 'white cheese': 'сирене', feta: 'сирене', 'yellow cheese': 'кашкавал',
+  cheddar: 'чедър', mozzarella: 'моцарела', parmesan: 'пармезан', onion: 'лук', 'red onion': 'червен лук',
+  'spring onion': 'пресен лук', garlic: 'чесън', potato: 'картофи', 'sweet potato': 'сладки картофи',
+  mince: 'кайма', 'minced meat': 'кайма', 'minced beef': 'кайма', 'minced pork': 'кайма', chicken: 'пилешко',
+  'chicken breast': 'пилешки гърди', 'chicken thigh': 'пилешки бутчета', pork: 'свинско', beef: 'телешко',
+  lamb: 'агнешко', fish: 'риба', salmon: 'сьомга', prawn: 'скариди', shrimp: 'скариди', milk: 'прясно мляко',
+  yoghurt: 'кисело мляко', yogurt: 'кисело мляко', cream: 'сметана', 'sour cream': 'заквасена сметана',
+  butter: 'масло', flour: 'брашно', rice: 'ориз', pasta: 'паста', spaghetti: 'спагети', tomato: 'домати',
+  'tomato paste': 'доматено пюре', 'tomato purée': 'доматено пюре', pepper: 'чушки', 'bell pepper': 'чушки',
+  carrot: 'моркови', cabbage: 'зеле', leek: 'праз', mushroom: 'гъби', spinach: 'спанак', courgette: 'тиквички',
+  zucchini: 'тиквички', aubergine: 'патладжан', eggplant: 'патладжан', cucumber: 'краставици', lemon: 'лимон',
+  parsley: 'магданоз', dill: 'копър', bread: 'хляб', lentil: 'леща', chickpea: 'нахут', bean: 'боб',
+  'white bean': 'бял боб', sugar: 'захар', honey: 'мед', celery: 'целина', apple: 'ябълки', olive: 'маслини',
+};
+const singular = (w) => (w.endsWith('ies') ? w.slice(0, -3) + 'y' : /(?:o|ch|sh|x)es$/.test(w) ? w.slice(0, -2) : w.replace(/s$/, ''));
+const bgFor = (phrase) => BG[phrase] || BG[phrase.split(' ').map(singular).join(' ')];
+
+/** Her ingredient text → a short eBag search: no measure words, English → Bulgarian when we know it. */
+export function searchFor(name) {
+  const words = String(name)
+    .toLowerCase()
+    .replace(/\(.*?\)/g, ' ')
+    .replace(/(?:на вкус|to taste)/g, ' ')
+    .split(/[\s,]+/)
+    .filter(Boolean);
+  while (words.length > 1 && MEASURE_WORDS.has(words[0])) words.shift();
+  const core = words.join(' ').trim() || String(name).trim();
+  const ws = core.split(' ');
+  return bgFor(core) || (ws.length > 1 && (bgFor(ws.slice(-2).join(' ')) || bgFor(ws[ws.length - 1]))) || core;
+}
+
+const isPantry = (text) => TASTE_RE.test(text) || PANTRY.has(searchForPantry(text));
+const searchForPantry = (text) =>
+  String(text)
+    .toLowerCase()
+    .split(/\s+/)
+    .filter((w) => !MEASURE_WORDS.has(w) && !/^[\d.,/½¼¾⅓⅔]+$/.test(w))
+    .join(' ')
+    .trim();
+
 /** Split a textarea into clean lines: no blanks, no bullets or "1." numbering. */
 export function lines(text) {
   return String(text ?? '')
@@ -34,7 +88,7 @@ const QTY_RE = new RegExp(`^(\\d+\\s+\\d+\\/\\d+|\\d+\\s*\\/\\s*\\d+|\\d*\\s*[${
 
 /** "500 g minced pork" → { name: "minced pork", qty: 500, unit: "g" }. Unsure → the whole line is the name. */
 export function parseIngredient(line) {
-  const whole = { name: line, qty: null, unit: 'pc', pantry: PANTRY.has(line.toLowerCase()), ebag_query: line };
+  const whole = { name: line, qty: null, unit: 'pc', pantry: isPantry(line), ebag_query: searchFor(line) };
   const m = line.match(QTY_RE);
   if (!m) return whole;
   let rest = line.slice(m[0].length);
@@ -49,7 +103,7 @@ export function parseIngredient(line) {
   const name = rest.replace(/^of\s+/i, '').trim();
   if (name.length < 2) return whole;
   if (typeof qty === 'number' && !(qty > 0)) qty = null;
-  return { name, qty, unit, pantry: PANTRY.has(name.toLowerCase()), ebag_query: name };
+  return { name, qty, unit, pantry: isPantry(line), ebag_query: searchFor(name) };
 }
 
 /** Line shown back in the form when editing. */

@@ -395,7 +395,7 @@ body.sheet-open { overflow: hidden; }
   font-variant-numeric: tabular-nums;
 }
 .credit { margin: 32px 0 0; font-size: .875rem; line-height: 1.125rem; color: var(--ink-2); }
-.credit a { text-decoration: underline; text-underline-offset: 2px; }
+.credit a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- Shopping list (#/order) ---------- */
 .shop, .topbar .wrap.narrow { max-width: 880px; }
