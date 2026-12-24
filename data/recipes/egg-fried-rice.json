@@ -10,10 +10,10 @@
     "vegetarian"
   ],
   "image": {
-    "src": "images/placeholder.svg",
-    "credit": null,
-    "license": null,
-    "source_url": null
+    "src": "images/egg-fried-rice.jpg",
+    "credit": "takedahrs / Pixabay",
+    "license": "Pixabay Content License",
+    "source_url": "https://pixabay.com/photos/fried-rice-chinese-cuisine-food-1762493/"
   },
   "ingredients": [
     {
