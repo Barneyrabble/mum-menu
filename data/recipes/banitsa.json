@@ -1,0 +1,132 @@
+{
+  "id": "banitsa",
+  "title": "Banitsa, crisp golden cheese filo pie",
+  "subtitle": "Layers of flaky filo with salty sirene and a creamy egg-yoghurt filling",
+  "time_min": 60,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Filo pastry sheets",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кори за баница",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sirene (white brined cheese)",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bicarbonate of soda",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 190 °C. Melt the butter into the oil and brush a roughly 22 cm round or square tin.",
+      "uses": [
+        5,
+        4
+      ]
+    },
+    {
+      "text": "Crumble the sirene into a bowl, add the eggs, yoghurt and bicarbonate and mix to a thick, lumpy filling. Skip extra salt, as the cheese is salty.",
+      "uses": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "text": "Lay a filo sheet in the tin, scatter a few spoonfuls of filling, then loosely scrunch or fold the next sheet over it. Keep layering, brushing with the oil mixture every couple of sheets.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Finish with a layer of filo, brush with the last of the oil and sprinkle with a few drops of water so the top crisps.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Bake for 30–35 minutes until deep golden and crisp, and the middle is set when you press it.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Cool in the tin for 10 minutes, then cut into squares. Best warm with a glass of ayran or yoghurt.",
+      "uses": [
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 26,
+    "carbs_g": 52,
+    "fat_g": 45,
+    "fiber_g": 2
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (banitsa sas sirene)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

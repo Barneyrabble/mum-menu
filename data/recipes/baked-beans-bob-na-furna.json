@@ -1,0 +1,162 @@
+{
+  "id": "baked-beans-bob-na-furna",
+  "title": "Smilyan beans baked with smoky paprika and mint",
+  "subtitle": "Creamy white beans baked slowly with onions, peppers and tomatoes",
+  "time_min": 150,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Dried white beans (soaked overnight)",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "боб зрял",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried mint",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried savory",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "The night before, cover the beans with plenty of cold water and soak for 8–12 hours. Drain and rinse.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Cover the beans with fresh water in a pot, add the bay leaf and simmer for 45 minutes until nearly tender. Do not salt yet. Drain, keeping a mug of the cooking water.",
+      "uses": [
+        0,
+        7
+      ]
+    },
+    {
+      "text": "Heat the oven to 180 °C. Soften the sliced onions in the oil for 8 minutes, then add the diced pepper, paprika and savory for 2 minutes.",
+      "uses": [
+        1,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "text": "Mix the onion mixture with the beans and chopped tomatoes in a deep clay pot or baking dish. Add 250 ml of the bean water and season with salt and pepper.",
+      "uses": [
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Bake uncovered for 50–60 minutes until the beans are creamy inside and the top is browned and a little crusty. Top up with hot water if it dries out too soon.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir in the mint, rest for 5 minutes and serve warm with bread and a chopped onion salad.",
+      "uses": [
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 470,
+    "protein_g": 21,
+    "carbs_g": 66,
+    "fat_g": 12,
+    "fiber_g": 18
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (bob na furna, Smilyan style)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

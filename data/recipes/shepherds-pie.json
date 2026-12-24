@@ -1,0 +1,205 @@
+{
+  "id": "shepherds-pie",
+  "title": "Shepherd's pie with crisp cheesy mash top",
+  "subtitle": "Rich lamb and vegetable gravy under buttery mash with a golden crust",
+  "time_min": 80,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Minced lamb",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "агнешка кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Worcestershire sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "worcester сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lamb or beef stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 50,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Grated cheddar or kashkaval",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel and quarter the potatoes. Boil in salted water for 15–18 minutes until very tender.",
+      "uses": [
+        1,
+        14
+      ]
+    },
+    {
+      "text": "Meanwhile, fry the chopped onion and diced carrot in the oil for 6 minutes. Add the lamb and brown it hard, breaking it up, for 6–8 minutes.",
+      "uses": [
+        2,
+        3,
+        0,
+        13
+      ]
+    },
+    {
+      "text": "Stir in the flour, tomato paste, thyme and Worcestershire sauce, then add 250 ml hot water with the crumbled stock cube. Simmer for 15 minutes until thick, adding the peas for the last 3.",
+      "uses": [
+        9,
+        5,
+        6,
+        7,
+        8,
+        4
+      ]
+    },
+    {
+      "text": "Heat the oven to 200 °C. Drain the potatoes, mash them with the butter, milk, salt and pepper until smooth.",
+      "uses": [
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Tip the filling into a baking dish, spoon the mash over and rough it up with a fork so it crisps. Scatter with the cheese.",
+      "uses": [
+        12
+      ]
+    },
+    {
+      "text": "Bake for 20–25 minutes until bubbling at the edges and golden on top. Rest for 5 minutes.",
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 40,
+    "carbs_g": 62,
+    "fat_g": 38,
+    "fiber_g": 8
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (shepherd's pie with lamb)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

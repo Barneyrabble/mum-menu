@@ -1,0 +1,155 @@
+{
+  "id": "spinach-with-rice",
+  "title": "Spanak s oriz with lemon and cold yoghurt",
+  "subtitle": "Silky spinach and rice stewed with paprika, brightened with fresh lemon",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Fresh spinach",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Wash the spinach well and chop it roughly, stems and all. If you use frozen, defrost it first.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Cook the chopped onion in the oil for 6 minutes until soft and golden at the edges. Stir in the paprika for 20 seconds.",
+      "uses": [
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "text": "Add the rinsed rice and the grated tomato and stir for 1 minute.",
+      "uses": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Add the spinach in handfuls, letting each wilt, then pour in 250 ml hot water and season with salt and pepper.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Cover and simmer gently for 15–18 minutes until the rice is tender and the liquid has been absorbed.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Squeeze over the lemon juice and serve warm with yoghurt on the side.",
+      "uses": [
+        6,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 430,
+    "protein_g": 16,
+    "carbs_g": 56,
+    "fat_g": 16,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (spanak s oriz)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

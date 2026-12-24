@@ -1,0 +1,179 @@
+{
+  "id": "bulgarian-lentil-soup",
+  "title": "Leshta chorba with sizzling paprika-mint butter",
+  "subtitle": "Hearty brown lentil soup with a splash of vinegar and a fragrant red butter finish",
+  "time_min": 50,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Brown lentils",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried mint",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the lentils well and pick out any stones.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Soften the chopped onion, diced carrot and garlic in the oil for 6 minutes without browning.",
+      "uses": [
+        1,
+        2,
+        4,
+        9
+      ]
+    },
+    {
+      "text": "Add the lentils, grated tomato, bay leaf and 800 ml water. Bring to the boil, then simmer gently for 30 minutes until the lentils are soft and starting to break down.",
+      "uses": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "text": "Season with salt and pepper and stir in the vinegar. Add a little hot water if the soup is thicker than you like.",
+      "uses": [
+        11,
+        10
+      ]
+    },
+    {
+      "text": "Melt the butter until foaming, take it off the heat and stir in the paprika and mint for 10 seconds. Do not let the paprika burn.",
+      "uses": [
+        8,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Ladle the soup into bowls and spoon the red butter over the top.",
+      "uses": [
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 420,
+    "protein_g": 22,
+    "carbs_g": 58,
+    "fat_g": 12,
+    "fiber_g": 15
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (leshta chorba)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

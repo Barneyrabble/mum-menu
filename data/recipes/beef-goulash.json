@@ -1,0 +1,196 @@
+{
+  "id": "beef-goulash",
+  "title": "Hungarian beef goulash with smoked paprika",
+  "subtitle": "Fall-apart beef, sweet onions and potatoes in a deep red paprika stew",
+  "time_min": 150,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef shin or chuck, diced",
+      "qty": 450,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "телешко за яхния",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Caraway seeds",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soured cream",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Pat the beef dry and season. Brown it in the oil in a heavy pot in two batches until well coloured, then lift out.",
+      "uses": [
+        0,
+        11,
+        13
+      ]
+    },
+    {
+      "text": "Cook the sliced onions in the same pot for 10 minutes until soft and golden. Add the garlic, caraway and tomato paste for 1 minute.",
+      "uses": [
+        1,
+        4,
+        8,
+        5
+      ]
+    },
+    {
+      "text": "Off the heat, stir in both paprikas so they do not scorch, then return to the heat at once with the beef, the bay leaf, the stock cube and 500 ml hot water.",
+      "uses": [
+        6,
+        7,
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Cover and simmer very gently for 1 hour 15 minutes, stirring now and then.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Add the diced pepper and potatoes and cook for 25 minutes more until the beef is meltingly tender and the potatoes are soft. Loosen with water if needed.",
+      "uses": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Taste and adjust the seasoning. Serve each bowl with a spoonful of soured cream.",
+      "uses": [
+        12
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 600,
+    "protein_g": 44,
+    "carbs_g": 40,
+    "fat_g": 28,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (Hungarian gulyas)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
