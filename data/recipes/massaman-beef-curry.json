@@ -1,0 +1,183 @@
+{
+  "id": "massaman-beef-curry",
+  "title": "Massaman beef curry with melting beef and peanuts",
+  "subtitle": "Rich, mellow coconut curry of slow-cooked beef and potatoes with a nutty sweetness",
+  "time_min": 110,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef braising steak or shin",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "говеждо за яхния",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Massaman curry paste",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "масаман къри паста",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Roasted peanuts",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печени фъстъци",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown sugar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the beef into 3 cm chunks and season. Brown in the oil in a heavy pot over a high heat in two batches, 5 minutes each, then lift out.",
+      "uses": [
+        0,
+        11,
+        10
+      ]
+    },
+    {
+      "text": "Fry the curry paste in the same pot for 1 minute. No massaman paste? Use red curry paste plus 1/2 tsp each cinnamon and ground cardamom.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Pour in the coconut milk and 200 ml water, scraping up the browned bits. Return the beef, cover and simmer very gently for 1 hour 15 minutes, until nearly tender.",
+      "uses": [
+        2,
+        0
+      ]
+    },
+    {
+      "text": "Add the quartered onion and potatoes in big chunks. Simmer uncovered for 25 minutes until the potatoes are soft and the beef collapses when pressed.",
+      "uses": [
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, and rest.",
+      "uses": [
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Stir in the soy sauce, brown sugar, roughly chopped peanuts and a squeeze of lime. Taste, adding more lime or sugar to balance, then serve over the rice.",
+      "uses": [
+        8,
+        9,
+        5,
+        7,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 900,
+    "protein_g": 42,
+    "carbs_g": 84,
+    "fat_g": 44,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic massaman beef curry, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,196 @@
+{
+  "id": "fish-tacos",
+  "title": "Fish tacos with zingy lime slaw",
+  "subtitle": "Crisp spiced fish in warm tortillas with a crunchy, tangy cabbage slaw",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "White fish fillets (hake or cod)",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "хек филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small flour tortillas",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White cabbage",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бяло зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Natural yoghurt",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Finely shred the cabbage and red onion. Toss with the juice of 1 lime, most of the chopped coriander and a good pinch of salt for the slaw.",
+      "uses": [
+        2,
+        6,
+        3,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Stir the yoghurt with a squeeze of lime juice, a pinch of salt and a little chopped coriander to make a cooling sauce.",
+      "uses": [
+        4,
+        3,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Mix the flour, cumin, paprika, garlic powder, salt and pepper on a plate. Cut the fish into finger-size strips and press into the spice mix.",
+      "uses": [
+        7,
+        8,
+        9,
+        10,
+        12,
+        0
+      ]
+    },
+    {
+      "text": "Heat the oil in a frying pan over a medium-high heat. Fry the fish for 2 to 3 minutes a side until golden and opaque, flaking easily.",
+      "uses": [
+        11,
+        0
+      ]
+    },
+    {
+      "text": "Warm the tortillas in a dry pan for 20 seconds a side.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Pile the fish into the tortillas with the slaw and a drizzle of lime yoghurt. Serve with lime wedges.",
+      "uses": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 36,
+    "carbs_g": 70,
+    "fat_g": 24,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic fish tacos, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

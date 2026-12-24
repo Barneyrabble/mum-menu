@@ -1,0 +1,201 @@
+{
+  "id": "chicken-chorizo-paella",
+  "title": "Chicken and chorizo paella with a crispy rice crust",
+  "subtitle": "Smoky, saffron-free paella in one pan, finished with a golden crackly base",
+  "time_min": 45,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chorizo",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чоризо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Round-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз кръглозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato passata",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Dissolve the stock cube in 450 ml hot water and keep it warm. Cut the chicken into chunks and the chorizo into slices.",
+      "uses": [
+        12,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Heat the oil in a wide, shallow pan over a medium-high heat. Brown the chicken for 5 minutes, add the chorizo for 2 minutes until it stains the oil red, then lift both out.",
+      "uses": [
+        13,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Fry the chopped onion and pepper in the same pan for 7 minutes. Add the garlic, paprika and turmeric for 1 minute, then the passata, cooking for 2 minutes.",
+      "uses": [
+        2,
+        3,
+        4,
+        10,
+        11,
+        6
+      ]
+    },
+    {
+      "text": "Stir in the rice to coat it, then pour in the hot stock. Return the chicken and chorizo, season, and spread level. No chorizo? Use any smoked paprika sausage.",
+      "uses": [
+        5,
+        0,
+        1,
+        14
+      ]
+    },
+    {
+      "text": "Simmer without stirring for 15 minutes, until the rice has absorbed the liquid and the chicken has no pink inside. Scatter the peas over for the last 3 minutes.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Turn the heat up for 1 to 2 minutes until you hear a gentle crackle, which makes the crispy base. Rest for 5 minutes, then scatter over the parsley and serve with lemon wedges.",
+      "uses": [
+        9,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 810,
+    "protein_g": 44,
+    "carbs_g": 78,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken and chorizo paella, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,205 @@
+{
+  "id": "chicken-shish-garlic-sauce",
+  "title": "Chicken shish with fierce garlic sauce and buttery rice",
+  "subtitle": "Lemony charred chicken skewers, punchy garlic sauce and vermicelli rice",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Natural yoghurt",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 5,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mayonnaise",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "майонеза",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vermicelli (фиде)",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фиде",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the yoghurt, 2 crushed garlic cloves, the juice of half the lemon, the tomato purée, paprika, cumin, cinnamon, 1 tbsp oil and some salt. Add the chicken cut into big chunks and leave for 20 minutes, soaking 4 wooden skewers.",
+      "uses": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        10,
+        11,
+        13,
+        14,
+        0
+      ]
+    },
+    {
+      "text": "Melt the butter in a pan and toast the broken vermicelli over a medium heat for 2 minutes until deep golden. Add the rice and stir for 1 minute, then 300 ml salted water. Cover and cook over a low heat for 12 minutes, then rest.",
+      "uses": [
+        12,
+        7,
+        6,
+        14
+      ]
+    },
+    {
+      "text": "For the garlic sauce, crush the remaining 3 garlic cloves with a pinch of salt into a paste. Stir into the mayonnaise with 2 tsp lemon juice and a splash of cold water. Quick, sharp and creamy; chill until needed.",
+      "uses": [
+        2,
+        4,
+        3,
+        14
+      ]
+    },
+    {
+      "text": "Thread the chicken onto the skewers. Grill or griddle over a high heat for 10 to 12 minutes, turning, until charred and cooked through with no pink inside.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Slice the tomatoes, season with salt and drizzle with the last tbsp of oil and a squeeze of lemon.",
+      "uses": [
+        8,
+        13,
+        3,
+        14
+      ]
+    },
+    {
+      "text": "Fluff the rice and serve with the skewers, tomatoes and plenty of garlic sauce.",
+      "uses": [
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 860,
+    "protein_g": 46,
+    "carbs_g": 72,
+    "fat_g": 44,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken shish, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

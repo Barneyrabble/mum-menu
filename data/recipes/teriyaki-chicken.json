@@ -1,0 +1,186 @@
+{
+  "id": "teriyaki-chicken",
+  "title": "Teriyaki chicken with a sticky homemade glaze",
+  "subtitle": "Juicy thighs lacquered in a four-ingredient glaze, with rice and broccoli",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cornflour",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "нишесте",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Short-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз кръглозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Broccoli",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "броколи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Leave it covered.",
+      "uses": [
+        6,
+        12
+      ]
+    },
+    {
+      "text": "Stir the soy sauce, honey, vinegar, crushed garlic and grated ginger together in a bowl. Mix the cornflour with 1 tbsp cold water in a cup.",
+      "uses": [
+        1,
+        2,
+        10,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in a frying pan over a medium-high heat. Fry the chicken for 5 minutes until deep golden, then turn and cook 4 minutes more.",
+      "uses": [
+        11,
+        0
+      ]
+    },
+    {
+      "text": "Meanwhile, steam or boil the broccoli florets in salted water for 3 minutes until bright green and just tender, then drain.",
+      "uses": [
+        7,
+        12
+      ]
+    },
+    {
+      "text": "Pour the sauce into the pan and bubble for 2 minutes. Stir in the cornflour paste and cook for 30 seconds until glossy and thick enough to coat, and the chicken has no pink inside.",
+      "uses": [
+        5,
+        0
+      ]
+    },
+    {
+      "text": "Slice the chicken and serve on the rice with the broccoli and spoonfuls of glaze, topped with sliced spring onions and sesame seeds.",
+      "uses": [
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 46,
+    "carbs_g": 80,
+    "fat_g": 20,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic teriyaki chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

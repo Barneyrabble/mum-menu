@@ -1,0 +1,194 @@
+{
+  "id": "pad-thai",
+  "title": "Pad thai with crunchy peanuts and lime",
+  "subtitle": "Sticky, sweet-sour noodles with egg and chicken, done in a single hot pan",
+  "time_min": 25,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Flat rice noodles",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "оризови нудли",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken breast fillet",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Roasted peanuts",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печени фъстъци",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato ketchup",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кетчуп",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cover the noodles with hot (not boiling) water for 8 to 10 minutes until bendy but still firm, then drain. No rice noodles? Use thin spaghetti, cooked 1 minute short of done and rinsed.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Stir the soy sauce, ketchup, sugar, chilli flakes and the juice of half the lime together. The ketchup gives the tamarind-style sourness.",
+      "uses": [
+        8,
+        9,
+        10,
+        11,
+        7
+      ]
+    },
+    {
+      "text": "Heat 2 tbsp oil in a large pan or wok over a high heat. Fry the thinly sliced chicken for 4 to 5 minutes until golden and cooked through, with no pink. Add the chopped garlic for 30 seconds.",
+      "uses": [
+        12,
+        1,
+        6,
+        13
+      ]
+    },
+    {
+      "text": "Push everything aside, add the last tbsp of oil and scramble the eggs for about 30 seconds until just set.",
+      "uses": [
+        12,
+        2
+      ]
+    },
+    {
+      "text": "Tip in the noodles, the sauce, the grated carrot and the sliced spring onions (keep a few green tops back). Toss over a high heat for 2 minutes until the noodles have soaked up the sauce.",
+      "uses": [
+        0,
+        4,
+        3
+      ]
+    },
+    {
+      "text": "Crush the peanuts roughly. Pile the noodles on plates with the peanuts, the reserved spring onion and lime wedges to squeeze over.",
+      "uses": [
+        5,
+        3,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 42,
+    "carbs_g": 90,
+    "fat_g": 25,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic pad thai, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

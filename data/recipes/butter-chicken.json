@@ -1,0 +1,213 @@
+{
+  "id": "butter-chicken",
+  "title": "Butter chicken with silky, buttery tomato sauce",
+  "subtitle": "Tender chicken in a mellow, creamy, lightly sweet sauce, with basmati rice",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Natural yoghurt",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato passata",
+      "qty": 250,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Double cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli powder",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the chicken in a bowl with the yoghurt, half the garlic and ginger, 1 tsp garam masala, the cumin, paprika and a pinch of salt. Leave for 20 minutes.",
+      "uses": [
+        0,
+        1,
+        5,
+        6,
+        9,
+        10,
+        11,
+        15
+      ]
+    },
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
+      "uses": [
+        7,
+        15
+      ]
+    },
+    {
+      "text": "Heat the oil and half the butter in a large pan over a high heat. Fry the chicken for 6 minutes, turning, until browned. It will finish cooking in the sauce.",
+      "uses": [
+        14,
+        8,
+        0
+      ]
+    },
+    {
+      "text": "Add the remaining garlic and ginger and the tomato purée for 1 minute, then the passata, chilli powder and 100 ml water. Simmer gently for 12 minutes.",
+      "uses": [
+        5,
+        6,
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "text": "Stir in the cream, honey, remaining garam masala and the rest of the butter. Simmer 3 minutes until glossy, with the chicken cooked through and no pink (75 °C).",
+      "uses": [
+        4,
+        13,
+        9,
+        8,
+        0
+      ]
+    },
+    {
+      "text": "For an extra smooth sauce, blitz it briefly with a stick blender, then taste for salt and serve over the rice.",
+      "uses": [
+        7,
+        15
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 46,
+    "carbs_g": 64,
+    "fat_g": 42,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic butter chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

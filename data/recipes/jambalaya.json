@@ -1,0 +1,218 @@
+{
+  "id": "jambalaya",
+  "title": "Jambalaya with smoky sausage and a Cajun kick",
+  "subtitle": "A one-pot Louisiana classic of chicken, sausage and rice that soaks up every spice",
+  "time_min": 45,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked sausage",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пушена наденица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "зелена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes, tinned",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cayenne pepper or chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into bite-size pieces and season with half the paprika and some salt. Slice the sausage into coins.",
+      "uses": [
+        0,
+        9,
+        1,
+        16
+      ]
+    },
+    {
+      "text": "Heat the oil in a heavy pan over a medium-high heat. Brown the chicken for 4 minutes and the sausage for 3 minutes, then lift out, leaving the fat behind.",
+      "uses": [
+        15,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Cook the diced onion, celery and green pepper (the Cajun holy trinity) in the pan for 8 minutes until soft. Add the garlic, remaining paprika, cayenne, oregano and thyme for 1 minute.",
+      "uses": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Add the tomatoes, bay leaf and the stock cube dissolved in 350 ml hot water. Stir in the rice and the meat and bring to a simmer.",
+      "uses": [
+        6,
+        13,
+        14,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Cover and cook over a low heat for 18 minutes without lifting the lid, until the rice is tender and the chicken has no pink inside.",
+      "uses": []
+    },
+    {
+      "text": "Rest for 5 minutes, remove the bay leaf, fluff gently and top with the sliced spring onions. Taste for salt.",
+      "uses": [
+        13,
+        8,
+        16
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 40,
+    "carbs_g": 82,
+    "fat_g": 32,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic jambalaya, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

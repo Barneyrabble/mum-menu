@@ -1,0 +1,180 @@
+{
+  "id": "thai-green-curry-chicken",
+  "title": "Thai green curry with a fresh basil and lime finish",
+  "subtitle": "Fragrant, coconutty and ready in 30 minutes, with plain steamed rice",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thai green curry paste",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "зелена къри паста",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквичка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен фасул",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes. Rest it off the heat.",
+      "uses": [
+        5,
+        11
+      ]
+    },
+    {
+      "text": "Heat the oil in a wok or wide pan over a medium-high heat. Fry the curry paste for 1 minute until it smells amazing. No paste? Blitz 2 green chillies, 2 garlic cloves, a thumb of ginger, a handful of coriander stalks, lime zest and 1 tsp each ground cumin and coriander.",
+      "uses": [
+        10,
+        1
+      ]
+    },
+    {
+      "text": "Add the sliced chicken and stir for 2 minutes to coat it in the paste.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Pour in the coconut milk, stir, and simmer for 5 minutes. Add the courgette in half-moons and the trimmed, halved green beans.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Simmer 6 to 8 more minutes until the chicken is cooked through with no pink (75 °C) and the vegetables are just tender.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Season with the soy sauce (it stands in for fish sauce), sugar and lime juice. Taste and adjust until it is salty, sweet and sour in balance.",
+      "uses": [
+        8,
+        9,
+        7,
+        11
+      ]
+    },
+    {
+      "text": "Tear in most of the basil and serve over the rice with the rest on top.",
+      "uses": [
+        6,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 42,
+    "carbs_g": 62,
+    "fat_g": 34,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic thai green curry, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

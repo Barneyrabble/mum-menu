@@ -1,0 +1,199 @@
+{
+  "id": "quick-chicken-pho",
+  "title": "Quick chicken pho with a ginger and star anise broth",
+  "subtitle": "A fragrant, restorative noodle soup you can pull together in 30 minutes",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rice noodles",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "оризови нудли",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лют червен пипер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Star anise",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cinnamon stick",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the onion and char it, cut side down, in a dry pan over a high heat for 4 minutes until blackened in places. This gives the broth its deep flavour.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Put the onion, sliced ginger, star anise, cinnamon, stock cubes and 800 ml water in a pan. Bring to the boil, add the whole chicken breasts and simmer gently for 15 minutes with a lid ajar.",
+      "uses": [
+        2,
+        3,
+        9,
+        10,
+        11,
+        0
+      ]
+    },
+    {
+      "text": "Soak or boil the noodles as the packet says, drain and divide between two deep bowls. No rice noodles? Use thin vermicelli (фиде) cooked in the broth for 3 minutes.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Lift out the chicken, check it is white right through with no pink, and shred it with two forks.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Strain the broth, then season with the soy sauce, sugar, a squeeze of lime and salt to taste.",
+      "uses": [
+        8,
+        12,
+        6,
+        13
+      ]
+    },
+    {
+      "text": "Top the noodles with the chicken, pour over the hot broth, then scatter over sliced spring onion, coriander and chilli. Serve with lime wedges.",
+      "uses": [
+        4,
+        5,
+        7,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 430,
+    "protein_g": 42,
+    "carbs_g": 52,
+    "fat_g": 5,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic quick chicken pho, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

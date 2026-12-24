@@ -1,0 +1,210 @@
+{
+  "id": "lahmacun-flatbread",
+  "title": "Crispy lahmacun-style flatbreads with lemony herb salad",
+  "subtitle": "Paper-thin Turkish flatbreads topped with spiced mince, baked until crisp at the edges",
+  "time_min": 60,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Plain flour",
+      "qty": 250,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Instant dry yeast",
+      "qty": 7,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "суха мая",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef mince",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato purée",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the flour, yeast and 1 tsp salt. Add 150 ml warm water and 1 tbsp olive oil, and knead for 5 minutes until smooth. Cover and leave somewhere warm for 30 minutes.",
+      "uses": [
+        0,
+        1,
+        15,
+        14
+      ]
+    },
+    {
+      "text": "Heat the oven to 240 °C (or as hot as it goes) with a baking tray inside to heat up.",
+      "uses": []
+    },
+    {
+      "text": "Finely chop (or pulse in a processor) the tomato, red pepper, onion, garlic and half the parsley. Drain off excess liquid, then mix with the mince, tomato purée, paprika, cumin, chilli flakes and salt.",
+      "uses": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        2,
+        7,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "text": "Divide the dough into 4 and roll each into a very thin oval, about 3 mm. Spread a thin, even layer of the topping edge to edge.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Slide onto the hot tray, 2 at a time, and bake for 6 to 8 minutes until the edges are crisp and the mince is cooked through with no pink.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Toss the remaining parsley with the thinly sliced red onion, 1 tbsp oil, lemon juice and salt. Pile onto the hot flatbreads, squeeze over lemon and roll up to eat.",
+      "uses": [
+        8,
+        10,
+        14,
+        9,
+        15
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 780,
+    "protein_g": 34,
+    "carbs_g": 98,
+    "fat_g": 27,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic crispy lahmacun-style flatbreads, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

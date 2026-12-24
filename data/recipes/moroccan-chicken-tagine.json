@@ -1,0 +1,240 @@
+{
+  "id": "moroccan-chicken-tagine",
+  "title": "Moroccan chicken tagine with sticky apricots and almonds",
+  "subtitle": "A fragrant, slow-simmered pot with warm spices, sweet fruit and couscous",
+  "time_min": 55,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thighs, bone-in",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried apricots",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сушени кайсии",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chickpeas, tinned",
+      "qty": 240,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tomatoes, tinned",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Couscous",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кускус",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flaked almonds",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бадеми",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground ginger",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Season the chicken and brown it in the oil in a wide casserole over a medium-high heat for 4 minutes a side. Lift it out.",
+      "uses": [
+        0,
+        16,
+        17
+      ]
+    },
+    {
+      "text": "Fry the sliced onion in the same pot for 6 minutes until soft, then add the garlic and all the spices for 1 minute.",
+      "uses": [
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "text": "Add the tomatoes, the stock cube in 250 ml hot water, honey and the halved apricots. Return the chicken, cover and simmer over a low heat for 30 minutes.",
+      "uses": [
+        5,
+        15,
+        9,
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Stir in the drained chickpeas and simmer, uncovered, for 10 minutes until the sauce is glossy and the chicken is tender, with clear juices and no pink at the bone.",
+      "uses": [
+        4,
+        0
+      ]
+    },
+    {
+      "text": "Toast the almonds in a dry pan for 2 minutes until golden. Tip them out.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Pour 150 ml boiling salted water over the couscous, cover for 5 minutes, then fluff with a fork.",
+      "uses": [
+        6,
+        17
+      ]
+    },
+    {
+      "text": "Serve the tagine over the couscous, scattered with almonds and chopped coriander.",
+      "uses": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 850,
+    "protein_g": 50,
+    "carbs_g": 90,
+    "fat_g": 30,
+    "fiber_g": 12
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic moroccan chicken tagine, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

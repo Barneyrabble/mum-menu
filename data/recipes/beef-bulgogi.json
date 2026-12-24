@@ -1,0 +1,178 @@
+{
+  "id": "beef-bulgogi",
+  "title": "Beef bulgogi with a sticky-sweet pear marinade",
+  "subtitle": "Thin-sliced beef, quickly seared in a garlicky soy glaze, piled on rice",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef sirloin or rump steak",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "говеждо бонфиле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pear",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "круша",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Toasted sesame oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусамово масло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Short-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз кръглозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Freeze the steak for 20 minutes so it is easy to slice, then cut it as thinly as you can against the grain.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Grate the pear and mix with the soy sauce, sugar, crushed garlic, sesame oil (or 1 tbsp sunflower oil plus extra sesame seeds) and a grind of pepper. Toss in the beef and marinate for 20 minutes. Apple works if you have no pear.",
+      "uses": [
+        1,
+        2,
+        9,
+        3,
+        4,
+        11,
+        0
+      ]
+    },
+    {
+      "text": "Meanwhile, cook the rice in 300 ml water with a pinch of salt and a lid on, over a low heat, for 12 minutes, then rest.",
+      "uses": [
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Slice the spring onions and cut the cucumber into batons.",
+      "uses": [
+        5,
+        7
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pan until smoking. Fry the beef in two batches for 2 minutes each, until caramelised at the edges and cooked through. Do not crowd the pan.",
+      "uses": [
+        10,
+        0
+      ]
+    },
+    {
+      "text": "Serve the beef over the rice, scattering over the spring onions and sesame seeds, with the cucumber alongside.",
+      "uses": [
+        6,
+        5,
+        8,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 44,
+    "carbs_g": 75,
+    "fat_g": 22,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic beef bulgogi, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

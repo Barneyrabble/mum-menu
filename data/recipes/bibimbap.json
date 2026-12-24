@@ -1,0 +1,197 @@
+{
+  "id": "bibimbap",
+  "title": "Bibimbap with a runny fried egg and gochujang kick",
+  "subtitle": "A colourful bowl of rice, seasoned vegetables and beef, mixed through a spicy sauce",
+  "time_min": 45,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef mince",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма говежда",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Short-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз кръглозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гъби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Gochujang",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "гочуджанг",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then leave covered.",
+      "uses": [
+        1,
+        13
+      ]
+    },
+    {
+      "text": "Mix 1 tbsp soy sauce, the sugar and half the crushed garlic. Fry the beef in 1 tbsp oil over a high heat for 5 minutes, breaking it up, then stir in this mix until sticky and cooked through with no pink.",
+      "uses": [
+        9,
+        11,
+        7,
+        12,
+        0
+      ]
+    },
+    {
+      "text": "Cut the carrot into matchsticks and fry in a little oil for 2 minutes, then season with salt and set aside. Repeat with the sliced mushrooms for 4 minutes.",
+      "uses": [
+        2,
+        4,
+        12,
+        13
+      ]
+    },
+    {
+      "text": "Wilt the spinach in a hot pan for 1 minute. Squeeze it dry and toss with the remaining garlic, soy sauce and half the sesame seeds. Slice the cucumber into thin batons.",
+      "uses": [
+        3,
+        7,
+        9,
+        10,
+        5
+      ]
+    },
+    {
+      "text": "Fry the eggs in the remaining oil over a medium-high heat for 2 to 3 minutes until the whites are crisp at the edges and the yolks still runny.",
+      "uses": [
+        6,
+        12
+      ]
+    },
+    {
+      "text": "Spoon the rice into two bowls and arrange the beef and vegetables on top in neat sections with an egg in the centre. Add the gochujang (swap: 1 tbsp ketchup, 1 tsp honey and 1 tsp chilli flakes) and the rest of the sesame, then mix it all together before eating.",
+      "uses": [
+        1,
+        8,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 700,
+    "protein_g": 33,
+    "carbs_g": 84,
+    "fat_g": 25,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic bibimbap, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

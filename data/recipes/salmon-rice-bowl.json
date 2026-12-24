@@ -1,0 +1,193 @@
+{
+  "id": "salmon-rice-bowl",
+  "title": "Japanese salmon and rice bowls with sticky soy-honey glaze",
+  "subtitle": "Glazed, flaky salmon over rice with creamy avocado and crunchy cucumber",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Salmon fillets",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "сьомга филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Short-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз кръглозърнест",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Avocado",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "авокадо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice, then cook in 300 ml water with a pinch of salt and a lid on, over a low heat, for 12 minutes. Stir through 2 tsp vinegar and 1 tsp honey while warm.",
+      "uses": [
+        1,
+        12,
+        10,
+        3
+      ]
+    },
+    {
+      "text": "Whisk the soy sauce, remaining honey and the grated ginger together for the glaze.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Heat the oil in a non-stick pan over a medium-high heat. Season the salmon and fry skin side down for 4 minutes until the skin is crisp.",
+      "uses": [
+        11,
+        0,
+        12
+      ]
+    },
+    {
+      "text": "Turn the salmon, pour in the glaze and cook 2 minutes more, spooning it over, until sticky and the fish is opaque and flakes easily.",
+      "uses": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Slice the cucumber and avocado, and grate the carrot. Slice the spring onions.",
+      "uses": [
+        6,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Spoon the rice into bowls, top with the salmon and vegetables, drizzle over the pan glaze and scatter over the sesame seeds.",
+      "uses": [
+        1,
+        0,
+        9,
+        6,
+        5,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 38,
+    "carbs_g": 82,
+    "fat_g": 37,
+    "fiber_g": 8
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic japanese salmon and rice bowls, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

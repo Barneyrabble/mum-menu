@@ -1,0 +1,231 @@
+{
+  "id": "chicken-shawarma-wraps",
+  "title": "Chicken shawarma wraps with pickled onions and tahini sauce",
+  "subtitle": "Seared, spiced chicken in warm wraps with sharp pink onions and a nutty lemon sauce",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Natural yoghurt",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tahini",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "тахан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Large wraps or flatbreads",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили големи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Little gem or lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "зелена салата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground allspice",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the red onion thinly and put in a bowl with the vinegar, sugar and a pinch of salt. Squeeze with your fingers and leave to pickle while you do everything else.",
+      "uses": [
+        5,
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "text": "Mix the yoghurt, 1 crushed garlic clove, half the lemon juice, the cumin, coriander, paprika, turmeric, allspice and salt. Add the chicken cut into thin strips and leave for 15 minutes.",
+      "uses": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17,
+        0
+      ]
+    },
+    {
+      "text": "Whisk the tahini with the remaining garlic, remaining lemon juice, salt and 3 to 4 tbsp cold water until pourable. No tahini? Use extra yoghurt with a squeeze of lemon.",
+      "uses": [
+        4,
+        2,
+        3,
+        17
+      ]
+    },
+    {
+      "text": "Heat the oil in a large frying pan until very hot. Cook the chicken in a single layer for 8 minutes, turning once, until deeply browned with crisp edges and no pink in the middle.",
+      "uses": [
+        16,
+        0
+      ]
+    },
+    {
+      "text": "Warm the wraps in a dry pan for 20 seconds a side. Slice the tomatoes and shred the lettuce.",
+      "uses": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Fill each wrap with chicken, tomato, lettuce and drained pickled onions, drizzle with tahini sauce, then fold and roll tightly.",
+      "uses": [
+        6,
+        0,
+        7,
+        8,
+        5,
+        4
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 46,
+    "carbs_g": 62,
+    "fat_g": 38,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken shawarma wraps, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

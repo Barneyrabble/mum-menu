@@ -1,0 +1,224 @@
+{
+  "id": "chicken-korma",
+  "title": "Chicken korma with toasted almond cream",
+  "subtitle": "A mild, silky, nutty curry that is gentle enough for everyone",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground almonds",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бадемово брашно",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Natural yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Double cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flaked almonds",
+      "qty": 15,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бадеми",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cardamom",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest off the heat.",
+      "uses": [
+        7,
+        17
+      ]
+    },
+    {
+      "text": "Toast the flaked almonds in a dry pan for 2 minutes until golden. Tip them out for serving.",
+      "uses": [
+        8
+      ]
+    },
+    {
+      "text": "Heat the oil and butter in a wide pan over a medium heat. Fry the finely chopped onion for 8 minutes until soft and pale gold. Add the garlic and ginger for 1 minute.",
+      "uses": [
+        16,
+        15,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Stir in the coriander, cumin, turmeric and cardamom for 30 seconds. Add the chicken in chunks and stir to coat for 2 minutes.",
+      "uses": [
+        9,
+        10,
+        11,
+        13,
+        0
+      ]
+    },
+    {
+      "text": "Add the ground almonds, yoghurt and 150 ml water. Simmer gently for 12 minutes, stirring, until the chicken is cooked through with no pink and the sauce is thick.",
+      "uses": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "text": "Stir in the cream, garam masala, sugar and salt to taste, and warm through. Serve over the rice, topped with the toasted almonds.",
+      "uses": [
+        3,
+        12,
+        14,
+        17,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 850,
+    "protein_g": 48,
+    "carbs_g": 66,
+    "fat_g": 44,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken korma, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

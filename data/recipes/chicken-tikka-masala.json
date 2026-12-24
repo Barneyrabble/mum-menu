@@ -1,0 +1,235 @@
+{
+  "id": "chicken-tikka-masala",
+  "title": "Chicken tikka masala with smoky, charred chicken",
+  "subtitle": "Yoghurt-marinated chicken in a creamy, gently spiced tomato sauce, over fluffy basmati",
+  "time_min": 50,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Greek yoghurt",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гръцко кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato passata",
+      "qty": 250,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Double cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "сметана за готвене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз басмати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garam masala",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the yoghurt with the lemon juice, half the garlic, half the ginger, the cumin, coriander, 1 tsp of the paprika, turmeric, 1 tsp garam masala and a good pinch of salt. Stir in the chicken cut into big chunks and leave for 20 minutes (longer is even better).",
+      "uses": [
+        1,
+        8,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0,
+        16
+      ]
+    },
+    {
+      "text": "Put the rice on in 300 ml salted water with a lid on, over a low heat for 12 minutes, then let it rest off the heat.",
+      "uses": [
+        7,
+        16
+      ]
+    },
+    {
+      "text": "Heat 1 tbsp oil in a large frying pan over a high heat. Fry the chicken in a single layer for 8 minutes, turning, until charred at the edges and no pink remains in the middle (75 °C). Lift it out onto a plate.",
+      "uses": [
+        14,
+        0
+      ]
+    },
+    {
+      "text": "In the same pan, melt the butter with the other tbsp of oil over a medium heat. Fry the finely chopped onion for 6 minutes until soft and golden, then add the rest of the garlic and ginger for 1 minute.",
+      "uses": [
+        15,
+        14,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Stir in the remaining paprika and garam masala, then pour in the passata. Simmer for 8 minutes until thickened and the oil begins to glisten at the edges.",
+      "uses": [
+        11,
+        13,
+        5
+      ]
+    },
+    {
+      "text": "Add the cream and the chicken with any juices. Simmer gently for 3 minutes and taste for salt. A pinch of sugar or a squeeze more lemon will balance it if needed.",
+      "uses": [
+        6,
+        0,
+        16
+      ]
+    },
+    {
+      "text": "Fluff the rice with a fork and serve with the curry spooned over.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 44,
+    "carbs_g": 62,
+    "fat_g": 36,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken tikka masala, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

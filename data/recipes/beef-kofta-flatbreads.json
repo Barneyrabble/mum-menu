@@ -1,0 +1,214 @@
+{
+  "id": "beef-kofta-flatbreads",
+  "title": "Beef kofta with garlic yoghurt and quick flatbreads",
+  "subtitle": "Herby, spiced grilled kofta in pillowy two-ingredient flatbreads with a cool garlic sauce",
+  "time_min": 40,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef mince",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма говежда",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick natural yoghurt",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гъсто кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 200,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baking powder",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "бакпулвер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Grate the onion and squeeze out the juice. Mix into the mince with half the parsley, finely chopped, 1 crushed garlic clove, the cumin, coriander, paprika, cinnamon and a good pinch of salt. Mould into 8 sausage shapes and chill while you make the dough.",
+      "uses": [
+        0,
+        1,
+        3,
+        2,
+        10,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "text": "Stir the flour, baking powder, a pinch of salt and 150 g of the yoghurt into a shaggy dough. Knead for 2 minutes until smooth, cover and rest for 15 minutes.",
+      "uses": [
+        5,
+        6,
+        15,
+        4
+      ]
+    },
+    {
+      "text": "Mix the remaining yoghurt with 2 crushed garlic cloves, a squeeze of lemon and salt for the garlic sauce. Dice the tomatoes and cucumber and dress with lemon, salt and the rest of the parsley.",
+      "uses": [
+        4,
+        2,
+        9,
+        15,
+        7,
+        8,
+        3
+      ]
+    },
+    {
+      "text": "Divide the dough into 4, roll each out thinly, and cook in a dry, very hot frying pan for 1 to 2 minutes a side until puffed and flecked with brown. Stack under a clean cloth.",
+      "uses": [
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in the same pan over a medium-high heat and fry the kofta for 8 to 10 minutes, turning, until browned and cooked through, with no pink in the middle.",
+      "uses": [
+        14,
+        0
+      ]
+    },
+    {
+      "text": "Spread each flatbread with garlic yoghurt, add the kofta and the tomato and cucumber salad, and roll up.",
+      "uses": [
+        4,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 830,
+    "protein_g": 46,
+    "carbs_g": 78,
+    "fat_g": 35,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic beef kofta, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

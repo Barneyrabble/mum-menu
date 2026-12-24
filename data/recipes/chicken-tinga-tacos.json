@@ -1,0 +1,194 @@
+{
+  "id": "chicken-tinga-tacos",
+  "title": "Chicken tinga tacos with smoky chipotle sauce",
+  "subtitle": "Shredded chicken in a smoky, tangy tomato sauce, piled into warm tortillas",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chipotle paste or chipotles in adobo",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "чипотле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato passata",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "пасирани домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small flour tortillas",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soured cream",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White cabbage",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бяло зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the chicken in a pan, cover with water, add a pinch of salt and simmer for 15 minutes until cooked through with no pink. Lift out and shred with two forks, keeping 100 ml of the cooking water.",
+      "uses": [
+        0,
+        13
+      ]
+    },
+    {
+      "text": "Heat the oil over a medium heat and fry the thinly sliced onion for 5 minutes until soft. Add the garlic, oregano and cumin for 1 minute.",
+      "uses": [
+        12,
+        3,
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Add the passata, chipotle and the reserved water. Chipotle is the star; with none, use 1 tsp smoked paprika and a pinch of chilli flakes. Simmer for 5 minutes.",
+      "uses": [
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Stir the shredded chicken into the sauce and simmer 8 minutes until it clings and is sticky. Taste for salt and a squeeze of lime.",
+      "uses": [
+        0,
+        7,
+        13
+      ]
+    },
+    {
+      "text": "Finely shred the cabbage and toss it with the juice of half the lime and a pinch of salt for a crunchy topping.",
+      "uses": [
+        8,
+        7,
+        13
+      ]
+    },
+    {
+      "text": "Warm the tortillas in a dry pan for 20 seconds a side. Fill with the chicken, then top with cabbage, soured cream and torn coriander.",
+      "uses": [
+        5,
+        6,
+        8,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 720,
+    "protein_g": 42,
+    "carbs_g": 58,
+    "fat_g": 32,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken tinga tacos, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

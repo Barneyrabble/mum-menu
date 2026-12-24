@@ -1,0 +1,196 @@
+{
+  "id": "sweet-and-sour-pork",
+  "title": "Sweet and sour pork with a crispy coating and pineapple",
+  "subtitle": "Crunchy golden pork in a glossy, tangy sauce, with peppers and rice",
+  "time_min": 40,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pork neck or fillet",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "свинско месо за пържоли",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cornflour",
+      "qty": 5,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "нишесте",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pineapple chunks, tinned",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ананас консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato ketchup",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "кетчуп",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
+      "uses": [
+        7,
+        13
+      ]
+    },
+    {
+      "text": "Mix the ketchup, vinegar, sugar, soy sauce and 4 tbsp of the pineapple juice for the sauce.",
+      "uses": [
+        8,
+        10,
+        11,
+        9,
+        3
+      ]
+    },
+    {
+      "text": "Cut the pork into 2 cm chunks and season. Toss with the beaten egg, then roll in 4 tbsp cornflour until well coated.",
+      "uses": [
+        0,
+        13,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Heat the oil in a deep pan to 180 °C (a cube of bread should brown in 20 seconds). Fry the pork in two batches for 4 to 5 minutes until crisp, golden and cooked through with no pink. Drain on paper, keeping 1 tbsp of the oil.",
+      "uses": [
+        12,
+        0
+      ]
+    },
+    {
+      "text": "In a clean wok or pan with that 1 tbsp oil, stir-fry the chopped pepper and onion for 3 minutes. Add the garlic for 30 seconds.",
+      "uses": [
+        12,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Pour in the sauce and pineapple. Bubble for 2 minutes; if it is thin, stir in the last 1 tsp cornflour mixed with a splash of water. Toss the pork through just before serving so it stays crisp, and serve with rice.",
+      "uses": [
+        3,
+        2,
+        0,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 880,
+    "protein_g": 38,
+    "carbs_g": 100,
+    "fat_g": 34,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic sweet and sour pork, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,204 @@
+{
+  "id": "chicken-satay",
+  "title": "Chicken satay with silky peanut sauce",
+  "subtitle": "Turmeric-spiced grilled skewers with a glossy, sweet-salty peanut sauce and rice",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Peanut butter",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "фъстъчено масло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lime",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставица",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground coriander",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the chicken into long strips. Mix with 1 tbsp soy sauce, the turmeric, cumin, coriander, 1 crushed garlic clove and the oil. Leave for 15 minutes, soaking 6 wooden skewers in water meanwhile.",
+      "uses": [
+        0,
+        3,
+        9,
+        10,
+        11,
+        5,
+        13
+      ]
+    },
+    {
+      "text": "Start the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
+      "uses": [
+        6,
+        14
+      ]
+    },
+    {
+      "text": "For the sauce, warm the peanut butter, coconut milk, remaining soy sauce, honey, remaining garlic, chilli flakes and the juice of half the lime in a small pan over a low heat. Whisk for 3 minutes until smooth and thick, adding a splash of water if needed.",
+      "uses": [
+        1,
+        2,
+        3,
+        8,
+        5,
+        12,
+        4
+      ]
+    },
+    {
+      "text": "Thread the chicken onto the skewers, concertina-style.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Cook under a hot grill or on a griddle pan for 4 minutes a side until charred at the edges and cooked through with no pink.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Slice the cucumber and dress with the juice of the remaining lime and a pinch of salt. Serve the skewers with rice, cucumber and the warm peanut sauce.",
+      "uses": [
+        7,
+        4,
+        14,
+        6,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 850,
+    "protein_g": 50,
+    "carbs_g": 70,
+    "fat_g": 42,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken satay, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

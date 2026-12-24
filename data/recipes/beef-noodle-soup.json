@@ -1,0 +1,196 @@
+{
+  "id": "beef-noodle-soup",
+  "title": "Beef noodle soup with a ginger-soy broth and jammy egg",
+  "subtitle": "A deeply savoury ramen-style bowl with thin beef, mushrooms and a soft egg",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Beef sirloin or rump steak",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "говеждо бонфиле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg noodles",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "яйчени нудли",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "гъби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh spinach",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef stock cube",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Lower the eggs into boiling water for 6 minutes 30 seconds, then cool in cold water and peel. The yolks should be jammy.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Slice the beef paper-thin (a 20-minute freeze helps) and toss with 1 tbsp soy sauce.",
+      "uses": [
+        0,
+        8
+      ]
+    },
+    {
+      "text": "Heat the oil in a pan over a medium heat and fry the sliced mushrooms for 4 minutes. Add the garlic and ginger for 1 minute.",
+      "uses": [
+        11,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Add 800 ml water, the stock cubes and remaining soy sauce. Simmer for 8 minutes. Taste and add salt if needed.",
+      "uses": [
+        9,
+        8,
+        12
+      ]
+    },
+    {
+      "text": "Cook the noodles in a separate pan of boiling water as per the packet, usually 3 to 4 minutes, then drain and divide between two bowls. No egg noodles? Thin spaghetti works.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Drop the beef into the hot broth for 30 seconds, until just no longer pink, along with the spinach until wilted.",
+      "uses": [
+        0,
+        4
+      ]
+    },
+    {
+      "text": "Ladle everything over the noodles, then top with halved eggs, sliced spring onions and a pinch of chilli flakes.",
+      "uses": [
+        2,
+        5,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 42,
+    "carbs_g": 70,
+    "fat_g": 20,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic beef noodle soup, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

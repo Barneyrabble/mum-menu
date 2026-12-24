@@ -1,0 +1,203 @@
+{
+  "id": "kung-pao-chicken",
+  "title": "Kung pao chicken with crunchy peanuts and chilli",
+  "subtitle": "Sweet, sour and numbingly spicy stir-fry with a glossy sauce and a proper crunch",
+  "time_min": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thigh",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко бон филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Roasted peanuts",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печени фъстъци",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried red chillies",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "сушени люти чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sichuan peppercorns",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "сечуански пипер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "пресен джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "дългозърнест ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cornflour",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "нишесте",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vinegar",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the chicken into 2 cm cubes. Toss with 1 tbsp soy sauce, 1 tsp cornflour and a pinch of pepper. Leave for 10 minutes while you start the rice in 300 ml salted water, lid on, over a low heat for 12 minutes.",
+      "uses": [
+        0,
+        9,
+        10,
+        8,
+        14
+      ]
+    },
+    {
+      "text": "Whisk the remaining soy sauce, sugar, vinegar (balsamic or cider vinegar works well) and 1 tsp cornflour with 3 tbsp water for the sauce.",
+      "uses": [
+        9,
+        11,
+        12,
+        10
+      ]
+    },
+    {
+      "text": "Heat the oil in a wok over a high heat. Fry the chillies and crushed peppercorns for 20 seconds until fragrant. Skip the peppercorns if you cannot find them; add a little extra black pepper instead.",
+      "uses": [
+        13,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Add the chicken and stir-fry for 5 minutes until golden and cooked through, with no pink inside.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Add the garlic, ginger, diced pepper and chopped white parts of the spring onions. Stir-fry for 2 minutes.",
+      "uses": [
+        6,
+        7,
+        5,
+        4
+      ]
+    },
+    {
+      "text": "Pour in the sauce and toss for 1 minute until glossy. Fold in the peanuts and green onion tops, and serve over the rice.",
+      "uses": [
+        1,
+        4,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 790,
+    "protein_g": 44,
+    "carbs_g": 78,
+    "fat_g": 32,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic kung pao chicken, written from the widely published home-cooking method (not checked line by line against a specific source)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
