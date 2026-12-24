@@ -1,0 +1,200 @@
+{
+  "id": "chicken-pot-pie",
+  "title": "Chicken pot pie with leeks, thyme & a flaky puff lid",
+  "subtitle": "Creamy chicken and vegetable filling under a golden, shatteringly crisp pastry top",
+  "time_min": 70,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Boneless chicken thighs or breast",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Leek",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "морков",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "готварска сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ready-rolled puff pastry",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "бутер тесто",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица Дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 25,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C (180 °C fan). Cut the chicken into bite-sized pieces and season. Melt the butter in a wide pan and cook the chicken for 5 minutes until lightly golden. Take out with a slotted spoon.",
+      "uses": [
+        0,
+        9,
+        13
+      ]
+    },
+    {
+      "text": "Add the sliced leek and diced carrot to the pan and cook for 6 minutes until soft. Stir in the flour and thyme and cook for 1 minute.",
+      "uses": [
+        1,
+        2,
+        10,
+        12
+      ]
+    },
+    {
+      "text": "Gradually stir in the milk, 100 ml water and the crumbled stock cube until smooth, then the cream and mustard. Simmer 5 minutes until thick enough to coat the spoon.",
+      "uses": [
+        4,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "text": "Return the chicken with the peas and cook 5 more minutes. Season, tip into a pie dish about 20 cm across and let it cool for 10 minutes so the pastry does not melt.",
+      "uses": [
+        0,
+        3,
+        13
+      ]
+    },
+    {
+      "text": "Lay the pastry over the dish, trim, press the edges down and cut a small steam hole. Brush with the beaten egg.",
+      "uses": [
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Bake for 25–30 minutes until puffed and deep golden and the filling is bubbling hot. The chicken should be white all through. Rest 5 minutes before serving.",
+      "uses": [
+        0,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 870,
+    "protein_g": 46,
+    "carbs_g": 56,
+    "fat_g": 48,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic chicken pie; BBC Good Food and Serious Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

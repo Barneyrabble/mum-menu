@@ -1,0 +1,180 @@
+{
+  "id": "lamb-kleftiko",
+  "title": "Lamb kleftiko, slow-baked in a parcel with lemon & oregano",
+  "subtitle": "Greek bandit-style lamb, tender enough to pull apart, with potatoes and feta",
+  "time_min": 210,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    3,
+    4,
+    5,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Lamb shoulder or leg, bone-in, in big pieces",
+      "qty": 800,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "агнешко плешка с кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 5,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaves",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 160 °C (140 °C fan). Rub the lamb with 1 tbsp oil, plenty of salt and pepper, and 1 tsp oregano. Cut small slits in the meat and push in slivers of 3 garlic cloves.",
+      "uses": [
+        0,
+        3,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Cut the potatoes into thick wedges, the pepper into chunks and the tomatoes into quarters. Toss in a bowl with the remaining oil, oregano, crushed garlic, salt and the juice of half the lemon.",
+      "uses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Lay a large sheet of baking paper over a large sheet of foil. Spread the vegetables in the middle, put the lamb on top with the bay leaves and lemon slices, and fold into a tightly sealed parcel. Set it on a tray.",
+      "uses": [
+        0,
+        2,
+        8
+      ]
+    },
+    {
+      "text": "Bake for 2 hours 45 minutes, until the lamb is completely tender and slides off the bone and the potatoes are soft.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Open the parcel carefully, steam will escape. Crumble the feta over the top, raise the oven to 220 °C and bake open for 10 minutes to brown the potatoes.",
+      "uses": [
+        1,
+        6
+      ]
+    },
+    {
+      "text": "Serve straight from the parcel, spooning the juices over the lamb and vegetables.",
+      "uses": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 56,
+    "carbs_g": 48,
+    "fat_g": 42,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Greek and Cypriot classic; BBC Good Food and Akis Petretzikis style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

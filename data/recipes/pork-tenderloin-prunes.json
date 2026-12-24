@@ -1,0 +1,184 @@
+{
+  "id": "pork-tenderloin-prunes",
+  "title": "Prune-stuffed roast pork tenderloin with mustard cream",
+  "subtitle": "Sweet prunes tucked inside, bacon-wrapped and roasted, with a quick wine and mustard sauce",
+  "time_min": 60,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pork tenderloin",
+      "qty": 450,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "свинско филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitted prunes",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сини сливи без костилка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked bacon rashers",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "бекон на филии",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Shallot or small onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук шалот",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "готварска сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "горчица Дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C (180 °C fan). Peel and chunk the potatoes and boil in salted water for 15 minutes. Keep warm.",
+      "uses": [
+        3,
+        11
+      ]
+    },
+    {
+      "text": "Trim any silvery skin off the tenderloin. Cut a deep lengthways pocket down the middle without slicing through, season inside and out, and press in the prunes in a row.",
+      "uses": [
+        0,
+        1,
+        11
+      ]
+    },
+    {
+      "text": "Wrap the bacon rashers around the pork in a spiral and tie with string, or tuck the ends underneath. Sprinkle with thyme.",
+      "uses": [
+        0,
+        2,
+        8
+      ]
+    },
+    {
+      "text": "Brown the pork all over in the oil in an ovenproof pan for 5 minutes. Transfer to the oven for 20–25 minutes until the middle reads 65 °C (a very slight blush is fine) and the juices run clear. Rest for 8 minutes.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Meanwhile fry the chopped shallot in the pan juices with the butter for 3 minutes, pour in the wine and reduce by half. Stir in the cream and mustard, simmer 2 minutes, season.",
+      "uses": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "text": "Remove the string, slice into thick rounds so the prunes show, and serve with the potatoes and sauce spooned over.",
+      "uses": [
+        0,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 50,
+    "carbs_g": 38,
+    "fat_g": 40,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic French porc aux pruneaux; Serious Eats and BBC Good Food style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

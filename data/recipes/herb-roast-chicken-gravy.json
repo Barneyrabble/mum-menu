@@ -1,0 +1,182 @@
+{
+  "id": "herb-roast-chicken-gravy",
+  "title": "Roast chicken with garlic & herbs and proper pan gravy",
+  "subtitle": "Crisp herb-butter skin, a whole garlic head, roast potatoes and rich gravy",
+  "time_min": 110,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Whole chicken",
+      "qty": 1.5,
+      "unit": "kg",
+      "pantry": false,
+      "ebag_query": "цяло пиле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic head",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemon",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh thyme or rosemary",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "розмарин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 50,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Take the chicken out of the fridge 45 minutes ahead and heat the oven to 220 °C (200 °C fan). Mash the soft butter with chopped herbs, lemon zest, 2 chopped garlic cloves, salt and pepper.",
+      "uses": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "text": "Pat the bird dry. Slide your fingers under the breast skin and push in half the herb butter, then rub the rest all over. Put the squeezed lemon halves and a few herb sprigs in the cavity.",
+      "uses": [
+        0,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "text": "Put the thick-sliced onions and the garlic head, halved across, in a roasting tin and sit the chicken on top. Peel and halve the potatoes, par-boil 8 minutes, drain, shake rough, toss in the oil with salt and place around the bird.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Roast for 20 minutes, then reduce to 180 °C (160 °C fan) for 50–60 minutes more, until the skin is deep gold, juices run clear when the thigh is pierced and the thickest part reads 75 °C.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Move the chicken to a board, cover loosely with foil and rest for 15 minutes. Keep the potatoes in the hot oven.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "For the gravy, pour off most of the fat from the tin, keeping the onions and squeezed garlic. Stir in the flour over a medium heat for 1 minute, add the wine, then 300 ml water with the crumbled stock cube. Simmer 5 minutes, scraping the base, and strain. Carve the chicken and serve.",
+      "uses": [
+        2,
+        3,
+        6,
+        8,
+        9
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 880,
+    "protein_g": 68,
+    "carbs_g": 44,
+    "fat_g": 48,
+    "fiber_g": 5
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic Sunday roast; Jamie Oliver, BBC Good Food and Serious Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

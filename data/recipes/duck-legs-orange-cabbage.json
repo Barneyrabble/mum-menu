@@ -1,0 +1,168 @@
+{
+  "id": "duck-legs-orange-cabbage",
+  "title": "Crisp roast duck legs with orange & spiced red cabbage",
+  "subtitle": "Rendered-fat crisp skin, sticky orange glaze and sweet-sharp braised cabbage",
+  "time_min": 130,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Duck legs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "патешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red cabbage",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "червено зеле",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Oranges",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "портокали",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Apple",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "ябълка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 15,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 160 °C (140 °C fan). Prick the duck skin all over, season generously with salt and pepper, and place skin-side up on a rack over a tray. Roast for 1 hour 15 minutes.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "Meanwhile shred the cabbage finely and slice the onion. Melt the butter in a large pan and soften the onion for 5 minutes, then add the cabbage and the cinnamon.",
+      "uses": [
+        1,
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Add the grated apple, the vinegar, sugar, juice of 1 orange and a pinch of salt. Cover and cook gently for 45 minutes, stirring now and then, until silky and sweet-sour. Add a splash of water if it dries out.",
+      "uses": [
+        2,
+        3,
+        6,
+        7,
+        10
+      ]
+    },
+    {
+      "text": "Mix the honey with the juice and zest of the second orange. Raise the oven to 220 °C (200 °C fan), brush the duck with the glaze, and roast for 15 minutes until the skin is deep mahogany and crisp, and the meat pulls from the bone (at least 75 °C).",
+      "uses": [
+        0,
+        2,
+        5
+      ]
+    },
+    {
+      "text": "Rest the duck for 5 minutes. Serve on the cabbage and keep the rendered fat in the tray for roasting potatoes tomorrow.",
+      "uses": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 870,
+    "protein_g": 40,
+    "carbs_g": 42,
+    "fat_g": 58,
+    "fiber_g": 7
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic French canard à l'orange with Northern European red cabbage; BBC Good Food and Serious Eats style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

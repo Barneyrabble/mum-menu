@@ -1,0 +1,205 @@
+{
+  "id": "swedish-meatballs",
+  "title": "Swedish meatballs in cream gravy with mash & lingonberry",
+  "subtitle": "Allspice-scented meatballs, glossy cream gravy, buttery mash and a sharp berry spoonful",
+  "time_min": 55,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Minced pork and beef",
+      "qty": 350,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма смес",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooking cream",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "готварска сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lingonberry or cranberry sauce",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "боровинки сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pickled gherkins",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "корнишони",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1.5,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground allspice",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the breadcrumbs in 3 tbsp of the milk for 5 minutes. Peel and chunk the potatoes and start them boiling in salted water, about 15–20 minutes.",
+      "uses": [
+        1,
+        3,
+        4,
+        14
+      ]
+    },
+    {
+      "text": "Grate the onion and fry it in a little of the butter for 3 minutes until soft, then cool. Mix with the mince, soaked crumbs, egg, allspice, 1 tsp salt and pepper. Beat well with your hand until sticky.",
+      "uses": [
+        0,
+        2,
+        5,
+        10,
+        13,
+        14
+      ]
+    },
+    {
+      "text": "Wet your hands and roll into walnut-sized balls (about 16). Fry in 15 g butter over a medium heat for 8 minutes, turning, until browned all over and cooked through, with no pink inside (75 °C). Lift out.",
+      "uses": [
+        0,
+        10
+      ]
+    },
+    {
+      "text": "In the same pan stir the flour into the buttery juices for 1 minute. Whisk in 200 ml water with the crumbled stock cube, then the cream and soy. Simmer 4 minutes until it coats a spoon.",
+      "uses": [
+        6,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Mash the potatoes with the last of the butter and a splash of milk until fluffy, and season.",
+      "uses": [
+        1,
+        4,
+        10,
+        14
+      ]
+    },
+    {
+      "text": "Return the meatballs to the gravy for 2 minutes. Serve over the mash with a big spoon of lingonberry (cranberry works) and the gherkins on the side.",
+      "uses": [
+        0,
+        7,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 900,
+    "protein_g": 44,
+    "carbs_g": 76,
+    "fat_g": 46,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic dish, written from the standard method; timings and ratios in line with widely published versions (Classic Swedish köttbullar; Serious Eats and BBC Good Food style). Not re-checked online line by line."
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
