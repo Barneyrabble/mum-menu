@@ -4,6 +4,7 @@
 // kg.favs    [ids]
 // kg.mine    [recipe]  Mum's own recipes (schema shape, ids "mine-…")
 // kg.draft   { title, time, ingredients, steps }  unsaved new-recipe form
+// kg.menu    { week, weekly, inspiration }  "Show me different dishes" override, ISO-week scoped
 
 const P = 'kg.';
 
@@ -125,6 +126,22 @@ export const setDraft = (d) => write('draft', d);
 export function clearDraft() {
   try {
     localStorage.removeItem(P + 'draft');
+  } catch {
+    /* blocked storage */
+  }
+}
+
+// ---------- "Show me different dishes" ----------
+/** The override for this ISO week, or null (another week's override is ignored). */
+export function menu(weekId) {
+  const v = read('menu', null);
+  if (!v || v.week !== weekId || !Array.isArray(v.weekly) || !Array.isArray(v.inspiration)) return null;
+  return v;
+}
+export const setMenu = (v) => write('menu', v);
+export function clearMenu() {
+  try {
+    localStorage.removeItem(P + 'menu');
   } catch {
     /* blocked storage */
   }

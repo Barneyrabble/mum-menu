@@ -3,6 +3,7 @@ import * as store from './store.js';
 import * as router from './router.js';
 import { prepare, search, normTerm } from './match.js';
 import * as mine from './mine.js';
+import { pickMenu } from './menu.js';
 
 const PLACEHOLDER = 'images/placeholder.svg';
 const $app = document.getElementById('app');
@@ -163,7 +164,12 @@ function renderHome() {
   const filters = S.filters
     .map((f) => `<button class="filter" type="button" data-filter="${esc(f.key)}" aria-pressed="${f.key === filter}">${esc(f.label)}</button>`)
     .join('');
-  const sections = sectionHTML(S.weekly, week.weekly) + sectionHTML(S.inspiration, week.inspiration);
+  const weeklyHTML = sectionHTML(S.weekly, week.weekly);
+  const inspoHTML = sectionHTML(S.inspiration, week.inspiration);
+  const refresh = `<div class="refresh-row">
+      <button class="btn-secondary btn-refresh" type="button" data-refresh>${esc(S.refresh)}</button>
+      ${store.menu(isoWeek()) ? `<button class="btn-text" type="button" data-ryan>${esc(S.backToRyan)}</button>` : ''}
+    </div>`;
   $app.innerHTML = `
     <header class="topbar"><div class="wrap">
       <h1 class="topbar-title">${esc(weekRange(week.starts))}</h1>
@@ -180,7 +186,7 @@ function renderHome() {
       </a></div>
       <nav class="filters" aria-label="${esc(S.filtersLabel)}">${filters}</nav>
       <p class="wrap home-hint"${store.box().length ? ' hidden' : ''}>${esc(S.homeHint)}</p>
-      <div class="wrap">${sections || `<p class="empty">${esc(S.filterEmpty)}</p>`}${mineSectionHTML()}</div>
+      <div class="wrap">${weeklyHTML || inspoHTML ? weeklyHTML + refresh + inspoHTML : `<p class="empty">${esc(S.filterEmpty)}</p>${refresh}`}${mineSectionHTML()}</div>
     </main>`;
 }
 
@@ -687,7 +693,8 @@ function bindSwipeDown(el) {
 
 // ---------- toast (gentle one-line messages) ----------
 let toastTimer = null;
-function toast(msg) {
+/** action: optional { label, run } shown as a button in the toast (e.g. Undo). */
+function toast(msg, action = null) {
   let el = document.querySelector('.toast');
   if (!el) {
     el = document.createElement('div');
@@ -696,9 +703,70 @@ function toast(msg) {
     document.body.append(el);
   }
   el.textContent = msg;
+  el.classList.toggle('has-action', !!action);
+  if (action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'toast-btn';
+    b.textContent = action.label;
+    b.addEventListener('click', () => {
+      el.classList.remove('show', 'has-action');
+      action.run();
+    });
+    el.append(b);
+  }
   el.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('show'), 4000);
+  toastTimer = setTimeout(() => el.classList.remove('show', 'has-action'), action ? 7000 : 4000);
+}
+
+// ---------- "Show me different dishes" ----------
+let ryanWeek = null; // the week file's own cards, so "Back to Ryan's picks" is instant
+let weekCounts = { weekly: 10, inspiration: 5 };
+
+/** Show this ISO week's override if there is one, else the week file. */
+function applyMenu() {
+  const o = store.menu(isoWeek());
+  const cards = (ids) => ids.map((id) => indexById.get(id)).filter(Boolean).map(card);
+  const weekly = o ? cards(o.weekly) : [];
+  if (o && weekly.length) {
+    week = { ...week, weekly, inspiration: cards(o.inspiration) };
+    return;
+  }
+  if (o) store.clearMenu(); // its recipes are gone from the library
+  week = { ...week, ...ryanWeek };
+}
+
+function showWeekly() {
+  renderHome();
+  const h = $app.querySelector('.section');
+  if (h) scrollTo({ top: Math.max(0, h.getBoundingClientRect().top + scrollY - 96), behavior: reduced() ? 'auto' : 'smooth' });
+}
+
+async function refreshMenu() {
+  const before = store.menu(isoWeek());
+  const { recipes: idx = [] } = await getIndex();
+  const shown = [...week.weekly, ...week.inspiration].map((c) => c.id);
+  const next = pickMenu(idx, { weeklyCount: weekCounts.weekly, inspirationCount: weekCounts.inspiration, exclude: shown });
+  if (!next.weekly.length) return;
+  store.setMenu({ week: isoWeek(), ...next });
+  applyMenu();
+  showWeekly();
+  toast(S.refreshToast, {
+    label: S.undo,
+    run: () => {
+      if (before) store.setMenu(before);
+      else store.clearMenu();
+      applyMenu();
+      showWeekly();
+    },
+  });
+}
+
+function backToRyan() {
+  store.clearMenu();
+  applyMenu();
+  showWeekly();
 }
 
 // ---------- finder (#/find) ----------
@@ -1022,6 +1090,14 @@ document.addEventListener('click', (e) => {
     add.classList.add('pop');
     return;
   }
+  if (e.target.closest('[data-refresh]')) {
+    refreshMenu();
+    return;
+  }
+  if (e.target.closest('[data-ryan]')) {
+    backToRyan();
+    return;
+  }
   const f = e.target.closest('[data-filter]');
   if (f) {
     filter = f.dataset.filter;
@@ -1260,6 +1336,9 @@ async function boot() {
     const load = (ids) => Promise.all(ids.map((id) => getRecipe(id).then(card).catch(() => null)));
     const [weekly, inspiration] = await Promise.all([load(w.weekly), load(w.inspiration)]);
     week = { id: w.id, starts: w.starts, weekly: weekly.filter(Boolean), inspiration: inspiration.filter(Boolean) };
+    ryanWeek = { weekly: week.weekly, inspiration: week.inspiration };
+    weekCounts = { weekly: w.weekly.length || 10, inspiration: w.inspiration.length || 5 };
+    applyMenu();
     store.setWeek(w.id);
     lastScreen = null;
     router.start(onRoute);

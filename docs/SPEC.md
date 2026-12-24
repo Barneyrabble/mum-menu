@@ -19,6 +19,10 @@
 - `kg.mine`: Mum's own recipes, full recipe objects (schema shape; id `mine-<slug>-<ts36>`,
   `added_by: "mum"`, `source.type: "mum"`, placeholder image, `tags: []`). If the same id is in
   `data/index.json` (Ryan added it with `scripts/add-mum-recipe.mjs`), the repo copy is shown instead.
+- `kg.menu`: `{ week, weekly, inspiration }`, the "Show me different dishes" override for one ISO week
+  (`menu.js` picks from `data/index.json`: photos first, nothing currently shown, weekly ≥ 4 quick,
+  ≥ 2 vegetarian, ≥ 3 protein, ≥ 1 fish, ≤ 3 per protein, never the same protein twice in a row).
+  Wins over the week file for that week; ignored once the ISO week changes. Tests: `node scripts/test-menu.mjs`.
 - `kg.draft`: the unsaved new-recipe form, so nothing she typed is lost.
 
 ## Filters (Home)

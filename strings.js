@@ -152,5 +152,10 @@ export const S = {
   mineSaved: 'Saved in My recipes',
   mineImported: 'Added to My recipes',
   mineBadLink: 'That recipe link didn’t open. Ask Ryan to send it again.',
+  // "Show me different dishes" (Home)
+  refresh: '↻ Show me different dishes',
+  refreshToast: 'New dishes for this week',
+  undo: 'Undo',
+  backToRyan: 'Back to Ryan’s picks',
   needsInternet: 'This recipe needs the internet to open. Try again when you’re online.',
 };

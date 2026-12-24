@@ -699,6 +699,10 @@ body.sheet-open { overflow: hidden; }
 .share-fallback { margin-top: 12px; color: var(--ink-2); font-size: 1rem; }
 .share-fallback p { margin: 0 0 8px; }
 
+/* ---------- "Show me different dishes" ---------- */
+.refresh-row { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 32px; }
+.btn-refresh { min-height: 64px; padding: 0 32px; font-size: 1.25rem; background: var(--surface); box-shadow: inset 0 0 0 2px var(--line), var(--shadow); }
+
 /* ---------- Toast ---------- */
 .toast {
   position: fixed; left: 50%; bottom: calc(var(--safe-b) + 112px); z-index: 40;
@@ -711,6 +715,13 @@ body.sheet-open { overflow: hidden; }
   transition: opacity 200ms ease-out, transform 200ms ease-out;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast.has-action { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 24px; }
+.toast.has-action.show { pointer-events: auto; }
+.toast-btn {
+  min-height: 48px; padding: 0 16px; border-radius: var(--radius-pill);
+  color: var(--warm-bg); font: 700 1.125rem/1.5rem var(--font-round);
+  text-decoration: underline; text-underline-offset: 4px;
+}
 
 /* ---------- Status ---------- */
 .status { padding: 120px var(--pad); text-align: center; color: var(--ink-2); }

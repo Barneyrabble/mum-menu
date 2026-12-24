@@ -55,6 +55,10 @@ Spacing: 8px grid. Page padding 32px landscape / 24px portrait. Grid gap 24px.
   (`https://ebag.bg/cart/`) + quiet text button "Start a new week" (two-tap confirm, resets after 4 s).
   The recipe sheet's ingredients are plain text: shopping happens only on this list.
   Box bar CTA reads "Shopping list →". Home shows a one-line ink-2 hint while the box is empty.
+- **Show me different dishes (Home):** under this week's menu, one centred 64px surface button
+  "↻ Show me different dishes" (no accent, so it never reads as box/ordering). Tap → new dishes, scroll
+  to the menu, toast "New dishes for this week" with an "Undo" action (7 s). While an override is on, a
+  quiet text link "Back to Ryan's picks" sits under the button.
 - **Finder entry (Home):** a calm surface card above the filters (search icon in a warm circle,
   "What can I make?" + ink-2 "Tell me what's in your fridge", chevron) → `#/find`. The top bar also
   has a search icon button left of ♥.

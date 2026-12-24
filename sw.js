@@ -3,7 +3,7 @@
 // images/: stale-while-revalidate. data/index.json and every week and recipe it lists (~0.7 MB) are cached,
 // so any finder result opens offline; recipes added later are fetched when a new index arrives.
 // Bump VERSION to drop every old cache (shell, data and images) on activate.
-const VERSION = 'v8';
+const VERSION = 'v9';
 const SHELL = `kg-shell-${VERSION}`;
 const DATA = `kg-data-${VERSION}`;
 const IMG = `kg-img-${VERSION}`;
@@ -18,6 +18,7 @@ const SHELL_FILES = [
   'router.js',
   'match.js',
   'mine.js',
+  'menu.js',
   'manifest.webmanifest',
   'icons/icon-180.png',
   'icons/icon-192.png',
