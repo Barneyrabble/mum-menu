@@ -103,7 +103,7 @@
       ]
     },
     {
-      "text": "Beat the eggs in a large bowl with salt and pepper. Drain the potatoes, keeping a spoonful of the oil, and fold them into the eggs. Rest for 5 minutes.",
+      "text": "Beat the eggs in a large bowl with salt and pepper. Drain the potatoes in a sieve over a bowl, keeping the oil, and fold them into the eggs. Rest for 5 minutes.",
       "uses": [
         2,
         0,
@@ -111,14 +111,14 @@
       ]
     },
     {
-      "text": "Heat the reserved oil in the pan over a medium heat, pour in the mixture and cook for 5 minutes, shaking the pan, until the edges are set.",
+      "text": "Pour 1 tbsp of the drained oil back into the pan over a medium heat, pour in the mixture and cook for 5 minutes, shaking the pan now and then, until the edges are set.",
       "uses": [
         3,
         2
       ]
     },
     {
-      "text": "Slide the tortilla onto a plate, flip it back into the pan and cook for 3 to 4 minutes more. The middle should be just set, slightly soft. If anyone eating is pregnant, elderly or unwell, cook a few minutes longer on a low heat until the middle is fully set.",
+      "text": "Put a plate larger than the pan on top, flip the pan over so the tortilla drops onto the plate, then slide it back into the pan and cook for 3 to 4 minutes more. The middle should be just set, slightly soft. If anyone eating is pregnant, elderly or unwell, cook a few minutes longer on a low heat until the middle is fully set.",
       "uses": [
         2
       ]
@@ -142,7 +142,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic tortilla española, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/spanish-tortilla-omelette/)"
   },
   "status": "live",
   "added_by": "claude",

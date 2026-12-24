@@ -7,7 +7,6 @@
   "servings": 2,
   "tags": [
     "protein",
-    "fibre",
     "inspiration"
   ],
   "image": {
@@ -18,7 +17,7 @@
   },
   "ingredients": [
     {
-      "name": "Salmon fillets",
+      "name": "Skin-on salmon fillets (about 150 g each)",
       "qty": 2,
       "unit": "pc",
       "pantry": false,
@@ -99,8 +98,8 @@
     },
     {
       "name": "Vinegar",
-      "qty": 1,
-      "unit": "tbsp",
+      "qty": 2,
+      "unit": "tsp",
       "pantry": true,
       "ebag_product_url": null
     },
@@ -121,7 +120,7 @@
   ],
   "steps": [
     {
-      "text": "Rinse the rice, then cook in 300 ml water with a pinch of salt and a lid on, over a low heat, for 12 minutes. Stir through 2 tsp vinegar and 1 tsp honey while warm.",
+      "text": "Rinse the rice, then cook in 300 ml water with a pinch of salt and a lid on, over a low heat, for 12 minutes. Leave it covered for 10 minutes, then stir through 2 tsp vinegar and 1 tsp honey.",
       "uses": [
         1,
         12,
@@ -181,11 +180,11 @@
     "protein_g": 38,
     "carbs_g": 82,
     "fat_g": 37,
-    "fiber_g": 8
+    "fiber_g": 7
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic japanese salmon and rice bowls, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against Jamie Oliver, Sticky honey & soy salmon (https://www.jamieoliver.com/recipes/salmon/sticky-honey-soy-salmon/)"
   },
   "status": "live",
   "added_by": "claude",

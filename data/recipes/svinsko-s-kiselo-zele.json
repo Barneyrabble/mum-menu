@@ -2,7 +2,7 @@
   "id": "svinsko-s-kiselo-zele",
   "title": "Pork with sauerkraut, done quickly on the hob",
   "subtitle": "The classic in an hour instead of three, no oven needed",
-  "time_min": 55,
+  "time_min": 70,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -86,7 +86,7 @@
   ],
   "steps": [
     {
-      "text": "Cut the pork into 2 cm cubes. Smaller pieces go tender in half an hour. Chop the onion.",
+      "text": "Cut the pork into 2 cm cubes. Small pieces cook much faster than a whole joint. Chop the onion.",
       "uses": [
         0,
         2
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "text": "Simmer with a lid on over a low heat for 35 minutes, stirring now and then, until the pork is completely tender.",
+      "text": "Simmer with a lid on over a low heat for 45 minutes, stirring now and then, until the pork is completely tender when you press a piece with a fork.",
       "uses": [
         0,
         1
@@ -131,15 +131,15 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Pork with sauerkraut, a Bulgarian classic (on the hob instead of in the oven)"
+    "ref": "Checked against Gotvach (https://recepti.gotvach.bg/r-18837-%D0%A1%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%BE_%D1%81_%D0%BA%D0%B8%D1%81%D0%B5%D0%BB%D0%BE_%D0%B7%D0%B5%D0%BB%D0%B5). The traditional oven version takes about 3 hours; the hob timing here is for small cubes"
   },
   "status": "live",
   "added_by": "claude",
   "created": "2026-12-23",
   "nutrition_estimate": {
-    "kcal": 850,
+    "kcal": 830,
     "protein_g": 44,
-    "carbs_g": 57,
+    "carbs_g": 45,
     "fat_g": 51,
     "fiber_g": 12
   }

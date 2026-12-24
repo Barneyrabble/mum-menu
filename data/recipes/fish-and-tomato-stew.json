@@ -138,7 +138,7 @@
       ]
     },
     {
-      "text": "Cut the fish into large chunks and slide them into the pot. Do not stir hard.",
+      "text": "Turn the heat down to low. Cut the fish into large chunks, check for stray bones and slide them into the pot. Do not stir hard.",
       "uses": [
         0
       ]
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "text": "Squeeze in lemon juice and scatter generously with chopped parsley. Serve with bread.",
+      "text": "Remove the bay leaf. Squeeze in lemon juice, taste for salt and scatter generously with chopped parsley. Serve with bread.",
       "uses": [
         7,
         6
@@ -167,7 +167,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (ribena chorba-style tomato and potato fish stew)"
+    "ref": "Checked against Gotvach hake fish soup (https://recepti.gotvach.bg/r-188766-%D0%A0%D0%B8%D0%B1%D0%B5%D0%BD%D0%B0_%D1%87%D0%BE%D1%80%D0%B1%D0%B0_%D0%BE%D1%82_%D1%85%D0%B5%D0%BA)"
   },
   "status": "live",
   "added_by": "claude",

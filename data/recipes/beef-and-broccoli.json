@@ -46,7 +46,7 @@
       "qty": 1,
       "unit": "tbsp",
       "pantry": false,
-      "ebag_query": "джинджър",
+      "ebag_query": "джинджифил",
       "ebag_product_url": null
     },
     {
@@ -98,7 +98,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave it to steam.",
+      "text": "Rinse the rice, then cook it in 300 ml salted water, covered, over a low heat for 12 minutes. Take it off the heat and leave it covered, without lifting the lid, for 10 minutes.",
       "uses": [
         7
       ]
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "text": "Add the garlic and ginger for 20 seconds, then pour in the sauce and bubble for about 1 minute until thick. Return the beef, toss for 30 seconds and serve over the rice.",
+      "text": "Add the garlic and ginger for 20 seconds, then pour in the sauce and bubble for about 1 minute until thick and glossy. Return the beef, toss for 30 seconds until no pink remains and serve over the rice.",
       "uses": [
         2,
         3,
@@ -150,7 +150,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic beef and broccoli, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chinese-beef-and-broccoli-extra-saucy-take-out-style/)"
   },
   "nutrition_estimate": {
     "kcal": 640,

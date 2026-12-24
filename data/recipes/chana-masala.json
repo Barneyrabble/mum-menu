@@ -135,13 +135,6 @@
   ],
   "steps": [
     {
-      "text": "Rinse the rice and cook it in 300 ml salted water, lid on, over a low heat for 12 minutes. Leave it covered until you serve.",
-      "uses": [
-        11,
-        14
-      ]
-    },
-    {
       "text": "Finely chop the onion and fry it in the oil over a medium heat for 8 minutes, until deep golden. This is where the flavour comes from, so do not rush it.",
       "uses": [
         1,
@@ -160,14 +153,22 @@
       ]
     },
     {
-      "text": "Add the tomatoes, the drained and rinsed chickpeas, 150 ml water and a good pinch of salt. Simmer for 15 minutes, uncovered, until the sauce is thick.",
+      "text": "Add the tomatoes, the drained and rinsed chickpeas, 200 ml water and a good pinch of salt. Bring to a simmer.",
       "uses": [
         4,
-        0
+        0,
+        14
       ]
     },
     {
-      "text": "Mash a few chickpeas against the side of the pan to thicken the sauce, then stir in the garam masala and cook for 2 minutes.",
+      "text": "While the sauce comes up to a simmer, rinse the rice and put it in a small pan with 300 ml salted water. Cover with a lid and cook over a low heat for 12 minutes, then leave it covered until you serve.",
+      "uses": [
+        11,
+        14
+      ]
+    },
+    {
+      "text": "Simmer the sauce uncovered for 15 minutes. Mash a few chickpeas against the side of the pan to thicken it, then stir in the garam masala for the last 2 minutes. It should be thick, not watery.",
       "uses": [
         0,
         6
@@ -192,7 +193,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chana masala, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats chickpea curry (https://www.recipetineats.com/easy-chickpea-potato-curry-chana-aloo-curry/) for chickpea, tomato and liquid amounts"
   },
   "status": "live",
   "added_by": "claude",

@@ -121,7 +121,7 @@
   ],
   "steps": [
     {
-      "text": "Slice the leek into thin rounds and wash well. Soften in the oil in a wide frying pan with a lid for 6 to 7 minutes until sweet.",
+      "text": "Slice the leek into thin rounds and wash well. Soften in the oil in a wide frying pan (about 28 cm) with a lid, over a medium heat, for 6 to 7 minutes until sweet.",
       "uses": [
         0,
         6
@@ -162,7 +162,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic green shakshuka, written from the widely published home-cooking method"
+    "ref": "Compared with Jamie Oliver, Green shakshuka (https://www.jamieoliver.com/recipes/egg/green-shakshuka/) for pan size and egg method"
   },
   "nutrition_estimate": {
     "kcal": 520,

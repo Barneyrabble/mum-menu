@@ -19,7 +19,7 @@
   },
   "ingredients": [
     {
-      "name": "Brown or green lentils",
+      "name": "Brown or green lentils (not red)",
       "qty": 150,
       "unit": "g",
       "pantry": false,
@@ -195,7 +195,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic lentil bolognese, written from the widely published home-cooking method"
+    "ref": "Checked against Jamie Oliver (https://www.jamieoliver.com/recipes/pasta/mushroom-lentil-pappardelle-bolognese/)"
   },
   "status": "live",
   "added_by": "claude",

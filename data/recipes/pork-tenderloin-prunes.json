@@ -26,7 +26,7 @@
   "ingredients": [
     {
       "name": "Pork tenderloin",
-      "qty": 450,
+      "qty": 400,
       "unit": "g",
       "pantry": false,
       "ebag_query": "свинско филе",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "text": "Brown the pork all over in the oil in an ovenproof pan for 5 minutes. Transfer to the oven for 20–25 minutes until the middle reads 65 °C (a very slight blush is fine) and the juices run clear. Rest for 8 minutes.",
+      "text": "Brown the pork all over in the oil in an ovenproof pan for 5 minutes. Transfer to the oven for 25–30 minutes, until the middle reads 65 °C. With no thermometer, cut into the thickest part: the juices should run clear and there should be no raw pink (a very slight blush is fine). Rest for 8 minutes.",
       "uses": [
         0,
         10
@@ -168,10 +168,10 @@
   ],
   "ebag_list_url": null,
   "nutrition_estimate": {
-    "kcal": 760,
-    "protein_g": 50,
+    "kcal": 690,
+    "protein_g": 45,
     "carbs_g": 38,
-    "fat_g": 40,
+    "fat_g": 38,
     "fiber_g": 5
   },
   "source": {

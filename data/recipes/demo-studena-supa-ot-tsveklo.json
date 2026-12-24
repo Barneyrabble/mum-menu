@@ -25,7 +25,7 @@
   },
   "ingredients": [
     {
-      "name": "Cooked beetroot",
+      "name": "Cooked beetroot (vacuum-packed, not pickled in vinegar)",
       "qty": 500,
       "unit": "g",
       "pantry": false,
@@ -96,6 +96,12 @@
   ],
   "steps": [
     {
+      "text": "Toast the walnuts in a dry pan over a medium heat for 2–3 minutes until fragrant, then tip onto a plate to cool.",
+      "uses": [
+        5
+      ]
+    },
+    {
       "text": "Coarsely grate the beetroot into a large bowl. Wear gloves unless you fancy pink fingers.",
       "uses": [
         0
@@ -128,13 +134,7 @@
       ]
     },
     {
-      "text": "Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then crumble them with your hands.",
-      "uses": [
-        5
-      ]
-    },
-    {
-      "text": "Ladle the soup into bowls, scatter over the walnuts and the saved dill, and drizzle with olive oil. It's even better chilled for 30 minutes.",
+      "text": "Ladle the soup into bowls, crumble the walnuts over with your hands, add the saved dill and drizzle with olive oil. It is even better chilled for 30 minutes.",
       "uses": [
         5,
         3,
@@ -145,7 +145,7 @@
   "ebag_list_url": "https://ebag.bg/lists/public/p7grkz2wf78hxku59j5huhned9tsvtfm",
   "source": {
     "type": "adapted",
-    "ref": "Cold beetroot soup (idea from eBag's public list)",
+    "ref": "Checked against Jamie Oliver, Beautiful chilled beet soup (https://www.jamieoliver.com/inspiration/beautiful-chilled-beet-soup/)",
     "notes": "Our own wording. The eBag list is theirs and may contain slightly different products."
   },
   "status": "live",

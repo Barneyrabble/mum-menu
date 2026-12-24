@@ -25,7 +25,7 @@
   "ingredients": [
     {
       "name": "Boneless chicken thigh",
-      "qty": 500,
+      "qty": 400,
       "unit": "g",
       "pantry": false,
       "ebag_query": "пилешко бутче без кост",
@@ -132,7 +132,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 220°C. Slice the chicken into strips and the onions and pepper into wedges.",
+      "text": "Heat the oven to 220 °C (200 °C fan). Slice the chicken into strips and the onions and pepper into wedges.",
       "uses": [
         0,
         1,
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "text": "Spread everything out in one layer and roast for 25 minutes, until the chicken is crisp at the edges. Stir once halfway.",
+      "text": "Spread everything out in one layer and roast for 25 minutes, stirring once halfway, until the chicken is crisp at the edges and has no pink inside.",
       "uses": [
         0,
         1,
@@ -197,10 +197,10 @@
   "added_by": "claude",
   "created": "2026-12-23",
   "nutrition_estimate": {
-    "kcal": 830,
-    "protein_g": 64,
-    "carbs_g": 76,
-    "fat_g": 30,
+    "kcal": 810,
+    "protein_g": 52,
+    "carbs_g": 75,
+    "fat_g": 34,
     "fiber_g": 7
   }
 }

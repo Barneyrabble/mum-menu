@@ -26,7 +26,7 @@
   "ingredients": [
     {
       "name": "Penne pasta",
-      "qty": 250,
+      "qty": 180,
       "unit": "g",
       "pantry": false,
       "ebag_query": "паста пене",
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "text": "Pour in the cream, crumble in the cheese and stir until it melts into a smooth sauce.",
+      "text": "Pour in the cream, crumble in the cheese and simmer gently for 2 minutes, stirring, until it melts into a smooth sauce.",
       "uses": [
         4,
         3
@@ -138,16 +138,17 @@
   "ebag_list_url": null,
   "source": {
     "type": "original",
-    "notes": "Weeknight pasta with winter veg"
+    "notes": "Weeknight pasta with winter veg",
+    "ref": "Compared with RecipeTin Eats, Creamy mushroom pasta (https://www.recipetineats.com/creamy-mushroom-pasta/) for pasta and cream amounts and method order"
   },
   "status": "live",
   "added_by": "claude",
   "created": "2026-12-23",
   "nutrition_estimate": {
-    "kcal": 970,
-    "protein_g": 33,
-    "carbs_g": 118,
-    "fat_g": 41,
-    "fiber_g": 7
+    "kcal": 710,
+    "protein_g": 26,
+    "carbs_g": 70,
+    "fat_g": 36,
+    "fiber_g": 5
   }
 }

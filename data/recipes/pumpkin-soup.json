@@ -133,7 +133,7 @@
       ]
     },
     {
-      "text": "Soften the onion in 1 tablespoon of oil for 5 minutes, add the garlic for 1 minute, then the pumpkin, carrot, stock cube and 700 ml water.",
+      "text": "Soften the onion in 1 tablespoon of oil for 5 minutes, add the garlic for 1 minute, then the pumpkin, carrot, stock cube and 700 ml water. Bring to the boil.",
       "uses": [
         9,
         1,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Simmer for 20 minutes until the pumpkin is completely soft. Blitz until smooth with a stick blender, then stir in the cream and nutmeg. Season well.",
+      "text": "Turn down and simmer for 20 minutes until the pumpkin is completely soft. Blitz until smooth with a stick blender (or in a jug blender once slightly cooled), then stir in the cream and nutmeg. Season well. Do not boil again.",
       "uses": [
         5,
         8,
@@ -161,7 +161,7 @@
       ]
     },
     {
-      "text": "Ladle the soup into bowls, drizzle with the paprika oil and scatter over the seeds. Serve with toasted bread.",
+      "text": "Toast the bread. Ladle the soup into bowls, drizzle with the paprika oil and scatter over the seeds. Serve with the toast.",
       "uses": [
         6,
         7,
@@ -179,7 +179,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic pumpkin soup, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/classic-pumpkin-soup/)"
   },
   "status": "live",
   "added_by": "claude",

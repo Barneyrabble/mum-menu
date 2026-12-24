@@ -136,7 +136,7 @@
       ]
     },
     {
-      "text": "Season the cod with salt and pepper and nestle it into the beans. Cover and cook gently for 6–8 minutes until the fish is opaque and flakes with a fork.",
+      "text": "Season the cod with salt and pepper and nestle it into the beans. Cover with a lid and cook gently for 6–10 minutes, depending on thickness, until the fish is opaque all the way through and flakes with a fork.",
       "uses": [
         0,
         10
@@ -161,7 +161,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic cod with white beans in smoky chorizo oil, written from the widely published home-cooking method"
+    "ref": "Checked against Hairy Bikers (https://www.hairybikers.com/recipes/view/cod-with-chorizo-and-white-beans)"
   },
   "status": "live",
   "added_by": "claude",

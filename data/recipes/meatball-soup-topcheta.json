@@ -127,6 +127,13 @@
       "ebag_product_url": null
     },
     {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
       "name": "Salt and black pepper",
       "qty": null,
       "unit": "to taste",
@@ -143,7 +150,7 @@
         1,
         11,
         9,
-        13
+        14
       ]
     },
     {
@@ -157,10 +164,11 @@
       ]
     },
     {
-      "text": "Add the diced potato, the rest of the rice and 1 litre hot water. Bring to a simmer and cook for 10 minutes.",
+      "text": "Add the diced potato, the rest of the rice, 1 tsp salt and 1 litre hot water. Bring to a simmer and cook for 10 minutes.",
       "uses": [
         4,
-        1
+        1,
+        14
       ]
     },
     {
@@ -170,11 +178,12 @@
       ]
     },
     {
-      "text": "Whisk the egg, yoghurt and lemon juice in a bowl, then slowly whisk in 2 ladles of hot soup to temper it.",
+      "text": "Whisk the egg, yoghurt, flour and lemon juice in a bowl, then slowly whisk in 2 ladles of hot soup, a little at a time, to temper it.",
       "uses": [
         6,
         7,
-        8
+        8,
+        13
       ]
     },
     {
@@ -194,7 +203,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (supa topcheta)"
+    "ref": "Checked against Gotvach (https://recepti.gotvach.bg/r-55577-%D0%9A%D0%BB%D0%B0%D1%81%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0_%D1%81%D1%83%D0%BF%D0%B0_%D1%82%D0%BE%D0%BF%D1%87%D0%B5%D1%82%D0%B0_%D1%81%D1%8A%D1%81_%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0)"
   },
   "status": "live",
   "added_by": "claude",

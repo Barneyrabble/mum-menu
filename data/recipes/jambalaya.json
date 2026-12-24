@@ -147,7 +147,7 @@
   ],
   "steps": [
     {
-      "text": "Cut the chicken into bite-size pieces and season with half the paprika and some salt. Slice the sausage into coins.",
+      "text": "Cut the chicken into bite-size pieces and season with half the paprika and some salt. Slice the smoked sausage (already cooked) into coins.",
       "uses": [
         0,
         9,
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "text": "Cover and cook over a low heat for 18 minutes without lifting the lid, until the rice is tender and the chicken has no pink inside.",
+      "text": "Put a tight lid on and cook over the lowest heat for 18 minutes without lifting it, until the rice is tender and the chicken has no pink inside. If the rice is still hard, add a splash of water and cook 5 minutes more.",
       "uses": []
     },
     {
@@ -210,7 +210,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic jambalaya, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/jambalaya/) for rice-to-liquid ratio and method order"
   },
   "status": "live",
   "added_by": "claude",

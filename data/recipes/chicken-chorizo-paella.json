@@ -142,7 +142,7 @@
       ]
     },
     {
-      "text": "Heat the oil in a wide, shallow pan over a medium-high heat. Brown the chicken for 5 minutes, add the chorizo for 2 minutes until it stains the oil red, then lift both out.",
+      "text": "Heat the oil in a wide, shallow pan (about 28 cm) over a medium-high heat. Brown the chicken for 5 minutes, add the chorizo for 2 minutes until it stains the oil red, then lift both out.",
       "uses": [
         13,
         0,
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "text": "Simmer without stirring for 15 minutes, until the rice has absorbed the liquid and the chicken has no pink inside. Scatter the peas over for the last 3 minutes.",
+      "text": "Simmer over a medium-low heat without stirring for 15 minutes, until the rice has absorbed the liquid and the chicken has no pink inside. Scatter the peas over for the last 3 minutes.",
       "uses": [
         7
       ]
@@ -193,7 +193,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken and chorizo paella, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against BBC Good Food Middle East (https://bbcgoodfoodme.com/recipes/chicken-chorizo-paella) for the rice-to-stock ratio and method order"
   },
   "status": "live",
   "added_by": "claude",

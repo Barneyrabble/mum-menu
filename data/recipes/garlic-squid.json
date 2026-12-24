@@ -96,7 +96,7 @@
       ]
     },
     {
-      "text": "Heat a large frying pan over the highest heat until very hot. Add 2 tbsp oil, then half the squid in a single layer. Cook for 1–2 minutes until just opaque and lightly golden. Tip onto a plate and repeat with the rest.",
+      "text": "Heat a large frying pan (about 28 cm) over the highest heat until very hot. Add 2 tbsp oil, then half the squid in a single layer. Cook for 1–2 minutes until just opaque and lightly golden. Tip onto a plate and repeat with the rest.",
       "uses": [
         0,
         6
@@ -136,7 +136,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic quick garlic squid with parsley, lemon & chilli, written from the widely published home-cooking method"
+    "ref": "Compared with Jamie Oliver, Sizzling squid (https://www.jamieoliver.com/recipes/seafood/sizzling-squid/) for squid amount and very-hot-pan timing"
   },
   "status": "live",
   "added_by": "claude",

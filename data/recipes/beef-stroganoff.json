@@ -116,7 +116,7 @@
       ]
     },
     {
-      "text": "Slice the beef into thin strips and season. Sear in the hot oil in two batches for 1–2 minutes each so it stays pink and tender. Lift out.",
+      "text": "Slice the beef into thin strips and pat dry, then season. Sear in the hot oil over a high heat in two batches, 1–2 minutes each, so it stays tender. Lift out.",
       "uses": [
         0,
         9,
@@ -163,7 +163,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (beef stroganoff)"
+    "ref": "Checked against BBC Good Food Middle East (https://bbcgoodfoodme.com/recipes/beef-stroganoff)"
   },
   "status": "live",
   "added_by": "claude",

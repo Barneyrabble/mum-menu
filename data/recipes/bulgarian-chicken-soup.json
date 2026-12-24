@@ -120,7 +120,7 @@
   ],
   "steps": [
     {
-      "text": "Put the chicken in a pot with 1.2 litres cold water, the bay leaf and a good pinch of salt. Bring to a gentle simmer, skimming off the scum, and cook for 30 minutes.",
+      "text": "Put the chicken in a pot with 1.2 litres cold water, the bay leaf and 1 tsp salt. Bring to a gentle simmer, skim off the grey foam, and cook for 30 minutes.",
       "uses": [
         0,
         9,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Whisk the egg, yoghurt and lemon juice in a bowl. Slowly whisk in 2 ladles of hot, not boiling, soup so the egg does not scramble.",
+      "text": "Switch off the heat. Whisk the egg, yoghurt and lemon juice in a bowl, then slowly whisk in 2 ladles of the hot (not boiling) soup, a little at a time, so the egg does not scramble.",
       "uses": [
         5,
         6,
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "text": "Take the soup off the heat and stir the egg mixture in. Do not boil it again or it will split.",
+      "text": "Pour the egg mixture back into the pot, stirring all the time. Do not boil it again or it will split.",
       "uses": [
         5
       ]
@@ -175,7 +175,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (pileshka supa with zastroyka)"
+    "ref": "Checked against Gotvach (https://recepti.gotvach.bg/r-45917-%D0%9F%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%B0_%D1%81%D1%83%D0%BF%D0%B0_%D1%81_%D1%84%D0%B8%D0%B4%D0%B5_%D0%B8_%D0%B7%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0)"
   },
   "status": "live",
   "added_by": "claude",

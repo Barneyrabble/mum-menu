@@ -158,7 +158,7 @@
       ]
     },
     {
-      "text": "Heat a heavy pan until smoking hot. Sear the tuna for 1–2 minutes per side so it stays pink in the middle (cook it longer if you prefer it well done). Rest for 2 minutes. If anyone eating is pregnant, elderly or unwell, cook it 3–4 minutes per side until opaque all the way through.",
+      "text": "Heat a heavy pan until smoking hot. For a steak about 2.5 cm thick, sear it for 1–2 minutes per side so it stays pink in the middle (cook it longer if you prefer it well done). Rest for 2 minutes. If anyone eating is pregnant, elderly or unwell, cook it 3–4 minutes per side until opaque all the way through.",
       "uses": [
         0
       ]
@@ -182,7 +182,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic seared tuna steaks with punchy salsa verde, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats, Tuna steak (https://www.recipetineats.com/tuna-steak/) for searing times"
   },
   "status": "live",
   "added_by": "claude",
