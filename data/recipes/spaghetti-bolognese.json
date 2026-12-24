@@ -159,7 +159,7 @@
       ]
     },
     {
-      "text": "Boil the spaghetti in well-salted water until al dente, keeping a mug of pasta water.",
+      "text": "About 12 minutes before the sauce is ready, boil the spaghetti in well-salted water (a tablespoon of salt for a big pan) until al dente, keeping a mug of pasta water before draining.",
       "uses": [
         1
       ]
@@ -181,7 +181,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (ragu alla bolognese)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/spaghetti-bolognese/)"
   },
   "status": "live",
   "added_by": "claude",

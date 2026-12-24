@@ -148,7 +148,7 @@
       ]
     },
     {
-      "text": "Blitz the soaked chickpeas, onion, 3 garlic cloves, most of the parsley, cumin, coriander and a teaspoon of salt in a food processor to a coarse, crumbly mix. Stir in the flour and baking powder, then chill for 20 minutes.",
+      "text": "Pulse the soaked chickpeas, onion, 3 garlic cloves, most of the parsley, cumin, coriander and a teaspoon of salt in a food processor to a coarse, crumbly mix like damp couscous (not a paste). Stir in the flour and baking powder. It should clump when squeezed; if not, add 1 tbsp water. Chill for 30 minutes.",
       "uses": [
         0,
         1,
@@ -181,13 +181,13 @@
       ]
     },
     {
-      "text": "Shape the falafel mix into 10 to 12 small patties. Heat the oil in a wide frying pan over a medium-high heat.",
+      "text": "Shape the falafel mix into 10 to 12 small patties. Pour the oil into a wide frying pan (about 1 cm deep) and heat over a medium-high heat for 3 minutes, until a pinch of the mix sizzles straight away.",
       "uses": [
         8
       ]
     },
     {
-      "text": "Fry the falafel for 3 to 4 minutes per side until deep golden and crisp, then drain on kitchen paper. Warm the pittas and serve everything together.",
+      "text": "Fry the falafel in 2 or 3 batches, 3 to 4 minutes per side, until deep golden and crisp, then drain on kitchen paper. Warm the pittas and serve everything together.",
       "uses": [
         8,
         14
@@ -204,7 +204,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic falafel and hummus, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/falafel-recipe/)"
   },
   "status": "live",
   "added_by": "claude",

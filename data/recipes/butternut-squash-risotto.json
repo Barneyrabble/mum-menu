@@ -97,7 +97,7 @@
     },
     {
       "name": "Olive oil",
-      "qty": 2,
+      "qty": 3,
       "unit": "tbsp",
       "pantry": true,
       "ebag_product_url": null
@@ -119,7 +119,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 210 °C. Cut the squash into 1.5 cm cubes, toss with half the oil, salt and pepper and roast for 25 minutes until soft and caramelised.",
+      "text": "Heat the oven to 210 °C (190 °C fan). Peel the squash, scoop out the seeds and cut it into 1.5 cm cubes. Toss with 1 tbsp of the oil, salt and pepper, spread on a tray and roast for 25 minutes until soft and caramelised.",
       "uses": [
         0,
         9,
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "text": "Soften the finely chopped onion in the rest of the oil and half the butter for 6 minutes. Add the garlic and the rice and stir for 2 minutes until the grains turn glossy.",
+      "text": "While the squash roasts, soften the finely chopped onion in 1 tbsp of the oil and half the butter for 6 minutes over a medium heat. Add the garlic and the rice and stir for 2 minutes until the grains turn glossy.",
       "uses": [
         2,
         9,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Pour in the wine and let it bubble away. Add the hot stock a ladle at a time, stirring often and waiting until each is absorbed. After 18 to 20 minutes the rice should be tender with a slight bite.",
+      "text": "Pour in the wine and let it bubble until almost gone. Add the hot stock a ladle at a time, stirring often and waiting until each is absorbed before adding the next. After 18 to 20 minutes the rice should be tender with a slight bite.",
       "uses": [
         4,
         5,
@@ -160,10 +160,11 @@
       ]
     },
     {
-      "text": "Fry the sage leaves in a little oil for 30 seconds until crisp. Serve the risotto with the sage and the last of the cheese on top.",
+      "text": "Fry the sage leaves in 1 tbsp oil for 30 seconds until crisp, then lift onto kitchen paper. Serve the risotto with the sage and the last of the cheese on top.",
       "uses": [
         6,
-        8
+        8,
+        9
       ]
     }
   ],
@@ -177,7 +178,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic butternut squash risotto, written from the widely published home-cooking method"
+    "ref": "Checked against BBC Good Food Middle East (https://bbcgoodfoodme.com/recipes/butternut-squash-sage-risotto)"
   },
   "status": "live",
   "added_by": "claude",

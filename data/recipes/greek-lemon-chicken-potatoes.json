@@ -89,7 +89,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Peel the potatoes and cut into thick wedges.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Peel the potatoes and cut into thick wedges about 3–4 cm wide.",
       "uses": [
         1
       ]
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "text": "Roast for 50–60 minutes, stirring the potatoes once, until the skin is golden, the potatoes are tender and the chicken is cooked through (juices clear, 75 °C at the bone).",
+      "text": "Roast for 55–65 minutes, stirring the potatoes once halfway, until the skin is golden, a knife slides easily into the potatoes and the chicken is cooked through (juices run clear, 75 °C at the bone).",
       "uses": [
         0,
         1
@@ -141,7 +141,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (kotopoulo lemonato me patates)"
+    "ref": "Checked against Billy Parisi (https://www.billyparisi.com/greek-lemon-chicken-and-potatoes/)"
   },
   "status": "live",
   "added_by": "claude",

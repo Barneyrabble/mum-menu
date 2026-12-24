@@ -112,7 +112,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Twist the stalks out of the mushrooms and finely chop them. Put the caps gill-side up on a tray, brush with 1 tbsp oil and season.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Wipe the mushrooms clean with kitchen paper, twist the stalks out and finely chop them. Put the caps gill-side up on a tray, brush with 1 tbsp oil and season.",
       "uses": [
         0,
         7,
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "text": "Fry the chopped stalks in 1 tbsp oil for 3 minutes with the crushed garlic and thyme. Add the spinach and cook for 2 minutes until wilted. Squeeze out any liquid.",
+      "text": "Fry the chopped stalks in 1 tbsp oil for 3 minutes with the crushed garlic and thyme. Add the spinach and cook for 2 minutes until wilted. Tip into a sieve and press with a spoon to squeeze out the liquid.",
       "uses": [
         0,
         7,
@@ -167,7 +167,7 @@
   },
   "nutrition_estimate": {
     "kcal": 500,
-    "protein_g": 24,
+    "protein_g": 19,
     "carbs_g": 24,
     "fat_g": 34,
     "fiber_g": 6

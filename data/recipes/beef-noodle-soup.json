@@ -53,7 +53,7 @@
       "qty": 100,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "гъби",
+      "ebag_query": "печурки",
       "ebag_product_url": null
     },
     {
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "text": "Heat the oil in a pan over a medium heat and fry the sliced mushrooms for 4 minutes. Add the garlic and ginger for 1 minute.",
+      "text": "Heat the oil in a large pan over a medium heat and fry the sliced mushrooms for 4 minutes until they start to colour. Add the garlic and ginger for 1 minute.",
       "uses": [
         11,
         3,
@@ -157,13 +157,13 @@
       ]
     },
     {
-      "text": "Cook the noodles in a separate pan of boiling water as per the packet, usually 3 to 4 minutes, then drain and divide between two bowls. No egg noodles? Thin spaghetti works.",
+      "text": "While the broth simmers, cook the noodles in a separate pan of boiling water as the packet says, usually 3 to 4 minutes, then drain and divide between two bowls. No egg noodles? Thin spaghetti works.",
       "uses": [
         1
       ]
     },
     {
-      "text": "Drop the beef into the hot broth for 30 seconds, until just no longer pink, along with the spinach until wilted.",
+      "text": "Bring the broth back to a steady boil. Drop in the beef and the spinach and cook for 30 seconds, until the beef is no longer pink and the spinach has wilted.",
       "uses": [
         0,
         4
@@ -188,7 +188,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic beef noodle soup, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against Canada Beef (https://canadabeef.ca/recipes/beef-noodle-bowl/)"
   },
   "status": "live",
   "added_by": "claude",

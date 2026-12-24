@@ -106,7 +106,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water, covered, over a low heat for 12 minutes, then leave to steam.",
+      "text": "Rinse the rice, then put it in a small pan with 275 ml water and a pinch of salt. Bring to the boil, turn the heat to its lowest, cover and cook for 12 minutes without lifting the lid. Leave covered while you cook.",
       "uses": [
         4
       ]
@@ -156,7 +156,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic pad kra pao, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/thai-basil-chicken/)"
   },
   "nutrition_estimate": {
     "kcal": 760,

@@ -126,7 +126,7 @@
       ]
     },
     {
-      "text": "Add the sliced spring onions, chopped dill, the zest of the lemon, pepper and plenty of salt. Mix gently, shape into 4 fat patties and chill for 15 minutes so they hold together.",
+      "text": "Add the sliced spring onions, chopped dill, the zest of the lemon, pepper and ½ tsp salt. Mix gently, shape into 4 fat patties and chill for 15 minutes so they hold together.",
       "uses": [
         2,
         3,
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "text": "Shallow-fry in the oil over a medium heat for 3–4 minutes a side, until deep golden and hot through the middle.",
+      "text": "Heat the oil in a frying pan over a medium-low to medium heat and shallow-fry the fishcakes for 3–4 minutes a side, until deep golden and hot through the middle.",
       "uses": [
         10
       ]
@@ -167,7 +167,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic salmon fishcakes with crisp crumbs & lemon-caper mayo, written from the widely published home-cooking method"
+    "ref": "Checked against BBC Good Food Middle East (https://www.bbcgoodfoodme.com/recipes/the-best-salmon-fish-cakes)"
   },
   "status": "live",
   "added_by": "claude",

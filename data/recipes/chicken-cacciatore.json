@@ -90,9 +90,9 @@
       "ebag_product_url": null
     },
     {
-      "name": "Fresh rosemary",
-      "qty": 1,
-      "unit": "bunch",
+      "name": "Fresh rosemary sprigs",
+      "qty": 2,
+      "unit": "pc",
       "pantry": false,
       "ebag_query": "розмарин",
       "ebag_product_url": null
@@ -122,7 +122,7 @@
   ],
   "steps": [
     {
-      "text": "Season the chicken and brown it skin-side down in the oil for 8 minutes until deep golden. Turn, brown briefly and lift out.",
+      "text": "Season the chicken and brown it skin-side down in the oil over a medium-high heat for 8 minutes until deep golden. Turn, brown for 1 minute and lift out onto a plate.",
       "uses": [
         0,
         10,
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "text": "In the same pan, cook the sliced onion, pepper and mushrooms for 8 minutes. Add the garlic and rosemary for 1 minute.",
+      "text": "In the same pan (pour off all but about 1 tbsp fat if there is a lot), cook the sliced onion, pepper and mushrooms for 8 minutes. Add the crushed garlic and rosemary for 1 minute.",
       "uses": [
         1,
         2,
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "text": "Add the tomatoes and olives and return the chicken. Cover and simmer gently for 35 minutes.",
+      "text": "Add the tomatoes and olives and return the chicken, skin-side up, with any juices from the plate. Bring to a gentle simmer, cover and cook for 25 minutes.",
       "uses": [
         5,
         7,
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "text": "Uncover for the last 10 minutes so the sauce thickens. The chicken should be tender and cooked through (75 °C, juices clear). Boil the pasta meanwhile.",
+      "text": "Take the lid off and simmer for 10 more minutes so the sauce thickens. At the same time, boil the pasta in salted water as the packet says. The chicken should be tender and cooked through (75 °C, juices clear, no pink near the bone).",
       "uses": [
         9
       ]
@@ -176,7 +176,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (pollo alla cacciatora)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/chicken-cacciatore/)"
   },
   "status": "live",
   "added_by": "claude",

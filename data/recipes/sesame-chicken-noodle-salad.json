@@ -90,14 +90,14 @@
     },
     {
       "name": "Soy sauce",
-      "qty": 3,
+      "qty": 2,
       "unit": "tbsp",
       "pantry": false,
       "ebag_query": "соев сос",
       "ebag_product_url": null
     },
     {
-      "name": "Limes",
+      "name": "Lime",
       "qty": 1,
       "unit": "pc",
       "pantry": false,
@@ -153,7 +153,7 @@
   ],
   "steps": [
     {
-      "text": "Season the chicken with salt and pepper and fry in the oil for 5 to 6 minutes per side until golden and no pink remains (75 °C). Rest for 5 minutes, then shred or slice.",
+      "text": "Season the chicken with salt and pepper and fry in the oil over a medium heat for 6 to 7 minutes per side until golden and no pink remains (cut the thickest part to check, or 75 °C). Rest for 5 minutes, then shred or slice.",
       "uses": [
         0,
         14,
@@ -161,7 +161,7 @@
       ]
     },
     {
-      "text": "Cook the noodles as the packet says, then drain and rinse under cold water so they stay loose.",
+      "text": "While the chicken rests, cook the noodles as the packet says, then drain and rinse under cold water so they stay loose.",
       "uses": [
         1
       ]
@@ -199,7 +199,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic sesame chicken noodle salad, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/noodle-salad-creamy-sesame-peanut-dressing/)"
   },
   "nutrition_estimate": {
     "kcal": 680,

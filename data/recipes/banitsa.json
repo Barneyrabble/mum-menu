@@ -29,7 +29,7 @@
       "qty": 200,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "сирене",
+      "ebag_query": "бяло саламурено сирене",
       "ebag_product_url": null
     },
     {
@@ -72,7 +72,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 190 °C. Melt the butter into the oil and brush a roughly 22 cm round or square tin.",
+      "text": "Heat the oven to 190 °C (170 °C fan). If the filo is frozen, thaw it in the fridge overnight. Melt the butter into the oil and brush a roughly 22 cm round or square tin with some of it.",
       "uses": [
         5,
         4
@@ -88,24 +88,23 @@
       ]
     },
     {
-      "text": "Lay a filo sheet in the tin, scatter a few spoonfuls of filling, then loosely scrunch or fold the next sheet over it. Keep layering, brushing with the oil mixture every couple of sheets.",
+      "text": "Open the filo only now and keep the sheets you are not using under a slightly damp tea towel so they do not dry out. Lay a filo sheet in the tin, scatter a few spoonfuls of filling, then loosely scrunch or fold the next sheet over it. Keep layering, brushing with the oil mixture every couple of sheets, until the filling and all but 2 sheets are used.",
       "uses": [
         0,
-        1
+        4,
+        5
       ]
     },
     {
-      "text": "Finish with a layer of filo, brush with the last of the oil and sprinkle with a few drops of water so the top crisps.",
+      "text": "Finish with the last 2 sheets of filo on top, brush with the last of the oil mixture and sprinkle with a few drops of water so the top crisps.",
       "uses": [
         0,
-        4
+        4,
+        5
       ]
     },
     {
-      "text": "Bake for 30–35 minutes until deep golden and crisp, and the middle is set when you press it.",
-      "uses": [
-        2
-      ]
+      "text": "Bake in the middle of the oven for 30–35 minutes until deep golden and crisp, and the middle feels set when you press it gently."
     },
     {
       "text": "Cool in the tin for 10 minutes, then cut into squares. Best warm with a glass of ayran or yoghurt.",
@@ -124,7 +123,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (banitsa sas sirene)"
+    "ref": "Checked against Recipes From Europe (https://www.recipesfromeurope.com/banitsa/)"
   },
   "status": "live",
   "added_by": "claude",

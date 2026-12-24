@@ -85,7 +85,7 @@
       "qty": 15,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "бадеми",
+      "ebag_query": "бадеми на люспи",
       "ebag_product_url": null
     },
     {
@@ -154,7 +154,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest off the heat.",
+      "text": "Rinse the rice, then put it in a small pan with 275 ml water and a pinch of salt. Bring to the boil, turn the heat to its lowest, cover with a lid and cook for 12 minutes without lifting the lid. Take off the heat and leave it covered for 5 minutes.",
       "uses": [
         7,
         17
@@ -187,7 +187,7 @@
       ]
     },
     {
-      "text": "Add the ground almonds, yoghurt and 150 ml water. Simmer gently for 12 minutes, stirring, until the chicken is cooked through with no pink and the sauce is thick.",
+      "text": "Add the ground almonds and 150 ml water and bring to a gentle simmer, then turn the heat low and stir in the yoghurt a spoonful at a time so it does not split. Simmer gently for 12 minutes, stirring, until the chicken is cooked through with no pink inside and the sauce is thick.",
       "uses": [
         1,
         2,
@@ -216,7 +216,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken korma, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against Jamie Oliver (https://www.jamieoliver.com/recipes/chicken/creamy-chicken-korma)"
   },
   "status": "live",
   "added_by": "claude",

@@ -2,7 +2,7 @@
   "id": "mujadara",
   "title": "Mujadara with deeply crispy onions and garlic yoghurt",
   "subtitle": "Lentils and rice with spiced, dark-fried onions",
-  "time_min": 55,
+  "time_min": 70,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "text": "Stir in the rice, cover and cook on the lowest heat for 15 minutes, until all the water is absorbed and the rice is tender. Rest, covered, for 5 minutes.",
+      "text": "Stir in the rinsed rice, cover and cook on the lowest heat for 15 minutes, until all the water is absorbed and the rice is tender (if the pan looks dry before the rice is soft, add 50 ml hot water). Rest, covered, for 5 minutes.",
       "uses": [
         1
       ]
@@ -152,7 +152,7 @@
   "ebag_list_url": null,
   "nutrition_estimate": {
     "kcal": 780,
-    "protein_g": 32,
+    "protein_g": 26,
     "carbs_g": 118,
     "fat_g": 20,
     "fiber_g": 14

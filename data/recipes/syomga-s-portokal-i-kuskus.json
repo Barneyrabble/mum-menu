@@ -102,7 +102,7 @@
       ]
     },
     {
-      "text": "Pat the salmon dry with kitchen paper and season. Lay it skin-side down in a hot pan with the olive oil.",
+      "text": "Pat the salmon dry with kitchen paper and season. Heat the oil in a frying pan over a medium-high heat and lay the salmon in skin-side down.",
       "uses": [
         0,
         5,
@@ -110,13 +110,13 @@
       ]
     },
     {
-      "text": "Cook for 5 minutes without moving it, until the skin is crisp. Flip and give it 2 more minutes.",
+      "text": "Cook for 5 minutes without moving it, until the skin is crisp. Flip and give it 2 more minutes, until the flesh is opaque and flakes easily.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Lift out the fish. Pour the orange juice and butter into the same pan and stir for 1 minute into a glossy sauce.",
+      "text": "Lift the fish onto plates. Pour the orange juice into the same pan and let it bubble for 2–3 minutes until reduced by about half. Take off the heat and swirl in the butter until you have a glossy sauce.",
       "uses": [
         2,
         4
@@ -145,6 +145,6 @@
     "protein_g": 37,
     "carbs_g": 70,
     "fat_g": 33,
-    "fiber_g": 7
+    "fiber_g": 4
   }
 }

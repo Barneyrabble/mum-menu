@@ -109,7 +109,7 @@
   ],
   "steps": [
     {
-      "text": "For the béchamel, melt 20 g butter, stir in the flour for 1 minute, then whisk in the milk a little at a time. Simmer for 3 to 4 minutes until thick. Season with nutmeg, salt and pepper.",
+      "text": "For the béchamel, melt 20 g of the butter in a small pan over a low heat, stir in the flour for 1 minute, then whisk in the milk a little at a time. Simmer for 3 to 4 minutes, whisking, until thick like soft custard. Season with nutmeg, salt and pepper.",
       "uses": [
         3,
         4,
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "text": "Heat the grill to high. Spread mustard on 2 slices of bread and add ham and half the grated cheese. Top with the other slices.",
+      "text": "Grate the cheese. Heat the grill to high. Spread mustard on 2 slices of bread and add the ham and half the grated cheese. Top with the other slices and press down.",
       "uses": [
         7,
         0,
@@ -134,14 +134,14 @@
       ]
     },
     {
-      "text": "Put the sandwiches on a tray, spoon the béchamel over the tops and scatter with the rest of the cheese.",
+      "text": "Put the sandwiches on a baking tray, spoon the béchamel over the tops and scatter with the rest of the cheese.",
       "uses": [
         2,
         5
       ]
     },
     {
-      "text": "Grill for 4 to 5 minutes until bubbling and flecked with brown. Dress the leaves with the vinegar, oil and a pinch of salt and serve alongside.",
+      "text": "Grill for 4 to 5 minutes, about 15 cm from the heat, until bubbling and flecked with brown. Watch closely as the béchamel burns quickly. While it grills, dress the leaves with the vinegar, oil and a pinch of salt and serve alongside.",
       "uses": [
         8,
         9,
@@ -152,7 +152,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic croque monsieur, written from the widely published home-cooking method"
+    "ref": "Checked against RecipeTin Eats (https://recipetineats.com/croque-monsieur-french-ham-cheese-sandwich)"
   },
   "nutrition_estimate": {
     "kcal": 820,

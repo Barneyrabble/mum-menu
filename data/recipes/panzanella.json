@@ -2,7 +2,7 @@
   "id": "panzanella",
   "title": "Panzanella with roasted peppers and a caper-basil dressing",
   "subtitle": "Tuscan bread salad, juicy tomatoes, sweet peppers and creamy mozzarella",
-  "time_min": 35,
+  "time_min": 45,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -110,13 +110,13 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 220 °C. Roast the whole peppers on a tray for 25 minutes until blistered and soft. Put into a bowl, cover and leave to steam for 10 minutes.",
+      "text": "Heat the oven to 220 °C (200 °C fan). Roast the whole peppers on a tray for 25 minutes until blistered and soft. Put into a bowl, cover and leave to steam for 10 minutes.",
       "uses": [
         1
       ]
     },
     {
-      "text": "Tear the bread into chunks, toss with 2 tbsp oil and salt and bake on a tray for the last 10 minutes until golden at the edges but still a little chewy inside.",
+      "text": "After the peppers have roasted for 15 minutes, tear the bread into chunks, toss with 2 tbsp oil and a pinch of salt and add to the oven on a second tray for the last 10 minutes, until golden at the edges but still a little chewy inside.",
       "uses": [
         0,
         8,
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "text": "Peel and tear the peppers into strips, keeping the juices. Chop the tomatoes, salt them lightly and let them sit for 10 minutes to release their juice.",
+      "text": "Peel the peppers, remove stalks and seeds and tear them into strips, keeping the juices. Chop the tomatoes, salt them lightly and let them sit for 10 minutes to release their juice.",
       "uses": [
         1,
         2,
@@ -156,7 +156,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic panzanella, written from the widely published home-cooking method"
+    "ref": "Checked against Great British Chefs (https://www.greatbritishchefs.com/recipes/panzanella-recipe)"
   },
   "nutrition_estimate": {
     "kcal": 650,

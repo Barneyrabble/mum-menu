@@ -2,7 +2,7 @@
   "id": "italian-wedding-soup",
   "title": "Italian wedding soup with parmesan mini meatballs",
   "subtitle": "Clear garlicky broth, tiny juicy meatballs, tiny pasta and soft greens",
-  "time_min": 45,
+  "time_min": 50,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "text": "Taste for salt and pepper. Ladle into bowls and finish with the rest of the parmesan, grated over the top.",
+      "text": "Taste, then add pepper and only a little salt if needed (the stock cubes are salty). Ladle into bowls and finish with the rest of the parmesan, grated over the top.",
       "uses": [
         3,
         13
@@ -188,7 +188,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Classic Italian wedding soup, written from the widely published home-cooking method"
+    "ref": "Checked against Natasha's Kitchen (https://natashaskitchen.com/italian-wedding-soup/)"
   },
   "nutrition_estimate": {
     "kcal": 540,

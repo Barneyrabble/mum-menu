@@ -2,11 +2,10 @@
   "id": "chicken-sweetcorn-quesadillas",
   "title": "Chicken and sweetcorn quesadillas with lime yoghurt dip",
   "subtitle": "Crisp golden tortillas stuffed with spiced chicken, sweetcorn and melty cheese",
-  "time_min": 25,
+  "time_min": 30,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
-    "quick",
     "inspiration",
     "protein"
   ],
@@ -114,7 +113,7 @@
       ]
     },
     {
-      "text": "Fry in a hot frying pan for 5–6 minutes until golden and cooked through with no pink inside. Tip onto a plate and wipe out the pan.",
+      "text": "Fry in a hot frying pan over a medium-high heat for 5–6 minutes, turning, until golden and cooked through with no pink inside (cut the thickest piece to check). Tip onto a plate and wipe out the pan.",
       "uses": [
         0
       ]
@@ -135,7 +134,7 @@
       ]
     },
     {
-      "text": "Brush the pan with a little oil and fry the quesadillas over a medium heat for 2–3 minutes a side, pressing down, until crisp, golden and the cheese has melted. Do two at a time.",
+      "text": "Brush the pan with a little oil and fry the quesadillas over a medium heat for 2–3 minutes a side, pressing down with a spatula, until crisp, golden and the cheese has melted. Do two at a time and keep the first ones warm on a plate.",
       "uses": [
         7,
         1
@@ -145,7 +144,8 @@
       "text": "Stir the yoghurt with the lime zest and juice and a pinch of salt. Cut the quesadillas into wedges and serve with the dip.",
       "uses": [
         5,
-        6
+        6,
+        10
       ]
     }
   ],

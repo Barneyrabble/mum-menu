@@ -126,7 +126,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 190 °C. Cut the aubergine, courgette, peppers and peeled potatoes into 3 cm chunks. Slice the onion and trim the beans.",
+      "text": "Heat the oven to 190 °C (170 °C fan). Cut the aubergine, courgette, peppers and peeled potatoes into 3 cm chunks. Slice the onion and trim the beans.",
       "uses": [
         0,
         1,
@@ -147,16 +147,13 @@
       ]
     },
     {
-      "text": "Grate the tomatoes over the vegetables, discarding the skins, and add 100 ml water. Stir once.",
+      "text": "Cut each tomato in half and grate it, cut side to the grater, over the vegetables, discarding the skins. Add 100 ml water and stir once.",
       "uses": [
         3
       ]
     },
     {
-      "text": "Cover with foil and bake for 40 minutes.",
-      "uses": [
-        0
-      ]
+      "text": "Cover tightly with foil and bake for 40 minutes."
     },
     {
       "text": "Uncover, stir gently and bake for 25–30 minutes more until a knife slips easily into the potato and the juices have thickened.",

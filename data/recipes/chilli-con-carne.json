@@ -135,7 +135,7 @@
   ],
   "steps": [
     {
-      "text": "Soften the chopped onion and pepper in the oil for 6 minutes. Add the garlic for 1 minute.",
+      "text": "Soften the chopped onion and pepper in the oil over a medium heat for 6 minutes. Add the garlic for 1 minute.",
       "uses": [
         1,
         2,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Add the beef and brown it well, breaking it up, until no pink remains.",
+      "text": "Turn up the heat, add the beef and brown it well, breaking up lumps with a wooden spoon, until no pink remains (about 6–8 minutes).",
       "uses": [
         0
       ]
@@ -159,14 +159,14 @@
       ]
     },
     {
-      "text": "Add the tomatoes and 150 ml water, season, and simmer uncovered for 30 minutes, stirring now and then.",
+      "text": "Add the tomatoes, 150 ml water and ½ tsp salt, bring to a simmer, then turn the heat down and cook uncovered for 30 minutes, stirring now and then.",
       "uses": [
         4,
         13
       ]
     },
     {
-      "text": "Drain and rinse the beans, stir them in and cook for 10 minutes more until the sauce is thick. Meanwhile boil the rice according to the packet.",
+      "text": "Start the rice now: boil it in plenty of salted water as the packet says (usually 12–15 minutes) and drain. At the same time, drain and rinse the beans, stir them into the chilli and cook for 10 minutes more until the sauce is thick.",
       "uses": [
         5,
         7
@@ -189,7 +189,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (chilli con carne)"
+    "ref": "Checked against RecipeTin Eats (https://recipetineats.com/chilli-con-carne/)"
   },
   "status": "live",
   "added_by": "claude",
