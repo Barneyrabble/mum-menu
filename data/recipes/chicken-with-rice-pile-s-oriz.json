@@ -2,7 +2,7 @@
   "id": "chicken-with-rice-pile-s-oriz",
   "title": "Oven chicken and rice with crisp paprika skin",
   "subtitle": "Chicken thighs baked on paprika-red rice with carrot and pepper",
-  "time_min": 75,
+  "time_min": 80,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -105,7 +105,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 200 °C. Season the chicken with salt, pepper and half the paprika, then brown it skin-side down in the oil in an ovenproof pan for 6 minutes. Lift out.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Season the chicken with salt, pepper and half the paprika, then brown it skin-side down in the oil in a wide ovenproof pan (about 28 cm) or a shallow casserole over a medium-high heat for 6 minutes. Lift out.",
       "uses": [
         0,
         6,
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "text": "In the same fat, cook the chopped onion, grated carrot and diced pepper for 6 minutes until soft.",
+      "text": "In the same fat, over a medium heat, cook the chopped onion, grated carrot and diced pepper for 6 minutes until soft.",
       "uses": [
         2,
         3,
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "text": "Cover tightly with foil and bake for 25 minutes. Remove the foil and bake 15 minutes more until the rice has absorbed the liquid and the chicken is cooked through (75 °C in the thickest part, juices clear).",
+      "text": "Cover tightly with a lid or foil and bake for 30 minutes. Remove the cover and bake 15 to 20 minutes more, until the rice has absorbed the liquid, the skin is crisp and the chicken is cooked through (75 °C in the thickest part, juices clear, no pink near the bone).",
       "uses": [
         0
       ]
@@ -157,7 +157,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (pile s oriz, oven-baked chicken and rice)"
+    "ref": "Checked against Balkan Lunch Box (https://balkanlunchbox.com/baked-chicken-and-rice-recipe-pecena-piletina-sa-rizom) and Bylena (https://www.bylena.com/recipe/1108/Oven-Baked-Chicken-and-Rice)"
   },
   "status": "live",
   "added_by": "claude",

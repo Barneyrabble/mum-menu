@@ -2,7 +2,7 @@
   "id": "sarmi-cabbage-rolls",
   "title": "Sarmi with tangy pickled leaves and mint",
   "subtitle": "Pickled cabbage rolls round a paprika pork and rice filling, with cold yoghurt",
-  "time_min": 110,
+  "time_min": 130,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "text": "Simmer very gently, covered, for 1 hour until the rice is tender and the meat is cooked right through. Serve warm with cold yoghurt.",
+      "text": "Bring to a simmer, then cover and cook over the lowest heat for 1 hour 30 minutes, until the leaves are very soft and the rice is tender. Cut one roll in half to check the meat is cooked right through, with no pink. Serve warm with cold yoghurt.",
       "uses": [
         8
       ]
@@ -155,7 +155,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (sarmi with pickled cabbage leaves)"
+    "ref": "Cooking time and packing method checked against Fifteen.net (https://www.fifteen.net/recipes/sarmi)"
   },
   "status": "live",
   "added_by": "claude",

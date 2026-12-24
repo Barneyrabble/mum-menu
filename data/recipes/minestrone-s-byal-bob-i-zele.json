@@ -116,6 +116,12 @@
       "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true
     }
   ],
   "steps": [
@@ -129,7 +135,7 @@
       ]
     },
     {
-      "text": "Soften the onion, carrots and celeriac in 2 tbsp olive oil for 6–7 minutes.",
+      "text": "Heat 2 tbsp of the olive oil in a large pot over a medium heat. Soften the onion, carrots and celeriac for 6–7 minutes.",
       "uses": [
         0,
         1,
@@ -138,15 +144,16 @@
       ]
     },
     {
-      "text": "Add the tomatoes, oregano, 1 litre of water, salt and pepper. Simmer for 10 minutes.",
+      "text": "Add the tomatoes, oregano, stock cube, 1 litre of water, salt and pepper. Bring to the boil, then simmer gently for 10 minutes.",
       "uses": [
         5,
         10,
-        11
+        11,
+        12
       ]
     },
     {
-      "text": "Add the cabbage, drained beans and pasta and simmer for 10 more minutes, until the pasta is tender.",
+      "text": "Add the cabbage, drained beans and pasta and simmer for 10 more minutes, until the pasta is tender and the cabbage is soft.",
       "uses": [
         3,
         4,
@@ -154,7 +161,7 @@
       ]
     },
     {
-      "text": "Meanwhile, slice the baguette, rub the slices with a cut garlic clove, drizzle with olive oil and toast in a pan until crisp.",
+      "text": "While the soup simmers, slice the baguette, rub the slices with a cut garlic clove, drizzle with olive oil and toast in a dry pan over a medium heat for 2 minutes a side until crisp.",
       "uses": [
         8,
         7,
@@ -171,7 +178,7 @@
   "ebag_list_url": null,
   "source": {
     "type": "adapted",
-    "ref": "Italian minestrone with winter veg"
+    "ref": "Simmer times and ratios checked against RecipeTin Eats (https://www.recipetineats.com/minestrone/)"
   },
   "status": "live",
   "added_by": "claude",

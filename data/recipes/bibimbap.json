@@ -128,7 +128,7 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then leave covered.",
+      "text": "Rinse the rice, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, put the lid on, turn the heat to the lowest setting and cook for 12 minutes, then switch off the heat and leave it covered.",
       "uses": [
         1,
         13
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "text": "Cut the carrot into matchsticks and fry in a little oil for 2 minutes, then season with salt and set aside. Repeat with the sliced mushrooms for 4 minutes.",
+      "text": "Cut the carrot into matchsticks and fry in a little oil over a medium-high heat for 2 minutes, then season with salt and set aside. Repeat with the sliced mushrooms for 4 minutes.",
       "uses": [
         2,
         4,
@@ -189,7 +189,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic bibimbap, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/bibimbap/)"
   },
   "status": "live",
   "added_by": "claude",

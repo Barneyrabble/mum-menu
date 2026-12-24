@@ -2,7 +2,7 @@
   "id": "aloo-gobi",
   "title": "Aloo gobi with green chilli and fresh coriander",
   "subtitle": "Dry-spiced potato and cauliflower, a North Indian classic",
-  "time_min": 45,
+  "time_min": 55,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -143,21 +143,14 @@
   ],
   "steps": [
     {
-      "text": "Cook the rice in 300 ml salted water, lid on, over a low heat for 12 minutes. Keep it covered.",
-      "uses": [
-        12,
-        14
-      ]
-    },
-    {
-      "text": "Cut the potatoes into 2 cm cubes and the cauliflower into small florets.",
+      "text": "Cut the potatoes into 2 cm cubes and the cauliflower into small florets about 3 cm wide.",
       "uses": [
         0,
         1
       ]
     },
     {
-      "text": "Heat the oil in a wide pan with a lid and sizzle the cumin seeds for 20 seconds. Add the chopped onion and cook for 8 minutes until golden.",
+      "text": "Heat the oil in a wide pan with a lid over a medium heat. Add the cumin seeds and let them sizzle for 20 seconds, then add the chopped onion and cook for 8 minutes, stirring now and then, until golden.",
       "uses": [
         11,
         7,
@@ -165,7 +158,7 @@
       ]
     },
     {
-      "text": "Stir in the garlic, ginger, sliced chilli, turmeric and ground coriander for 1 minute, then add the chopped tomatoes and cook for 4 minutes until they break down.",
+      "text": "Stir in the garlic, ginger, sliced chilli, turmeric and ground coriander for 1 minute, then add the chopped tomatoes and cook for 4 minutes, until they break down into a thick paste.",
       "uses": [
         4,
         5,
@@ -176,7 +169,7 @@
       ]
     },
     {
-      "text": "Add the potatoes, cauliflower, 100 ml water and 1 teaspoon of salt. Cover and cook on a low heat for 20 minutes, stirring gently, until the potatoes are tender.",
+      "text": "Add the potatoes, cauliflower, 100 ml water and 1 teaspoon of salt. Cover, turn the heat to low and cook for 20 minutes, stirring gently now and then, until a knife slides easily into the potato.",
       "uses": [
         0,
         1,
@@ -184,7 +177,14 @@
       ]
     },
     {
-      "text": "Uncover and cook for 3 minutes to dry it off. Stir in the garam masala and half the chopped coriander, and serve with the rice and the rest of the coriander.",
+      "text": "After the vegetables have been cooking for 10 minutes, start the rice. Rinse it, then put it in a small pan with 300 ml water and a pinch of salt. Bring to the boil, put the lid on, turn the heat to the lowest setting and cook for 12 minutes. Switch off the heat and leave it covered for 5 minutes.",
+      "uses": [
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Uncover the vegetables and cook for 3 minutes to dry them off. Stir in the garam masala and half the chopped coriander, and serve with the rice and the rest of the coriander.",
       "uses": [
         10,
         13,

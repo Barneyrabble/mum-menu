@@ -2,7 +2,7 @@
   "id": "chicken-satay",
   "title": "Chicken satay with silky peanut sauce",
   "subtitle": "Turmeric-spiced grilled skewers with a glossy, sweet-salty peanut sauce and rice",
-  "time_min": 40,
+  "time_min": 55,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -133,7 +133,7 @@
   ],
   "steps": [
     {
-      "text": "Slice the chicken into long strips. Mix with 1 tbsp soy sauce, the turmeric, cumin, coriander, 1 crushed garlic clove and the oil. Leave for 15 minutes, soaking 6 wooden skewers in water meanwhile.",
+      "text": "Slice the chicken into long strips about 2 cm wide. Mix with 1 tbsp soy sauce, the turmeric, cumin, coriander, 1 crushed garlic clove and the oil. Leave for 30 minutes. Meanwhile, put 6 wooden skewers in water to soak for 30 minutes, so they do not burn.",
       "uses": [
         0,
         3,
@@ -145,14 +145,7 @@
       ]
     },
     {
-      "text": "Start the rice in 300 ml salted water with a lid on, over a low heat, for 12 minutes, then rest.",
-      "uses": [
-        6,
-        14
-      ]
-    },
-    {
-      "text": "For the sauce, warm the peanut butter, coconut milk, remaining soy sauce, honey, remaining garlic, chilli flakes and the juice of half the lime in a small pan over a low heat. Whisk for 3 minutes until smooth and thick, adding a splash of water if needed.",
+      "text": "For the sauce, put the peanut butter, coconut milk, remaining soy sauce, honey, remaining garlic, chilli flakes and the juice of half the lime in a small pan over a low heat. Whisk for 3 minutes until smooth and thick, adding a splash of water if needed. Take off the heat and set aside.",
       "uses": [
         1,
         2,
@@ -164,19 +157,26 @@
       ]
     },
     {
-      "text": "Thread the chicken onto the skewers, concertina-style.",
+      "text": "Thread the chicken onto the skewers, concertina-style. Heat the grill to its highest setting.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Cook under a hot grill or on a griddle pan for 4 minutes a side until charred at the edges and cooked through with no pink.",
+      "text": "Rinse the rice, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, put the lid on, turn the heat to the lowest setting and cook for 12 minutes, then switch off the heat and leave it covered.",
+      "uses": [
+        6,
+        14
+      ]
+    },
+    {
+      "text": "Grill the skewers about 10 cm from the heat for 4 to 5 minutes a side, until charred at the edges and cooked through with no pink and clear juices. Cut one open to check.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Slice the cucumber and dress with the juice of the remaining lime and a pinch of salt. Serve the skewers with rice, cucumber and the warm peanut sauce.",
+      "text": "Slice the cucumber and dress with the juice of the remaining lime half and a pinch of salt. Warm the peanut sauce gently, adding a splash of water if it has thickened. Serve the skewers with rice, cucumber and the sauce.",
       "uses": [
         7,
         4,
@@ -196,7 +196,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic chicken satay, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Checked against Once Upon a Chef (https://www.onceuponachef.com/recipes/chicken-satay.html); RecipeTin Eats' satay (https://www.recipetineats.com/chicken-satay/) uses a different, skewer-free method"
   },
   "status": "live",
   "added_by": "claude",

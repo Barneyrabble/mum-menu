@@ -2,7 +2,7 @@
   "id": "kavarma",
   "title": "Kavarma pork pot with paprika-wine gravy",
   "subtitle": "Slow-cooked pork, peppers and mushrooms in a deep, sticky paprika gravy",
-  "time_min": 105,
+  "time_min": 130,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -115,6 +115,14 @@
       "unit": "to taste",
       "pantry": true,
       "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread, to serve",
+      "qty": "1/2",
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
     }
   ],
   "steps": [
@@ -140,7 +148,7 @@
       ]
     },
     {
-      "text": "Return the pork and add the carrot, the pepper in chunks, the grated tomatoes, savory, bay leaf and 200 ml water. Cover and simmer gently for 1 hour.",
+      "text": "Return the pork and add the carrot, the pepper in chunks, the grated tomatoes, savory, bay leaf and 200 ml water. Cover and simmer very gently over a low heat for 1 hour 30 minutes, stirring now and then, until the pork is almost tender.",
       "uses": [
         0,
         3,
@@ -157,9 +165,10 @@
       ]
     },
     {
-      "text": "Taste, adjust the salt, and serve with crusty bread or boiled potatoes.",
+      "text": "Taste, adjust the salt, and serve with the bread or boiled potatoes.",
       "uses": [
-        11
+        11,
+        12
       ]
     }
   ],

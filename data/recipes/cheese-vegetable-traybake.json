@@ -2,7 +2,7 @@
   "id": "cheese-vegetable-traybake",
   "title": "Halloumi and vegetable traybake with lemon and oregano",
   "subtitle": "Charred cheese, sweet roasted veg and crisp potatoes on one tray",
-  "time_min": 50,
+  "time_min": 55,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -121,7 +121,7 @@
   ],
   "steps": [
     {
-      "text": "Heat the oven to 220 °C. Halve the potatoes, toss with half the oil, salt and pepper on a large tray and roast for 15 minutes.",
+      "text": "Heat the oven to 220 °C (200 °C fan). Halve the potatoes, toss with half the oil, salt and pepper on a large tray (or two, so nothing is crowded) and roast for 15 minutes.",
       "uses": [
         1,
         9,
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "text": "Cut the halloumi into thick slabs. Add them to the tray with the cherry tomatoes. Roast for 12 to 15 minutes until the cheese is golden and the tomatoes burst. (With sirene instead, add it in the last 8 minutes; it will soften rather than hold its shape.)",
+      "text": "Cut the halloumi into thick slabs. Add them to the tray with the cherry tomatoes. Roast for 10 to 12 minutes until the cheese is golden and the tomatoes have burst. (With sirene instead, add it in the last 8 minutes; it will soften rather than hold its shape.)",
       "uses": [
         0,
         5
@@ -165,7 +165,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic halloumi and roasted vegetable traybake, written from the widely published home-cooking method"
+    "ref": "Checked against Olive Magazine (https://olivemagazine.com/recipes/vegetarian/halloumi-and-mediterranean-veg-traybake)"
   },
   "status": "live",
   "added_by": "claude",

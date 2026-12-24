@@ -156,7 +156,7 @@
       ]
     },
     {
-      "text": "In the same pot fry the bacon until crisp. Add the peeled whole onions and cook 5 minutes until coloured, then the garlic and tomato purée for 1 minute. Stir in the flour.",
+      "text": "In the same pot fry the bacon until crisp, then lift it out onto a plate and keep it for the end. Add the peeled whole onions and cook 5 minutes until coloured, then the garlic and tomato purée for 1 minute. Stir in the flour.",
       "uses": [
         1,
         3,
@@ -191,11 +191,12 @@
       ]
     },
     {
-      "text": "Pick out the bay leaves, scatter with chopped parsley and serve with the potatoes.",
+      "text": "Pick out the bay leaves, scatter with the crisp bacon and chopped parsley and serve with the potatoes.",
       "uses": [
         7,
         8,
-        12
+        12,
+        1
       ]
     }
   ],

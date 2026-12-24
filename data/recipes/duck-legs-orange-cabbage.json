@@ -2,7 +2,7 @@
   "id": "duck-legs-orange-cabbage",
   "title": "Crisp roast duck legs with orange & spiced red cabbage",
   "subtitle": "Rendered-fat crisp skin, sticky orange glaze and sweet-sharp braised cabbage",
-  "time_min": 130,
+  "time_min": 120,
   "difficulty": "medium",
   "servings": 2,
   "tags": [
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "text": "Mix the honey with the juice and zest of the second orange. Raise the oven to 220 °C (200 °C fan), brush the duck with the glaze, and roast for 15 minutes until the skin is deep mahogany and crisp, and the meat pulls from the bone (at least 75 °C).",
+      "text": "Mix the honey with the juice and zest of the second orange. Raise the oven to 220 °C (200 °C fan), brush the duck with the glaze, and roast for 15 minutes until the skin is deep golden-brown and crisp, the juices run clear and the meat pulls easily from the bone (at least 75 °C in the thickest part).",
       "uses": [
         0,
         2,
@@ -160,7 +160,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic crisp roast duck legs with orange & spiced red cabbage, written from the widely published home-cooking method"
+    "ref": "Red cabbage and glaze approach checked against Great British Chefs (https://www.greatbritishchefs.com/recipes/roasted-glazed-duck-recipe); duck-leg timings from standard slow-roast practice"
   },
   "status": "live",
   "added_by": "claude",

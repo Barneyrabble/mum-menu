@@ -185,7 +185,7 @@
       ]
     },
     {
-      "text": "Stir in the tomato purée, soy sauce and thyme, then tip in the lentils with their liquid and the peas. Simmer for 5 minutes until thick, then spoon into a small baking dish. Heat the oven to 200 °C.",
+      "text": "Stir in the tomato purée, soy sauce and thyme, then tip in the lentils with their liquid and the peas. Simmer for 5 minutes until thick, then spoon into a baking dish. Heat the oven to 200 °C (180 °C fan).",
       "uses": [
         6,
         7,
@@ -220,7 +220,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic lentil shepherd's pie, written from the widely published home-cooking method"
+    "ref": "Checked against Two Spoons (https://www.twospoons.ca/vegan-shepherds-pie/)"
   },
   "status": "live",
   "added_by": "claude",

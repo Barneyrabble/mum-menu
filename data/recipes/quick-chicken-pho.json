@@ -85,12 +85,12 @@
       "qty": 1,
       "unit": "pc",
       "pantry": false,
-      "ebag_query": "лют червен пипер",
+      "ebag_query": "люти чушки",
       "ebag_product_url": null
     },
     {
       "name": "Soy sauce",
-      "qty": 2,
+      "qty": 1,
       "unit": "tbsp",
       "pantry": false,
       "ebag_query": "соев сос",
@@ -100,15 +100,17 @@
       "name": "Star anise",
       "qty": 2,
       "unit": "pc",
-      "pantry": true,
-      "ebag_product_url": null
+      "pantry": false,
+      "ebag_product_url": null,
+      "ebag_query": "звезден анасон"
     },
     {
       "name": "Cinnamon stick",
       "qty": 1,
       "unit": "pc",
-      "pantry": true,
-      "ebag_product_url": null
+      "pantry": false,
+      "ebag_product_url": null,
+      "ebag_query": "канела пръчица"
     },
     {
       "name": "Chicken stock cube",
@@ -140,7 +142,7 @@
       ]
     },
     {
-      "text": "Put the onion, sliced ginger, star anise, cinnamon, stock cubes and 800 ml water in a pan. Bring to the boil, add the whole chicken breasts and simmer gently for 15 minutes with a lid ajar.",
+      "text": "Put the onion, sliced ginger, star anise, cinnamon, stock cubes and 800 ml water in a pan. Bring to the boil, add the whole chicken breasts, turn the heat down and simmer gently for 15 minutes with the lid slightly open.",
       "uses": [
         2,
         3,
@@ -151,19 +153,19 @@
       ]
     },
     {
-      "text": "Soak or boil the noodles as the packet says, drain and divide between two deep bowls. No rice noodles? Use thin vermicelli (фиде) cooked in the broth for 3 minutes.",
+      "text": "While the chicken simmers, put the noodles in a bowl, cover with just-boiled water and leave for the time on the packet (usually 5–8 minutes), then drain and divide between two deep bowls. No rice noodles? Use thin vermicelli (фиде) cooked in the broth for 3 minutes.",
       "uses": [
         1
       ]
     },
     {
-      "text": "Lift out the chicken, check it is white right through with no pink, and shred it with two forks.",
+      "text": "Lift out the chicken, cut one piece open to check it is white right through with no pink, and shred it with two forks.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Strain the broth, then season with the soy sauce, sugar, a squeeze of lime and salt to taste.",
+      "text": "Strain the broth, then season with the soy sauce, sugar and a squeeze of lime. Taste, and add salt only if needed.",
       "uses": [
         8,
         12,
@@ -183,8 +185,8 @@
   ],
   "ebag_list_url": null,
   "nutrition_estimate": {
-    "kcal": 430,
-    "protein_g": 42,
+    "kcal": 410,
+    "protein_g": 34,
     "carbs_g": 52,
     "fat_g": 5,
     "fiber_g": 3

@@ -123,7 +123,7 @@
       ]
     },
     {
-      "text": "Soften the chopped onion, diced carrot and garlic in the oil for 6 minutes without browning.",
+      "text": "Heat the oil in a large pot over a medium heat. Soften the chopped onion, diced carrot and garlic for 6 minutes without browning.",
       "uses": [
         1,
         2,
@@ -132,7 +132,7 @@
       ]
     },
     {
-      "text": "Add the lentils, grated tomato, bay leaf and 800 ml water. Bring to the boil, then simmer gently for 30 minutes until the lentils are soft and starting to break down.",
+      "text": "Add the lentils, grated tomato, bay leaf and 800 ml water. Bring to the boil, then turn the heat down and simmer gently, half covered, for 30 minutes until the lentils are soft and starting to break down.",
       "uses": [
         0,
         3,
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "text": "Melt the butter until foaming, take it off the heat and stir in the paprika and mint for 10 seconds. Do not let the paprika burn.",
+      "text": "In a small pan over a low heat, melt the butter until foaming, take it off the heat and stir in the paprika and mint for 10 seconds. Do not let the paprika burn, or it turns bitter.",
       "uses": [
         8,
         6,
@@ -171,7 +171,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (leshta chorba)"
+    "ref": "Checked against Bulgarian Wine (https://bulgarianwine.com/?p=10503)"
   },
   "status": "live",
   "added_by": "claude",

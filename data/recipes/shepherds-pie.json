@@ -168,7 +168,7 @@
       ]
     },
     {
-      "text": "Heat the oven to 200 °C. Drain the potatoes, mash them with the butter, milk, salt and pepper until smooth.",
+      "text": "Heat the oven to 200 °C (180 °C fan). Drain the potatoes, mash them with the butter, milk, salt and pepper until smooth.",
       "uses": [
         10,
         11
@@ -197,7 +197,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic home version, written from standard published methods (shepherd's pie with lamb)"
+    "ref": "Checked against RecipeTin Eats (https://www.recipetineats.com/shepherds-pie/)"
   },
   "status": "live",
   "added_by": "claude",

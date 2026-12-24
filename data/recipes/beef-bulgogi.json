@@ -2,7 +2,7 @@
   "id": "beef-bulgogi",
   "title": "Beef bulgogi with a sticky-sweet pear marinade",
   "subtitle": "Thin-sliced beef, quickly seared in a garlicky soy glaze, piled on rice",
-  "time_min": 40,
+  "time_min": 60,
   "difficulty": "easy",
   "servings": 2,
   "tags": [
@@ -21,7 +21,7 @@
       "qty": 300,
       "unit": "g",
       "pantry": false,
-      "ebag_query": "говеждо бонфиле",
+      "ebag_query": "говеждо румстек",
       "ebag_product_url": null
     },
     {
@@ -112,13 +112,13 @@
   ],
   "steps": [
     {
-      "text": "Freeze the steak for 20 minutes so it is easy to slice, then cut it as thinly as you can against the grain.",
+      "text": "Put the steak in the freezer for 20 minutes so it is firm and easy to slice, then cut it into slices as thin as you can (about 3 mm), cutting across the grain.",
       "uses": [
         0
       ]
     },
     {
-      "text": "Grate the pear and mix with the soy sauce, sugar, crushed garlic, sesame oil (or 1 tbsp sunflower oil plus extra sesame seeds) and a grind of pepper. Toss in the beef and marinate for 20 minutes. Apple works if you have no pear.",
+      "text": "Grate the pear and mix it with the soy sauce, sugar, crushed garlic, sesame oil (or 1 tbsp sunflower oil plus extra sesame seeds) and a grind of pepper. Stir in the beef and leave it for 30 minutes. Apple works if you have no pear.",
       "uses": [
         1,
         2,
@@ -130,7 +130,7 @@
       ]
     },
     {
-      "text": "Meanwhile, cook the rice in 300 ml water with a pinch of salt and a lid on, over a low heat, for 12 minutes, then rest.",
+      "text": "While the beef marinates, rinse the rice, then put it in a pan with 300 ml water and a pinch of salt. Bring to the boil, put the lid on, turn the heat to the lowest setting and cook for 12 minutes, then switch off the heat and leave it covered for 5 minutes.",
       "uses": [
         6,
         11
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "text": "Heat the oil in a large pan until smoking. Fry the beef in two batches for 2 minutes each, until caramelised at the edges and cooked through. Do not crowd the pan.",
+      "text": "Heat the oil in a large heavy pan over a high heat for 2 minutes, until a drop of water sizzles at once. Fry the beef in two batches for 2 minutes each, until browned at the edges and no pink is left. Do not crowd the pan.",
       "uses": [
         10,
         0
@@ -170,7 +170,7 @@
   },
   "source": {
     "type": "adapted",
-    "ref": "Classic beef bulgogi, written from the widely published home-cooking method (not checked line by line against a specific source)"
+    "ref": "Marinade ratios checked against RecipeTin Eats (https://www.recipetineats.com/korean-beef-bulgogi/, mince version); slicing and pear-marinade method from search results of Just One Cookbook, Damn Delicious and Maangchi (pages not opened)"
   },
   "status": "live",
   "added_by": "claude",
