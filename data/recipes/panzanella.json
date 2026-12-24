@@ -1,0 +1,171 @@
+{
+  "id": "panzanella",
+  "title": "Panzanella with roasted peppers and a caper-basil dressing",
+  "subtitle": "Tuscan bread salad, juicy tomatoes, sweet peppers and creamy mozzarella",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Stale ciabatta or country bread",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "хляб чиабата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red peppers",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ripe tomatoes",
+      "qty": 500,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Capers",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "каперси",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh basil",
+      "qty": 1,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "босилек",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mozzarella",
+      "qty": 125,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "моцарела",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 220 °C. Roast the whole peppers on a tray for 25 minutes until blistered and soft. Put into a bowl, cover and leave to steam for 10 minutes.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Tear the bread into chunks, toss with 2 tbsp oil and salt and bake on a tray for the last 10 minutes until golden at the edges but still a little chewy inside.",
+      "uses": [
+        0,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Peel and tear the peppers into strips, keeping the juices. Chop the tomatoes, salt them lightly and let them sit for 10 minutes to release their juice.",
+      "uses": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "text": "Blitz or chop the basil with the capers, crushed garlic, 2 tbsp oil and the vinegar to make a loose dressing.",
+      "uses": [
+        5,
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Toss the bread with the tomatoes, peppers, thinly sliced onion and dressing. Leave for 10 minutes to soak. Tear the mozzarella over the top and finish with pepper and basil leaves.",
+      "uses": [
+        0,
+        2,
+        1,
+        3,
+        7,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic panzanella; cross-checked with Jamie Oliver and Bon Appétit"
+  },
+  "nutrition_estimate": {
+    "kcal": 650,
+    "protein_g": 22,
+    "carbs_g": 62,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

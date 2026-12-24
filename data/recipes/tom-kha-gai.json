@@ -1,0 +1,171 @@
+{
+  "id": "tom-kha-gai",
+  "title": "Tom kha gai with lemongrass, lime and fresh chilli",
+  "subtitle": "Creamy coconut broth with tender chicken, mushrooms and a sharp lime finish",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thigh fillets",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета без кост",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "кокосово мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemongrass stalks",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимонена трева",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh ginger",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "джинджифил",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mushrooms",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fish sauce",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "рибен сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Limes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Trim the lemongrass and bash the stalks with a rolling pin, then cut them into 3 pieces. Slice the ginger into coins. Slice the chicken into thin strips.",
+      "uses": [
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "text": "Pour the coconut milk into a pan with 300 ml water and the stock cube. Add the lemongrass and ginger and bring to a gentle simmer for 8 minutes so the broth smells fragrant.",
+      "uses": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Add the chicken and halved mushrooms. Simmer gently for 8 to 10 minutes until the chicken is cooked through with no pink in the middle.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Take off the heat and stir in the fish sauce, the sugar and the juice of the lime. Taste: it should be creamy, salty and sour. Add more lime if you like.",
+      "uses": [
+        6,
+        10,
+        7
+      ]
+    },
+    {
+      "text": "Ladle into bowls and top with sliced chilli and torn coriander. Leave the lemongrass and ginger pieces on the side of the bowl. They are for flavour, not for eating. (No lemongrass? Use 2 strips of lemon zest.)",
+      "uses": [
+        8,
+        9,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic tom kha gai; cross-checked with RecipeTin Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 520,
+    "protein_g": 33,
+    "carbs_g": 12,
+    "fat_g": 36,
+    "fiber_g": 2
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

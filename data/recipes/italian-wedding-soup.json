@@ -1,0 +1,203 @@
+{
+  "id": "italian-wedding-soup",
+  "title": "Italian wedding soup with parmesan mini meatballs",
+  "subtitle": "Clear garlicky broth, tiny juicy meatballs, tiny pasta and soft greens",
+  "time_min": 45,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Mixed pork and beef mince",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма смесена",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery stalk",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина стебло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cubes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small soup pasta (ditalini or fide)",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фиде",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак бейби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the mince, egg, breadcrumbs, half the parmesan, 1 grated garlic clove, the chopped parsley, salt and pepper. Roll into 20 or so small balls the size of a cherry tomato.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11,
+        13
+      ]
+    },
+    {
+      "text": "Heat the oil in a large pan. Brown the meatballs in batches for 3 minutes, turning, then lift them out. They do not need to be cooked through yet.",
+      "uses": [
+        12,
+        0
+      ]
+    },
+    {
+      "text": "In the same pan, soften the diced onion, carrot and celery for 6 minutes. Add the remaining crushed garlic for 30 seconds.",
+      "uses": [
+        5,
+        6,
+        7,
+        4
+      ]
+    },
+    {
+      "text": "Dissolve the stock cubes in 900 ml boiling water and pour in. Return the meatballs and simmer for 10 minutes until they are cooked through with no pink inside.",
+      "uses": [
+        8,
+        0
+      ]
+    },
+    {
+      "text": "Add the pasta and simmer for 6 to 8 minutes until tender, then stir in the spinach until it wilts, about 1 minute.",
+      "uses": [
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Taste for salt and pepper. Ladle into bowls and finish with the rest of the parmesan, grated over the top.",
+      "uses": [
+        3,
+        13
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Italian wedding soup; cross-checked with RecipeTin Eats and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 540,
+    "protein_g": 36,
+    "carbs_g": 40,
+    "fat_g": 25,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

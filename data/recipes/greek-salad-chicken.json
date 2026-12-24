@@ -1,0 +1,187 @@
+{
+  "id": "greek-salad-chicken",
+  "title": "Greek salad with lemon-oregano chicken and warm pitta",
+  "subtitle": "Juicy chicken, crunchy veg, salty feta and olives with a sharp oregano dressing",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried oregano",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Kalamata olives",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "маслини каламата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Pitta breads",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "питки пита",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the chicken breast horizontally into 2 thinner steaks. Rub with the lemon zest, half the oregano, the crushed garlic, 1 tbsp oil, salt and pepper. Leave for 10 minutes.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "text": "Heat a griddle or frying pan until hot. Cook the chicken for 4 to 5 minutes per side until golden and no pink remains in the middle.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Cut the cucumber and tomatoes into chunks and slice the red onion thinly. Put in a bowl with the olives.",
+      "uses": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Whisk the remaining oil with the vinegar, a squeeze of lemon and the rest of the oregano. Toss through the salad and top with big slabs of feta.",
+      "uses": [
+        4,
+        11,
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Warm the pittas in the pan or toaster. Rest the chicken for 3 minutes, slice it and lay it over the salad. Serve with the pitta.",
+      "uses": [
+        10,
+        0
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Greek salad with grilled chicken; cross-checked with BBC Good Food and Jamie Oliver"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 48,
+    "carbs_g": 48,
+    "fat_g": 32,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

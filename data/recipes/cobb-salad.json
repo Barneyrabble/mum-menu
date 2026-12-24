@@ -1,0 +1,179 @@
+{
+  "id": "cobb-salad",
+  "title": "Chicken & avocado Cobb with creamy blue cheese dressing",
+  "subtitle": "Crisp bacon, jammy eggs, avocado and juicy chicken in tidy rows",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Streaky bacon rashers",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "бекон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Avocado",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "авокадо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cos or iceberg lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "айсберг салата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Blue cheese",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "синьо сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Greek yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко гръцко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the eggs for 9 minutes, cool in cold water, then peel and slice.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Season the chicken and fry in the oil for 5 to 6 minutes per side until golden and no pink remains (75 °C). Rest 5 minutes and slice.",
+      "uses": [
+        0,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Fry the bacon until crisp, drain on kitchen paper and crumble.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Mash half the blue cheese into the yoghurt with a squeeze of lemon, 1 tbsp water and pepper to make a thick, tangy dressing.",
+      "uses": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Shred the lettuce onto a platter. Lay rows of chicken, bacon, eggs, diced tomato and sliced avocado on top, with the spring onions and the rest of the blue cheese crumbled over. Spoon on the dressing.",
+      "uses": [
+        5,
+        0,
+        2,
+        4,
+        3,
+        9,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Cobb salad; cross-checked with RecipeTin Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 760,
+    "protein_g": 56,
+    "carbs_g": 20,
+    "fat_g": 50,
+    "fiber_g": 9
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

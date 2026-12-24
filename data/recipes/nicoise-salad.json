@@ -1,0 +1,178 @@
+{
+  "id": "nicoise-salad",
+  "title": "Niçoise salad with a punchy anchovy-Dijon dressing",
+  "subtitle": "Tuna, jammy eggs, new potatoes, green beans and olives, all in one bowl",
+  "time_min": 35,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Baby potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи малки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен фасул",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tuna in olive oil (tin)",
+      "qty": 160,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "риба тон в зехтин",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black olives",
+      "qty": 40,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "маслини черни",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Little gem or soft lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "зелена салата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Anchovy fillets",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "аншоа",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the potatoes in salted water for 15 to 18 minutes until a knife slides in, adding the green beans for the last 4 minutes. Drain, halve the potatoes and cool a little.",
+      "uses": [
+        0,
+        1,
+        11
+      ]
+    },
+    {
+      "text": "Lower the eggs into boiling water for 7 minutes for a jammy middle. Cool under cold water, peel and halve.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Mash the anchovies to a paste in a bowl and whisk in the mustard, vinegar and olive oil. Season with pepper. It will be salty already.",
+      "uses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Toss the warm potatoes and beans in half the dressing so they soak it up.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Arrange the lettuce, wedged tomatoes, potatoes, beans, eggs and olives on plates. Flake over the drained tuna and drizzle with the remaining dressing.",
+      "uses": [
+        6,
+        4,
+        2,
+        5,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Niçoise salad; cross-checked with Serious Eats and Bon Appétit"
+  },
+  "nutrition_estimate": {
+    "kcal": 610,
+    "protein_g": 38,
+    "carbs_g": 38,
+    "fat_g": 31,
+    "fiber_g": 7
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

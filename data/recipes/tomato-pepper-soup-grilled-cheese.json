@@ -1,0 +1,193 @@
+{
+  "id": "tomato-pepper-soup-grilled-cheese",
+  "title": "Roasted tomato & pepper soup with mustardy cheese toasties",
+  "subtitle": "Sweet roasted veg soup and golden toasties for dunking",
+  "time_min": 50,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Ripe tomatoes",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red peppers",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 3,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sliced bread",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб тостер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mature cheddar (or kashkaval)",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чедър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 210 °C. Quarter the tomatoes, deseed and quarter the peppers, wedge the onion and leave the garlic in its skins. Tip onto a tray with the oil, thyme, salt and pepper.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "text": "Roast for 30 to 35 minutes until soft and charred at the edges.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Squeeze the garlic out of its skins into a pan with the roasted veg and all the juices. Add 400 ml boiling water, the stock cube and the sugar. Simmer for 5 minutes.",
+      "uses": [
+        3,
+        6,
+        7,
+        1
+      ]
+    },
+    {
+      "text": "Blitz with a stick blender until smooth, then taste and season. Keep warm.",
+      "uses": [
+        12
+      ]
+    },
+    {
+      "text": "Spread mustard on 2 slices of bread, top with the grated cheese and the other slices. Butter the outsides.",
+      "uses": [
+        8,
+        10,
+        9,
+        11
+      ]
+    },
+    {
+      "text": "Fry the sandwiches in a pan over a medium heat for 3 minutes per side, until deep gold and the cheese oozes. Cut into fingers and serve with the soup for dunking.",
+      "uses": [
+        8,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic roasted tomato soup with grilled cheese; cross-checked with BBC Good Food and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 24,
+    "carbs_g": 66,
+    "fat_g": 31,
+    "fiber_g": 9
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

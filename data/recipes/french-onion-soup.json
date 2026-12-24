@@ -1,0 +1,188 @@
+{
+  "id": "french-onion-soup",
+  "title": "French onion soup with a bubbling Gruyère crouton lid",
+  "subtitle": "Slow-caramelised onions, a splash of wine and a molten cheesy toast on top",
+  "time_min": 80,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Onions",
+      "qty": 800,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sugar",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dry white wine",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "бяло вино сухо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Beef stock cubes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh thyme",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "мащерка прясна",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baguette",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "багета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Gruyère (or Emmental)",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене грюер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the onions and slice them thinly. Melt the butter with the oil in a wide heavy pan over a medium heat.",
+      "uses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Add the onions with a good pinch of salt and the sugar. Cook for 35 to 40 minutes, stirring every few minutes, until they are deep amber and jammy. Splash in water if they catch.",
+      "uses": [
+        0,
+        3,
+        12
+      ]
+    },
+    {
+      "text": "Stir in the crushed garlic and the flour and cook for 1 minute. Pour in the wine, scrape up the sticky bits and let it bubble away by half.",
+      "uses": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Dissolve the stock cubes in 700 ml boiling water and add it with the thyme and bay leaf. Simmer gently for 20 minutes, then fish out the herbs and season with pepper.",
+      "uses": [
+        7,
+        8,
+        9,
+        12
+      ]
+    },
+    {
+      "text": "Heat the grill to high. Toast 4 baguette slices on both sides and grate the cheese.",
+      "uses": [
+        10,
+        11
+      ]
+    },
+    {
+      "text": "Ladle the soup into 2 ovenproof bowls, float 2 toasts on each and pile on the cheese. Grill for 3 to 5 minutes until bubbling and freckled brown. Let it cool for a minute before you eat.",
+      "uses": [
+        10,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic French onion soup; cross-checked with Serious Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 24,
+    "carbs_g": 54,
+    "fat_g": 26,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

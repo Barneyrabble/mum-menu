@@ -1,0 +1,210 @@
+{
+  "id": "tortilla-soup",
+  "title": "Mexican tortilla soup with crispy tortilla strips and lime",
+  "subtitle": "Smoky tomato-chilli broth, shredded chicken, avocado and a crunchy tortilla topping",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Jalapeño or green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tinned tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати белени консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cubes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Corn or wheat tortillas",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Avocado",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "авокадо",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Limes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta or mild white cheese",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cut the tortillas into thin strips. Fry in 2 tbsp of the oil for 2 to 3 minutes until crisp and golden, then drain on kitchen paper and salt them.",
+      "uses": [
+        8,
+        9,
+        14
+      ]
+    },
+    {
+      "text": "In a pan, soften the chopped onion in the remaining oil for 5 minutes. Add the garlic, sliced chilli, paprika and cumin for 1 minute.",
+      "uses": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Add the tomatoes, stock cubes and 700 ml water. Blitz briefly with a stick blender if you like a smoother soup.",
+      "uses": [
+        4,
+        7
+      ]
+    },
+    {
+      "text": "Add the whole chicken breast and simmer gently for 15 minutes until cooked through with no pink in the middle (75 °C). Lift out and shred with two forks.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Return the chicken to the soup and season with salt and a squeeze of lime.",
+      "uses": [
+        0,
+        11,
+        14
+      ]
+    },
+    {
+      "text": "Ladle into bowls and top with the crispy strips, diced avocado, crumbled cheese and coriander.",
+      "uses": [
+        10,
+        13,
+        12,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Mexican tortilla soup; cross-checked with RecipeTin Eats and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 40,
+    "carbs_g": 48,
+    "fat_g": 32,
+    "fiber_g": 8
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

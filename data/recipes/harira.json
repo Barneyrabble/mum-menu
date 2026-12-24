@@ -1,0 +1,208 @@
+{
+  "id": "harira",
+  "title": "Harira with warm spices and a lemon-coriander finish",
+  "subtitle": "Moroccan lentil and chickpea soup, thick, tomatoey and gently spiced",
+  "time_min": 55,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery stalks",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина стебло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground turmeric",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cinnamon",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground ginger",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground black pepper",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tinned tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати белени консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Brown or green lentils",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chickpeas (tinned, drained)",
+      "qty": 240,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vermicelli or broken spaghetti",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фиде",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the finely chopped onion and celery in the oil over a medium heat for 8 minutes.",
+      "uses": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Stir in the turmeric, cinnamon, ginger and pepper for 30 seconds until fragrant.",
+      "uses": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Add the tomatoes, rinsed lentils, stock cube and 900 ml water. Bring to the boil, then simmer for 25 minutes until the lentils are nearly tender.",
+      "uses": [
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "text": "Add the chickpeas and the pasta. Simmer for 8 to 10 minutes until the pasta is soft and the soup is thick. Loosen with water if you like.",
+      "uses": [
+        9,
+        11
+      ]
+    },
+    {
+      "text": "Stir in most of the chopped coriander and parsley, a good squeeze of lemon juice and salt to taste. Serve with the remaining herbs and a lemon wedge.",
+      "uses": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Moroccan harira; cross-checked with BBC Good Food and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 470,
+    "protein_g": 22,
+    "carbs_g": 70,
+    "fat_g": 10,
+    "fiber_g": 14
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

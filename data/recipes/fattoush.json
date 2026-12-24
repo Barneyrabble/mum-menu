@@ -1,0 +1,198 @@
+{
+  "id": "fattoush",
+  "title": "Fattoush with crispy pitta and a sumac-lemon dressing",
+  "subtitle": "Crunchy Levantine bread salad packed with herbs and chickpeas",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pitta breads",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "питки пита",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Radishes",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "репички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Little gem lettuce",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "зелена салата",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chickpeas (tinned, drained)",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нахут консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh mint",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "мента",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sumac",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сумак",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Tear the pittas into rough pieces, toss with 1 tbsp oil and a pinch of salt and bake for 6 to 8 minutes until crisp and golden.",
+      "uses": [
+        0,
+        1,
+        13
+      ]
+    },
+    {
+      "text": "Whisk the lemon juice, 3 tbsp oil, crushed garlic, half the sumac, salt and pepper. (No sumac? Use extra lemon zest and a pinch of paprika.)",
+      "uses": [
+        10,
+        1,
+        12,
+        11
+      ]
+    },
+    {
+      "text": "Chop the cucumber and tomatoes into chunks, slice the radishes and spring onions, and tear the lettuce. Put in a large bowl with the chickpeas.",
+      "uses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "text": "Add the torn mint and parsley leaves, pour over the dressing and toss.",
+      "uses": [
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Add the crisp pitta at the last moment so it stays crunchy, and dust with the remaining sumac.",
+      "uses": [
+        0,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic fattoush; cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 17,
+    "carbs_g": 68,
+    "fat_g": 24,
+    "fiber_g": 11
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

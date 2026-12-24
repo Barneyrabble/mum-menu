@@ -1,0 +1,192 @@
+{
+  "id": "warm-lentil-salad",
+  "title": "Warm lentil salad with roasted veg and honeyed goat cheese",
+  "subtitle": "Earthy lentils, sweet roasted veg, a mustardy dressing and toasted walnuts",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Green or brown lentils",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "леща",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червена чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Goat cheese log",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "козе сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Walnuts",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "орехи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rocket or salad leaves",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "рукола",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 210 °C. Cut the pepper, courgette and red onion into chunky pieces, toss with 1 tbsp oil, salt and pepper and roast for 25 minutes until tender and charred.",
+      "uses": [
+        1,
+        2,
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "text": "Meanwhile, rinse the lentils and simmer in plenty of unsalted water for 20 to 25 minutes until tender but with a little bite. Drain well.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Toast the walnuts in a dry pan for 2 minutes and roughly chop them.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Whisk the mustard, vinegar and 2 tbsp oil with a pinch of salt. Toss through the warm lentils with the chopped parsley.",
+      "uses": [
+        8,
+        9,
+        4,
+        11,
+        0
+      ]
+    },
+    {
+      "text": "Slice the goat cheese into thick rounds, drizzle with honey and grill for 3 to 4 minutes until lightly golden.",
+      "uses": [
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Pile the lentils on plates, add the roasted veg and rocket, top with the cheese and walnuts.",
+      "uses": [
+        10,
+        7,
+        5
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic warm lentil salad with roasted vegetables and goat cheese; cross-checked with BBC Good Food and Ottolenghi"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 27,
+    "carbs_g": 55,
+    "fat_g": 34,
+    "fiber_g": 15
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
