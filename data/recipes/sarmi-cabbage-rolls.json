@@ -1,0 +1,163 @@
+{
+  "id": "sarmi-cabbage-rolls",
+  "title": "Sarmi with tangy pickled leaves and mint",
+  "subtitle": "Pickled cabbage rolls round a paprika pork and rice filling, with cold yoghurt",
+  "time_min": 110,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Pickled cabbage leaves for sarmi",
+      "qty": 8,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кисело зеле листа за сарми",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Minced pork and beef",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма смес",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried savory",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried mint",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the pickled leaves, and if they taste very salty, soak them in cold water for 15 minutes. Cut out any thick central ribs.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Cook the chopped onion in 1 tbsp of the oil for 5 minutes. Stir in the paprika, then tip into a bowl and cool for a few minutes.",
+      "uses": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "text": "Add the mince, rinsed rice, savory, mint and pepper and mix well. Go easy on the salt because the leaves are already salty.",
+      "uses": [
+        1,
+        2,
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "text": "Put a spoonful of filling at the base of each leaf, fold in the sides and roll up snugly, not too tight, as the rice swells.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Pack the rolls seam-side down in a pot (line the base with any torn leaves). Add the remaining oil and enough water to just cover, then weigh them down with a small plate.",
+      "uses": [
+        0,
+        7
+      ]
+    },
+    {
+      "text": "Simmer very gently, covered, for 1 hour until the rice is tender and the meat is cooked right through. Serve warm with cold yoghurt.",
+      "uses": [
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 500,
+    "protein_g": 32,
+    "carbs_g": 30,
+    "fat_g": 27,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (sarmi with pickled cabbage leaves)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

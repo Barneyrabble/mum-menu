@@ -1,0 +1,140 @@
+{
+  "id": "mish-mash",
+  "title": "Mish-mash with sweet peppers and salty sirene",
+  "subtitle": "Creamy eggs in a jammy pepper and tomato base, finished with white cheese",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Long green peppers",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "зелени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sirene (white brined cheese)",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.25,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Warm the oil in a wide pan. Add the sliced onion and peppers and cook over a medium heat for 6–7 minutes until soft.",
+      "uses": [
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "text": "Grate or finely chop the tomatoes and add them. Simmer for 6–8 minutes until most of the liquid has gone and the mixture is jammy.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Crumble in half of the sirene. It is salty, so you will probably need no extra salt.",
+      "uses": [
+        4
+      ]
+    },
+    {
+      "text": "Beat the eggs lightly and pour them over. Stir slowly for 2 minutes until just set but still creamy.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Finish with the remaining crumbled cheese, chopped parsley and plenty of black pepper. Serve at once with bread.",
+      "uses": [
+        4,
+        5,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 420,
+    "protein_g": 25,
+    "carbs_g": 16,
+    "fat_g": 28,
+    "fiber_g": 4
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (mish-mash, Bulgarian peppers, tomato and egg)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

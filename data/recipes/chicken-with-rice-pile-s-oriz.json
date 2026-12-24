@@ -1,0 +1,165 @@
+{
+  "id": "chicken-with-rice-pile-s-oriz",
+  "title": "Oven chicken and rice with crisp paprika skin",
+  "subtitle": "Chicken thighs baked on paprika-red rice with carrot and pepper",
+  "time_min": 75,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thighs, bone-in",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Long-grain rice",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "ориз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red pepper",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato paste",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "доматено пюре",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 2,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cube",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Season the chicken with salt, pepper and half the paprika, then brown it skin-side down in the oil in an ovenproof pan for 6 minutes. Lift out.",
+      "uses": [
+        0,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "In the same fat, cook the chopped onion, grated carrot and diced pepper for 6 minutes until soft.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Stir in the rinsed rice, tomato paste and remaining paprika for 1 minute.",
+      "uses": [
+        1,
+        5
+      ]
+    },
+    {
+      "text": "Dissolve the stock cube in 400 ml boiling water and pour it over the rice. Season lightly, bring to a simmer and nestle the chicken on top.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Cover tightly with foil and bake for 25 minutes. Remove the foil and bake 15 minutes more until the rice has absorbed the liquid and the chicken is cooked through (75 °C in the thickest part, juices clear).",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Rest for 5 minutes, fluff the rice with a fork and serve straight from the pan.",
+      "uses": [
+        1
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 740,
+    "protein_g": 44,
+    "carbs_g": 66,
+    "fat_g": 32,
+    "fiber_g": 3
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (pile s oriz, oven-baked chicken and rice)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

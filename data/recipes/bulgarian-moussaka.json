@@ -1,0 +1,183 @@
+{
+  "id": "bulgarian-moussaka",
+  "title": "Bulgarian moussaka with golden yoghurt crown",
+  "subtitle": "Potatoes and spiced mince under a puffed, souffle-like yoghurt custard",
+  "time_min": 100,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Potatoes",
+      "qty": 600,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Minced pork and beef",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кайма смес",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomato",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried savory",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 100,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 190 °C. Peel the potatoes and cut them into 1 cm cubes or slices. Season with salt and toss with 1 tbsp of the oil.",
+      "uses": [
+        0,
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Soften the chopped onion in the remaining oil for 5 minutes. Add the mince and fry, breaking it up, until all the pink has gone and it starts to brown.",
+      "uses": [
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "text": "Stir in the paprika, savory and the grated tomato. Simmer for 5 minutes until the mixture is thick, then season well.",
+      "uses": [
+        4,
+        5,
+        3,
+        11
+      ]
+    },
+    {
+      "text": "Spread half the potatoes in a baking dish, cover with all the mince, then top with the rest of the potatoes. Pour in 100 ml water, cover with foil and bake for 30 minutes.",
+      "uses": [
+        0,
+        1
+      ]
+    },
+    {
+      "text": "Whisk the eggs, yoghurt, milk and flour with a pinch of salt until smooth.",
+      "uses": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "text": "Take off the foil, pour the topping over and bake for 25–30 minutes until puffed and golden. Rest for 10 minutes before cutting; the potatoes should be soft all the way through.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 36,
+    "carbs_g": 48,
+    "fat_g": 38,
+    "fiber_g": 6
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (Bulgarian potato moussaka with yoghurt and egg topping)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

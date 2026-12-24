@@ -1,0 +1,142 @@
+{
+  "id": "tarator",
+  "title": "Tarator with garlic, dill and toasted walnuts",
+  "subtitle": "Crunchy cucumber and fresh dill in chilled, garlicky yoghurt",
+  "time_min": 15,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Cucumbers",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain yoghurt",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Walnuts",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "орехи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cold water",
+      "qty": 150,
+      "unit": "ml",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel the cucumbers if the skin is thick, then dice them small, or grate coarsely if you prefer.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Crush the garlic with a pinch of salt into a paste and stir it into the yoghurt.",
+      "uses": [
+        2,
+        1,
+        7
+      ]
+    },
+    {
+      "text": "Loosen the yoghurt with the cold water until it is pourable but still creamy, then add the cucumber and most of the chopped dill.",
+      "uses": [
+        6,
+        0,
+        3
+      ]
+    },
+    {
+      "text": "Chill for 10 minutes if you can. Taste and adjust the salt.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Toast the walnuts in a dry pan for 2 minutes, then chop. Ladle the soup into bowls, drizzle with the oil and top with the walnuts and a little more dill.",
+      "uses": [
+        5,
+        4,
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 330,
+    "protein_g": 17,
+    "carbs_g": 16,
+    "fat_g": 22,
+    "fiber_g": 2
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (tarator, Bulgarian cold cucumber soup)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

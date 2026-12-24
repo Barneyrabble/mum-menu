@@ -1,0 +1,190 @@
+{
+  "id": "vegetable-gyuvech",
+  "title": "Vegetable gyuvech with garlicky parsley finish",
+  "subtitle": "Aubergine, courgette, peppers and potato baked soft in tomato and herbs",
+  "time_min": 90,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "fibre",
+    "classic"
+  ],
+  "season_months": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Aubergine",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "патладжан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Courgette",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red peppers",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червени чушки",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Potatoes",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green beans",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "зелен боб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sweet paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dried savory",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sunflower oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 190 °C. Cut the aubergine, courgette, peppers and peeled potatoes into 3 cm chunks. Slice the onion and trim the beans.",
+      "uses": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Tip everything into a deep baking dish with the sliced garlic, paprika, savory, oil, salt and pepper and mix with your hands.",
+      "uses": [
+        7,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Grate the tomatoes over the vegetables, discarding the skins, and add 100 ml water. Stir once.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Cover with foil and bake for 40 minutes.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Uncover, stir gently and bake for 25–30 minutes more until a knife slips easily into the potato and the juices have thickened.",
+      "uses": [
+        4
+      ]
+    },
+    {
+      "text": "Chop the parsley with a little raw garlic and a pinch of salt, scatter it over the hot gyuvech and serve with bread or a spoonful of yoghurt.",
+      "uses": [
+        8,
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "nutrition_estimate": {
+    "kcal": 290,
+    "protein_g": 7,
+    "carbs_g": 40,
+    "fat_g": 12,
+    "fiber_g": 11
+  },
+  "source": {
+    "type": "adapted",
+    "ref": "Classic home version, written from standard published methods (zelenchukov gyuvech)"
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
