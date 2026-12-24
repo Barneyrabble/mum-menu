@@ -55,6 +55,13 @@ Spacing: 8px grid. Page padding 32px landscape / 24px portrait. Grid gap 24px.
   (`https://ebag.bg/cart/`) + quiet text button "Start a new week" (two-tap confirm, resets after 4 s).
   The recipe sheet's ingredients are plain text: shopping happens only on this list.
   Box bar CTA reads "Shopping list →". Home shows a one-line ink-2 hint while the box is empty.
+- **Finder entry (Home):** a calm surface card above the filters (search icon in a warm circle,
+  "What can I make?" + ink-2 "Tell me what's in your fridge", chevron) → `#/find`. The top bar also
+  has a search icon button left of ♥.
+- **Finder (`#/find`):** title "What can I make?". One big field (64px, 20px text) where words become
+  ink chips with a 44px ✕ (comma or Enter). "Popular ingredients": filter-style pills that toggle a
+  term. Results update as she types, no search button: the normal card grid plus one ink-2 line
+  "Uses: chicken, leek · +3 more to buy", grouped "Best matches" / "Also good". Never empty.
 - **Cook mode:** full-screen, cream bg. Top: ✕, recipe title, "Стъпка 3 от 7" + progress dots.
   Centre: step text 30px. Above it, chips for the ingredients this step uses. Bottom: big ‹ ›
   buttons (≥ 72px tall) + swipe. Last step → "Добър апетит!" + ♥. Screen stays awake (Wake Lock).

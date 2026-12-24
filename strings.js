@@ -101,4 +101,20 @@ export const S = {
   cookDone: 'Done, back to the menu',
   loadError: 'The menu didn’t load. Check the internet connection and try again.',
   retry: 'Try again',
+  // finder (#/find)
+  findOpen: 'Find a recipe',
+  findBannerTitle: 'What can I make?',
+  findBannerSub: 'Tell me what’s in your fridge',
+  findTitle: 'What can I make?',
+  findPlaceholder: 'e.g. chicken, leek, rice',
+  findInputLabel: 'Ingredients you have',
+  findRemove: (t) => `Remove ${t}`,
+  findPopular: 'Popular ingredients',
+  findPopularItems: ['chicken', 'mince', 'pork', 'fish', 'eggs', 'rice', 'pasta', 'potatoes', 'lentils', 'chickpeas', 'beans', 'mushrooms', 'spinach', 'tomatoes', 'cheese', 'yoghurt'],
+  findWeek: 'Popular this week',
+  findBest: 'Best matches',
+  findGood: 'Also good',
+  findNone: 'No exact match, here are some favourites',
+  findUses: (uses, more) =>
+    uses.length ? `Uses: ${uses.join(', ')}${more ? ` · +${more} more to buy` : ''}` : `${more} ${more === 1 ? 'thing' : 'things'} to buy`,
 };

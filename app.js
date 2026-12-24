@@ -1,6 +1,7 @@
 import { S } from './strings.js';
 import * as store from './store.js';
 import * as router from './router.js';
+import { prepare, search, normTerm } from './match.js';
 
 const PLACEHOLDER = 'images/placeholder.svg';
 const $app = document.getElementById('app');
@@ -17,6 +18,8 @@ const icon = {
   heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.5 1.1 4.6 2.7C13.1 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
   close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg>',
+  chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
 };
 
@@ -56,6 +59,7 @@ async function getJSON(url) {
 }
 
 const recipes = new Map();
+
 function getRecipe(id) {
   if (!recipes.has(id)) {
     const p = getJSON(`data/recipes/${encodeURIComponent(id)}.json`);
@@ -115,7 +119,7 @@ const matches = (c) => filter === 'all' || (filter === 'quick' ? c.time <= 25 : 
 // ---------- views ----------
 const PILL_TONE = { quick: 'warm', protein: 'warm', fibre: 'herb', seasonal: 'herb', vegetarian: 'herb' };
 
-function cardHTML(c) {
+function cardHTML(c, note = '') {
   const sel = store.inBox(c.id);
   const pills = c.tags
     .filter((t) => PILL_TONE[t])
@@ -127,6 +131,7 @@ function cardHTML(c) {
       <div class="card-photo"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"></div>
       <div class="card-body">
         <h3 class="card-title">${esc(c.title)}</h3>
+        ${note ? `<p class="card-note">${esc(note)}</p>` : ''}
         <div class="meta"><span class="time">${icon.clock}${esc(S.minutes(c.time))}</span>${pills}</div>
       </div>
     </a>
@@ -143,7 +148,7 @@ function sectionHTML(title, cards) {
   if (!shown.length) return '';
   return `<section class="section">
     <div class="section-head"><h2>${esc(title)}</h2></div>
-    <ul class="grid">${shown.map(cardHTML).join('')}</ul>
+    <ul class="grid">${shown.map((c) => cardHTML(c)).join('')}</ul>
   </section>`;
 }
 
@@ -155,9 +160,17 @@ function renderHome() {
   $app.innerHTML = `
     <header class="topbar"><div class="wrap">
       <h1 class="topbar-title">${esc(weekRange(week.starts))}</h1>
-      <a class="icon-btn" href="${router.href.favs()}" aria-label="${esc(S.favsOpen)}">${icon.heart}</a>
+      <div class="topbar-actions">
+        <a class="icon-btn" href="${router.href.find()}" aria-label="${esc(S.findOpen)}">${icon.search}</a>
+        <a class="icon-btn" href="${router.href.favs()}" aria-label="${esc(S.favsOpen)}">${icon.heart}</a>
+      </div>
     </div></header>
     <main>
+      <div class="wrap"><a class="find-banner" href="${router.href.find()}">
+        <span class="find-banner-ic">${icon.search}</span>
+        <span class="find-banner-text"><strong>${esc(S.findBannerTitle)}</strong><span>${esc(S.findBannerSub)}</span></span>
+        <span class="find-banner-go">${icon.chevron}</span>
+      </a></div>
       <nav class="filters" aria-label="${esc(S.filtersLabel)}">${filters}</nav>
       <p class="wrap home-hint"${store.box().length ? ' hidden' : ''}>${esc(S.homeHint)}</p>
       <div class="wrap">${sections || `<p class="empty">${esc(S.filterEmpty)}</p>`}</div>
@@ -175,7 +188,7 @@ async function renderFavs() {
     </div></header>
     <main><div class="wrap">${
       cards.length
-        ? `<section class="section"><ul class="grid">${cards.map(cardHTML).join('')}</ul></section>`
+        ? `<section class="section"><ul class="grid">${cards.map((c) => cardHTML(c)).join('')}</ul></section>`
         : `<p class="empty">${esc(S.favsEmpty)}</p>`
     }</div></main>`;
 }
@@ -197,7 +210,7 @@ function syncCards() {
 
 async function renderBar() {
   const ids = store.box();
-  const show = ids.length > 0 && (route.name === 'home' || route.name === 'favs');
+  const show = ids.length > 0 && ['home', 'favs', 'find'].includes(route.name);
   document.body.classList.toggle('has-bar', show);
   if (!ids.length) {
     $bar.hidden = true;
@@ -622,6 +635,108 @@ function bindSwipeDown(el) {
   });
 }
 
+// ---------- finder (#/find) ----------
+let findTerms = []; // committed chips, kept while she opens recipes and comes back
+let findTimer = null;
+
+/** Index entries, ready to search. */
+async function findPool() {
+  const { recipes: idx = [] } = await getIndex();
+  return idx.map(prepare);
+}
+function termChipsHTML() {
+  return findTerms
+    .map(
+      (t, i) => `<li class="tchip">${esc(t)}<button type="button" data-unterm="${i}" aria-label="${esc(S.findRemove(t))}">${icon.close}</button></li>`
+    )
+    .join('');
+}
+
+function quickChipsHTML() {
+  const on = new Set(findTerms.map(normTerm));
+  return S.findPopularItems
+    .map((q) => `<button class="filter qchip" type="button" data-q="${esc(q)}" aria-pressed="${on.has(normTerm(q))}">${esc(q)}</button>`)
+    .join('');
+}
+
+async function renderFind() {
+  $app.innerHTML = `
+    <header class="topbar"><div class="wrap mid">
+      <h1 class="topbar-title"><a class="icon-btn plain" href="${router.href.home()}" aria-label="${esc(S.back)}">${icon.back}</a>${esc(S.findTitle)}</h1>
+    </div></header>
+    <main class="wrap find">
+      <div class="find-box" data-focus-find>
+        <span class="find-box-ic">${icon.search}</span>
+        <ul class="tchips">${termChipsHTML()}</ul>
+        <input class="find-input" id="find-input" type="text" inputmode="search" enterkeyhint="search" autocomplete="off"
+          autocapitalize="none" spellcheck="false" placeholder="${esc(S.findPlaceholder)}" aria-label="${esc(S.findInputLabel)}">
+      </div>
+      <section class="find-pop">
+        <h2 class="find-h">${esc(S.findPopular)}</h2>
+        <div class="qchips">${quickChipsHTML()}</div>
+      </section>
+      <div class="find-results"></div>
+    </main>`;
+  await renderFindResults();
+}
+
+function syncFindTerms() {
+  const tc = $app.querySelector('.tchips');
+  if (tc) tc.innerHTML = termChipsHTML();
+  const qc = $app.querySelector('.qchips');
+  if (qc) qc.innerHTML = quickChipsHTML();
+  const input = $app.querySelector('#find-input');
+  if (input) input.placeholder = findTerms.length ? '' : S.findPlaceholder;
+  renderFindResults();
+}
+
+function addTerms(parts) {
+  let changed = false;
+  for (const p of parts) {
+    const t = p.trim().replace(/\s+/g, ' ').slice(0, 40);
+    if (!normTerm(t) || findTerms.some((x) => normTerm(x) === normTerm(t))) continue;
+    findTerms = [...findTerms, t];
+    changed = true;
+  }
+  if (changed) syncFindTerms();
+  return changed;
+}
+
+function commitFindInput() {
+  const input = $app.querySelector('#find-input');
+  if (!input || !input.value.trim()) return;
+  const parts = input.value.split(/[,،;]/);
+  input.value = '';
+  if (!addTerms(parts)) renderFindResults();
+}
+
+async function renderFindResults() {
+  const box = $app.querySelector('.find-results');
+  if (!box) return;
+  const pending = $app.querySelector('#find-input')?.value.trim() || '';
+  const terms = [...findTerms, ...(normTerm(pending).length >= 3 ? [pending] : [])];
+  const grid = (title, items) =>
+    items.length
+      ? `<section class="section"><div class="section-head"><h2>${esc(title)}</h2></div>
+          <ul class="grid">${items.map((it) => cardHTML(card(it.entry), it.note)).join('')}</ul></section>`
+      : '';
+  let html;
+  if (!terms.length) {
+    html = grid(S.findWeek, week.weekly.map((c) => ({ entry: { id: c.id, title: c.title, image: c.img, tags: c.tags, time_min: c.time } })));
+  } else {
+    const pool = await findPool();
+    const { best, good } = search(pool, terms, 24);
+    const withNote = (s) => ({ entry: s.entry, note: S.findUses(s.uses.slice(0, 3), s.toBuy) });
+    if (best.length || good.length) html = grid(S.findBest, best.map(withNote)) + grid(S.findGood, good.map(withNote));
+    else {
+      const quick = [...pool].sort((a, b) => a.time_min - b.time_min).slice(0, 6);
+      html = grid(S.findNone, quick.map((entry) => ({ entry })));
+    }
+  }
+  if (route.name !== 'find' && route.name !== 'recipe') return;
+  box.innerHTML = html;
+}
+
 // ---------- routing ----------
 let lastScreen = null;
 let cameInApp = false; // true once we've navigated within this session
@@ -634,13 +749,15 @@ async function onRoute(r) {
     keepAwake(false);
     cookPrev = null;
   }
-  const screen = ['favs', 'order', 'cook'].includes(r.name) ? r.name : r.name === 'recipe' ? (lastScreen !== 'cook' && lastScreen) || 'home' : 'home';
+  const behind = ['home', 'favs', 'find', 'order'].includes(lastScreen) ? lastScreen : 'home';
+  const screen = ['favs', 'order', 'cook', 'find'].includes(r.name) ? r.name : r.name === 'recipe' ? behind : 'home';
   if (screen !== lastScreen || r.name === 'order' || r.name === 'cook') {
     const moved = screen !== lastScreen;
     lastScreen = screen;
     if (screen === 'favs') await renderFavs();
     else if (screen === 'order') await renderOrder();
     else if (screen === 'cook') await renderCook(r);
+    else if (screen === 'find') await renderFind();
     else renderHome();
     if (moved) scrollTo(0, 0);
   }
@@ -715,10 +832,60 @@ document.addEventListener('click', (e) => {
     dismiss();
     return;
   }
+  const unterm = e.target.closest('[data-unterm]');
+  if (unterm) {
+    findTerms = findTerms.filter((_, i) => i !== Number(unterm.dataset.unterm));
+    syncFindTerms();
+    return;
+  }
+  const q = e.target.closest('[data-q]');
+  if (q) {
+    const on = findTerms.findIndex((t) => normTerm(t) === normTerm(q.dataset.q));
+    if (on >= 0) {
+      findTerms = findTerms.filter((_, i) => i !== on);
+      syncFindTerms();
+    } else addTerms([q.dataset.q]);
+    return;
+  }
+  if (e.target.closest('[data-focus-find]') && !e.target.closest('button')) {
+    $app.querySelector('#find-input')?.focus();
+    return;
+  }
   if (e.target.closest('[data-retry]')) boot();
 });
 
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'find-input') {
+    const input = e.target;
+    if (/[,،;]/.test(input.value)) {
+      const parts = input.value.split(/[,،;]/);
+      input.value = parts.pop().trimStart();
+      if (addTerms(parts)) return;
+    }
+    clearTimeout(findTimer);
+    findTimer = setTimeout(renderFindResults, 150);
+  }
+});
+
+document.addEventListener(
+  'blur',
+  (e) => {
+    if (e.target.id === 'find-input') commitFindInput();
+  },
+  true
+);
+
 document.addEventListener('keydown', (e) => {
+  if (e.target.id === 'find-input') {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      commitFindInput();
+    } else if (e.key === 'Backspace' && !e.target.value && findTerms.length) {
+      findTerms = findTerms.slice(0, -1);
+      syncFindTerms();
+    }
+    return;
+  }
   if (e.key === 'Escape' && sheet) dismiss();
   if (route.name === 'cook') {
     if (e.key === 'Escape') exitCook();
@@ -792,7 +959,7 @@ function warmCache(srcs) {
 // ---------- boot ----------
 async function boot() {
   try {
-    const w = await loadWeek();
+    const [w] = await Promise.all([loadWeek(), getIndex()]); // index: warm for the finder
     const load = (ids) => Promise.all(ids.map((id) => getRecipe(id).then(card).catch(() => null)));
     const [weekly, inspiration] = await Promise.all([load(w.weekly), load(w.inspiration)]);
     week = { id: w.id, starts: w.starts, weekly: weekly.filter(Boolean), inspiration: inspiration.filter(Boolean) };

@@ -1,5 +1,5 @@
 // Hash routing (SPEC § Routes) so the iPad back-swipe works.
-// #/  #/r/<id>  #/order  #/cook/<id>/<n>  #/favs
+// #/  #/r/<id>  #/order  #/cook/<id>/<n>  #/favs  #/find
 
 export function parse(hash = location.hash) {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
@@ -8,6 +8,7 @@ export function parse(hash = location.hash) {
   if (head === 'order') return { name: 'order' };
   if (head === 'cook' && a) return { name: 'cook', id: a, step: Math.max(1, parseInt(b, 10) || 1) };
   if (head === 'favs') return { name: 'favs' };
+  if (head === 'find') return { name: 'find' };
   return { name: 'home' };
 }
 
@@ -17,6 +18,7 @@ export const href = {
   order: () => '#/order',
   cook: (id, n) => `#/cook/${encodeURIComponent(id)}/${n}`,
   favs: () => '#/favs',
+  find: () => '#/find',
 };
 
 export function start(onRoute) {

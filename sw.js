@@ -1,8 +1,8 @@
 // Offline support. Shell (HTML/JS/CSS/manifest): network first so updates always show
 // when online, precached copy when offline. data/: network first, cache fallback.
-// images/: stale-while-revalidate.
+// images/: stale-while-revalidate. data/index.json is precached so the finder (#/find) works offline.
 // Bump VERSION to drop every old cache (shell, data and images) on activate.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const SHELL = `kg-shell-${VERSION}`;
 const DATA = `kg-data-${VERSION}`;
 const IMG = `kg-img-${VERSION}`;
@@ -15,6 +15,7 @@ const SHELL_FILES = [
   'strings.js',
   'store.js',
   'router.js',
+  'match.js',
   'manifest.webmanifest',
   'icons/icon-180.png',
   'icons/icon-192.png',
@@ -22,8 +23,17 @@ const SHELL_FILES = [
   'images/placeholder.svg',
 ];
 
+const DATA_FILES = ['data/index.json'];
+
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  const reload = (f) => new Request(f, { cache: 'reload' });
+  e.waitUntil(
+    Promise.all([
+      caches.open(SHELL).then((c) => c.addAll(SHELL_FILES.map(reload))),
+      // best effort: a missing index must never block the install
+      caches.open(DATA).then((c) => c.addAll(DATA_FILES.map(reload))).catch(() => {}),
+    ]).then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (e) => {

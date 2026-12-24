@@ -582,6 +582,71 @@ body.sheet-open { overflow: hidden; }
 }
 .macros ul { display: contents; }
 .macros-label { font-size: .875rem; font-style: italic; }
+/* ---------- Finder entry (Home) ---------- */
+.topbar-actions { display: flex; gap: 12px; }
+.find-banner {
+  display: flex; align-items: center; gap: 16px;
+  margin-top: 8px; padding: 16px 20px;
+  min-height: 80px;
+  background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow);
+  transition: transform 150ms ease-out;
+}
+.find-banner:active { transform: scale(.99); }
+.find-banner-ic {
+  flex: none; display: grid; place-items: center;
+  width: 48px; height: 48px; border-radius: 50%;
+  background: var(--warm-bg); color: var(--accent-text);
+}
+.find-banner-ic svg { width: 24px; height: 24px; }
+.find-banner-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.find-banner-text strong { font: 700 1.25rem/1.625rem var(--font-round); }
+.find-banner-text span { color: var(--ink-2); font-size: 1rem; line-height: 1.5rem; }
+.find-banner-go { color: var(--ink-2); }
+.find-banner-go svg { width: 24px; height: 24px; display: block; }
+
+.card-note {
+  margin: -4px 0 0; color: var(--ink-2);
+  font-size: .9375rem; line-height: 1.375rem; text-wrap: pretty;
+}
+
+/* ---------- Finder (#/find) ---------- */
+.find, .topbar .wrap.mid { max-width: 1100px; }
+.find { padding-bottom: 64px; }
+.find-box {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  min-height: 64px; padding: 8px 12px 8px 16px;
+  background: var(--surface); border-radius: var(--radius-btn);
+  box-shadow: inset 0 0 0 2px var(--line), var(--shadow);
+  cursor: text;
+  transition: box-shadow 150ms ease-out;
+}
+.find-box:focus-within { box-shadow: inset 0 0 0 2px var(--accent), var(--shadow); }
+.find-box-ic { color: var(--ink-2); display: grid; }
+.find-box-ic svg { width: 26px; height: 26px; }
+.tchips { display: contents; }
+.tchip {
+  display: inline-flex; align-items: center; gap: 0;
+  min-height: 44px; padding-left: 16px;
+  border-radius: var(--radius-pill);
+  background: var(--ink); color: var(--bg);
+  font: 600 1.125rem/1.5rem var(--font-round);
+}
+.tchip button {
+  display: grid; place-items: center;
+  width: 44px; height: 44px; border-radius: 50%; color: inherit;
+}
+.tchip button svg { width: 18px; height: 18px; }
+.find-input {
+  flex: 1; min-width: 200px; min-height: 48px;
+  border: 0; outline: 0; background: none; padding: 0 4px;
+  font: 400 1.25rem/1.75rem var(--font-body); color: var(--ink);
+}
+.find-input::placeholder { color: #9A9087; }
+.find-pop { margin-top: 24px; }
+.find-h { margin-bottom: 12px; font: 700 1.375rem/1.75rem var(--font-round); letter-spacing: -.01em; }
+.qchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.find-results .section:first-child { margin-top: 40px; }
+
 /* ---------- Status ---------- */
 .status { padding: 120px var(--pad); text-align: center; color: var(--ink-2); }
 .status .btn-primary { margin-top: 24px; }
