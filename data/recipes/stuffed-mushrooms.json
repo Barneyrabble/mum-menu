@@ -1,0 +1,178 @@
+{
+  "id": "stuffed-mushrooms",
+  "title": "Spinach & cheese stuffed mushrooms with a garlic-crumb top",
+  "subtitle": "Big baked mushrooms with a creamy filling, crispy topping and rocket salad",
+  "time_min": 40,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Large flat mushrooms",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "печурки едри",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак бейби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cream cheese",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "крема сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Parmesan",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пармезан",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Breadcrumbs",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "галета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh thyme or dried thyme",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Rocket",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "рукола",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 °C. Twist the stalks out of the mushrooms and finely chop them. Put the caps gill-side up on a tray, brush with 1 tbsp oil and season.",
+      "uses": [
+        0,
+        7,
+        11
+      ]
+    },
+    {
+      "text": "Fry the chopped stalks in 1 tbsp oil for 3 minutes with the crushed garlic and thyme. Add the spinach and cook for 2 minutes until wilted. Squeeze out any liquid.",
+      "uses": [
+        0,
+        7,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "text": "Stir the spinach mix into the cream cheese with half the parmesan, salt and pepper.",
+      "uses": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Pile the filling into the caps. Mix the breadcrumbs with the rest of the parmesan and 1 tbsp oil and scatter on top.",
+      "uses": [
+        4,
+        3,
+        7
+      ]
+    },
+    {
+      "text": "Bake for 18 to 20 minutes until the mushrooms are tender and the tops are golden.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Toss the rocket and halved tomatoes with a squeeze of lemon and a pinch of salt, and serve with the mushrooms.",
+      "uses": [
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic stuffed mushrooms; cross-checked with BBC Good Food and Jamie Oliver"
+  },
+  "nutrition_estimate": {
+    "kcal": 500,
+    "protein_g": 24,
+    "carbs_g": 24,
+    "fat_g": 34,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

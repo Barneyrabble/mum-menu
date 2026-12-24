@@ -1,0 +1,160 @@
+{
+  "id": "eggs-florentine",
+  "title": "Eggs Florentine on toast with lemony hollandaise",
+  "subtitle": "Garlicky spinach, soft poached eggs and a silky buttery sauce",
+  "time_min": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "qty": 6,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 120,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак бейби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Nutmeg",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "White vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sourdough or English muffins",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cayenne or paprika",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Melt 100 g of the butter and keep it warm. Separate 2 of the eggs, keeping the yolks and saving the whites for another day.",
+      "uses": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "For the hollandaise, whisk the 2 yolks with 1 tbsp lemon juice and a splash of water in a bowl over a pan of barely simmering water until thick and pale, about 3 minutes. Take off the heat.",
+      "uses": [
+        0,
+        2
+      ]
+    },
+    {
+      "text": "Whisk in the warm butter in a thin stream until glossy. Add salt, cayenne and a little more lemon to taste, then cover and keep somewhere warm.",
+      "uses": [
+        1,
+        8,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Wilt the spinach with the sliced garlic and the last of the butter in a pan for 2 minutes. Squeeze out any water and season with nutmeg, salt and pepper.",
+      "uses": [
+        3,
+        4,
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "text": "Bring a wide pan of water to a bare simmer and add the vinegar. Swirl the water, slide in the 4 eggs and poach for 3 minutes for a runny yolk. Lift out onto kitchen paper.",
+      "uses": [
+        6,
+        0
+      ]
+    },
+    {
+      "text": "Toast the bread, pile on the spinach, set the eggs on top and spoon over the hollandaise.",
+      "uses": [
+        7,
+        3,
+        0
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic eggs Florentine; cross-checked with BBC Good Food and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 27,
+    "carbs_g": 30,
+    "fat_g": 52,
+    "fiber_g": 4
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

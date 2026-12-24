@@ -1,0 +1,167 @@
+{
+  "id": "croque-monsieur",
+  "title": "Croque monsieur with a nutmeg béchamel and Gruyère crust",
+  "subtitle": "Crisp ham-and-cheese toasties blanketed in creamy sauce, with a sharp salad",
+  "time_min": 30,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Sliced white bread",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб тостер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooked ham",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "шунка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Gruyère or Emmental",
+      "qty": 120,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене грюер",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 50,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 20,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 200,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Nutmeg",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Dijon mustard",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "горчица дижон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Mixed salad leaves",
+      "qty": 60,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "салата микс",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red wine vinegar",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "For the béchamel, melt 20 g butter, stir in the flour for 1 minute, then whisk in the milk a little at a time. Simmer for 3 to 4 minutes until thick. Season with nutmeg, salt and pepper.",
+      "uses": [
+        3,
+        4,
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Heat the grill to high. Spread mustard on 2 slices of bread and add ham and half the grated cheese. Top with the other slices.",
+      "uses": [
+        7,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Melt the rest of the butter in a pan and fry the sandwiches for 2 minutes per side until golden.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Put the sandwiches on a tray, spoon the béchamel over the tops and scatter with the rest of the cheese.",
+      "uses": [
+        2,
+        5
+      ]
+    },
+    {
+      "text": "Grill for 4 to 5 minutes until bubbling and flecked with brown. Dress the leaves with the vinegar, oil and a pinch of salt and serve alongside.",
+      "uses": [
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic croque monsieur; cross-checked with Serious Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 820,
+    "protein_g": 42,
+    "carbs_g": 50,
+    "fat_g": 48,
+    "fiber_g": 3
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

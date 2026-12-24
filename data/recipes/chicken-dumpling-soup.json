@@ -1,0 +1,202 @@
+{
+  "id": "chicken-dumpling-soup",
+  "title": "Chicken & vegetable soup with fluffy herb dumplings",
+  "subtitle": "A comforting pot of tender chicken and veg, topped with light buttery dumplings",
+  "time_min": 60,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken thighs, bone-in",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешки бутчета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrots",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Celery stalks",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "целина стебло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Leek",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chicken stock cubes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Bay leaf",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 100,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baking powder",
+      "qty": 1.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cold butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh parsley",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 60,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Brown the chicken thighs, skin side down, in the oil in a large pot for 5 minutes. Lift out.",
+      "uses": [
+        0,
+        13
+      ]
+    },
+    {
+      "text": "Add the diced onion, carrots, celery and sliced leek to the pot and cook for 6 minutes. Pour in 1 litre boiling water with the stock cubes, add the bay leaf and return the chicken.",
+      "uses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "text": "Cover and simmer for 25 minutes until the chicken is cooked through and falls off the bone with no pink inside. Lift it out, pull the meat from the bones and shred it, discarding skin and bones. Return the meat to the pot with the peas.",
+      "uses": [
+        0,
+        7
+      ]
+    },
+    {
+      "text": "For the dumplings, rub the cold butter into the flour, baking powder and a pinch of salt until crumbly. Stir in the chopped parsley and enough milk to make a soft dough.",
+      "uses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "text": "Roll the dough into 6 small balls and drop them on top of the simmering soup. Cover and cook gently for 12 to 15 minutes without lifting the lid, until puffed and cooked through. Season the soup with pepper and serve.",
+      "uses": [
+        8,
+        14
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic chicken and vegetable soup with dumplings; cross-checked with BBC Good Food and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 640,
+    "protein_g": 40,
+    "carbs_g": 55,
+    "fat_g": 27,
+    "fiber_g": 6
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

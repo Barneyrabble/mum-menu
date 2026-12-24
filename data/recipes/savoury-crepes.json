@@ -1,0 +1,151 @@
+{
+  "id": "savoury-crepes",
+  "title": "Savoury crêpes with ham, melty Emmental and garlicky spinach",
+  "subtitle": "Thin golden pancakes folded around a gooey, savoury filling",
+  "time_min": 40,
+  "difficulty": "medium",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "classic"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Plain flour",
+      "qty": 120,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Milk",
+      "qty": 300,
+      "unit": "ml",
+      "pantry": false,
+      "ebag_query": "прясно мляко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 30,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак бейби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Nutmeg",
+      "qty": 1,
+      "unit": "pinch",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cooked ham",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "шунка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Emmental or kashkaval",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кашкавал",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Whisk the flour, eggs, milk, a pinch of salt and 15 g melted butter into a smooth, thin batter. Rest it for 15 minutes if you have time.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        9
+      ]
+    },
+    {
+      "text": "Wilt the spinach with the sliced garlic in a pan for 2 minutes. Squeeze dry, then season with nutmeg, salt and pepper.",
+      "uses": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "text": "Heat a lightly buttered non-stick pan over a medium-high heat. Pour in a thin layer of batter, swirling to coat. Cook for 1 to 2 minutes until golden underneath, flip and cook for 30 seconds. Repeat for 4 crêpes, stacking them.",
+      "uses": [
+        3
+      ]
+    },
+    {
+      "text": "Lay each crêpe flat and top with ham, spinach and grated cheese. Fold the edges into a square.",
+      "uses": [
+        7,
+        4,
+        8
+      ]
+    },
+    {
+      "text": "Return the folded crêpes to the hot pan for 1 to 2 minutes per side until the cheese melts and the outside crisps a little.",
+      "uses": [
+        3
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic savoury crêpes with ham, cheese and spinach; cross-checked with BBC Good Food and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 38,
+    "carbs_g": 54,
+    "fat_g": 34,
+    "fiber_g": 3
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "courgette-feta-fritters",
+  "title": "Courgette & feta fritters with lemony herb yoghurt",
+  "subtitle": "Crisp-edged, herby fritters with a cooling garlic-lemon yoghurt dip",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "vegetarian",
+    "classic"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Courgettes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тиквички",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Plain flour",
+      "qty": 50,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill or mint",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Greek yoghurt",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко гръцко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cherry tomatoes",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "чери домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Grate the courgettes, toss with a pinch of salt and leave for 10 minutes. Squeeze out as much water as you can in a clean tea towel. This is the secret to crisp fritters.",
+      "uses": [
+        0,
+        11
+      ]
+    },
+    {
+      "text": "Mix the courgette with the crumbled feta, egg, flour, sliced spring onions, half the chopped herbs and plenty of pepper.",
+      "uses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Stir the yoghurt with the crushed garlic, the lemon zest and juice, the rest of the herbs and a pinch of salt.",
+      "uses": [
+        6,
+        8,
+        7,
+        5
+      ]
+    },
+    {
+      "text": "Heat the oil in a large frying pan over a medium heat. Drop in heaped spoonfuls of mixture, flatten gently and fry for 3 to 4 minutes per side until deep golden and cooked through.",
+      "uses": [
+        10
+      ]
+    },
+    {
+      "text": "Serve the fritters hot with the yoghurt and halved cherry tomatoes dressed with salt.",
+      "uses": [
+        9,
+        6
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic courgette and feta fritters; cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 25,
+    "carbs_g": 34,
+    "fat_g": 35,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

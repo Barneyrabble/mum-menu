@@ -1,0 +1,214 @@
+{
+  "id": "sesame-chicken-noodle-salad",
+  "title": "Sesame chicken noodle salad with crunchy peanut dressing",
+  "subtitle": "Cold noodles, crisp veg, juicy chicken and a nutty, zingy dressing",
+  "time_min": 25,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "protein",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Chicken breast fillet",
+      "qty": 300,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "пилешко филе",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Egg or rice noodles",
+      "qty": 150,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "нудълс",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Carrot",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "моркови",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Cucumber",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "краставици",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Peanuts, roasted and unsalted",
+      "qty": 30,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "фъстъци",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Peanut butter",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "фъстъчено масло",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soy sauce",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "соев сос",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Limes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Toasted sesame oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусамово олио",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Honey",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": false,
+      "ebag_query": "мед",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Sesame seeds",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": false,
+      "ebag_query": "сусам",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Season the chicken with salt and pepper and fry in the oil for 5 to 6 minutes per side until golden and no pink remains (75 °C). Rest for 5 minutes, then shred or slice.",
+      "uses": [
+        0,
+        14,
+        15
+      ]
+    },
+    {
+      "text": "Cook the noodles as the packet says, then drain and rinse under cold water so they stay loose.",
+      "uses": [
+        1
+      ]
+    },
+    {
+      "text": "Whisk the peanut butter, soy sauce, lime juice, sesame oil, honey and the crushed garlic with 2 tbsp warm water until smooth.",
+      "uses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "text": "Cut the carrot and cucumber into thin matchsticks and slice the spring onions.",
+      "uses": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "text": "Toss the noodles, veg and chicken with the dressing. Top with crushed peanuts, sesame seeds and torn coriander.",
+      "uses": [
+        1,
+        6,
+        13,
+        5,
+        0
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic sesame chicken noodle salad; cross-checked with RecipeTin Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 680,
+    "protein_g": 46,
+    "carbs_g": 66,
+    "fat_g": 25,
+    "fiber_g": 5
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "tabbouleh-grilled-cheese",
+  "title": "Parsley-packed tabbouleh with golden grilled halloumi",
+  "subtitle": "Fresh, lemony herb salad with nutty bulgur and squeaky seared cheese",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "season_months": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Fine bulgur",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "булгур",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Flat-leaf parsley",
+      "qty": 2,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "магданоз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh mint",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "мента",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Tomatoes",
+      "qty": 3,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "домати",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 4,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Halloumi",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "халуми",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground allspice",
+      "qty": 0.25,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the bulgur, put it in a bowl with the juice of 1 lemon and 4 tbsp water and leave for 15 minutes to soften.",
+      "uses": [
+        0,
+        5
+      ]
+    },
+    {
+      "text": "Meanwhile, chop the tomatoes into small dice and finely slice the spring onions. Chop the parsley and mint very finely.",
+      "uses": [
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Mix the herbs and veg into the bulgur with 3 tbsp oil, the juice of the second lemon, allspice, salt and pepper. Taste: it should be bright and sharp.",
+      "uses": [
+        1,
+        3,
+        6,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "text": "Slice the halloumi into 1 cm slabs and pat dry. Fry in a hot non-stick pan with 1 tbsp oil for 2 minutes per side until deep golden. (Sirene also works, but cook it for less time and skip the salt.)",
+      "uses": [
+        7,
+        6
+      ]
+    },
+    {
+      "text": "Pile the tabbouleh onto plates and top with the hot halloumi.",
+      "uses": [
+        7
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic tabbouleh with grilled halloumi; cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 29,
+    "carbs_g": 50,
+    "fat_g": 41,
+    "fiber_g": 9
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

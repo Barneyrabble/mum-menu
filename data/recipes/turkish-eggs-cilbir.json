@@ -1,0 +1,150 @@
+{
+  "id": "turkish-eggs-cilbir",
+  "title": "Turkish eggs with garlic yoghurt and sizzling chilli butter",
+  "subtitle": "Poached eggs on cool garlicky yoghurt, drizzled with spicy paprika butter",
+  "time_min": 20,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "quick",
+    "vegetarian",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Thick Greek yoghurt",
+      "qty": 250,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "кисело мляко гръцко",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Butter",
+      "qty": 40,
+      "unit": "g",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chilli flakes",
+      "qty": 0.5,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "White vinegar",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread or pitta",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Let the yoghurt come to room temperature if you can. Stir in the crushed garlic and a pinch of salt, then spread over 2 shallow plates.",
+      "uses": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "text": "Bring a wide pan of water to a bare simmer, add the vinegar and swirl. Slide in the eggs and poach for 3 minutes, until the whites are set and the yolks are runny.",
+      "uses": [
+        7,
+        0
+      ]
+    },
+    {
+      "text": "Melt the butter in a small pan until it foams. Take off the heat and stir in the paprika and chilli flakes. It will sizzle and turn brick red.",
+      "uses": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Lift the eggs onto kitchen paper to drain, then set them on the yoghurt.",
+      "uses": [
+        0
+      ]
+    },
+    {
+      "text": "Spoon the chilli butter over the top and scatter with dill. Serve with warm bread for mopping.",
+      "uses": [
+        3,
+        6,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic Turkish eggs (çılbır); cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 560,
+    "protein_g": 27,
+    "carbs_g": 28,
+    "fat_g": 38,
+    "fiber_g": 2
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

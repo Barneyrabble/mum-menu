@@ -1,0 +1,196 @@
+{
+  "id": "huevos-rancheros",
+  "title": "Huevos rancheros with smoky tomato salsa and black beans",
+  "subtitle": "Crisp tortillas, fried eggs, spicy salsa and creamy beans, ready in 30",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "protein",
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Small corn or wheat tortillas",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "тортили",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black beans (tinned)",
+      "qty": 240,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "черен боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Chopped tinned tomatoes",
+      "qty": 400,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "домати белени консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Onion",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "кромид лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Jalapeño or green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Limes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta or crumbly white cheese",
+      "qty": 50,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Vegetable oil",
+      "qty": 3,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soften the chopped onion in 1 tbsp oil for 5 minutes. Add the garlic, sliced chilli, cumin and paprika for 1 minute.",
+      "uses": [
+        4,
+        12,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "Add the tomatoes with a pinch of salt and simmer for 10 to 12 minutes until thick. Add a squeeze of lime.",
+      "uses": [
+        3,
+        9,
+        13
+      ]
+    },
+    {
+      "text": "Warm the drained beans in a small pan with a splash of water, mash roughly with a fork and season.",
+      "uses": [
+        2
+      ]
+    },
+    {
+      "text": "Fry the tortillas in a dry or lightly oiled pan for 1 minute per side until crisp at the edges.",
+      "uses": [
+        1,
+        12
+      ]
+    },
+    {
+      "text": "Fry the eggs in the remaining oil until the whites are set and the yolks are still runny.",
+      "uses": [
+        0,
+        12
+      ]
+    },
+    {
+      "text": "Stack each tortilla with beans, an egg and plenty of salsa. Finish with crumbled cheese and coriander.",
+      "uses": [
+        1,
+        2,
+        0,
+        11,
+        10
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic huevos rancheros; cross-checked with RecipeTin Eats and Serious Eats"
+  },
+  "nutrition_estimate": {
+    "kcal": 690,
+    "protein_g": 31,
+    "carbs_g": 66,
+    "fat_g": 34,
+    "fiber_g": 14
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

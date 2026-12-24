@@ -1,0 +1,182 @@
+{
+  "id": "loaded-sweet-potato",
+  "title": "Loaded sweet potato with spicy black beans and lime crema",
+  "subtitle": "Fluffy, caramelised sweet potato piled with smoky beans and cool crema",
+  "time_min": 60,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "season_months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Sweet potatoes",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "сладки картофи",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Black beans (tinned)",
+      "qty": 240,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "черен боб консерва",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Red onion",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "червен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 1,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Smoked paprika",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 1,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Soured cream or Greek yoghurt",
+      "qty": 100,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "заквасена сметана",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Limes",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лайм",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "кориандър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Spring onions",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "пресен лук",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 210 °C. Prick the sweet potatoes all over, rub with a little oil and salt and bake directly on the rack for 45 to 50 minutes until soft and wrinkly.",
+      "uses": [
+        0,
+        6,
+        11
+      ]
+    },
+    {
+      "text": "Fry the diced red onion in the oil for 4 minutes. Add the crushed garlic, cumin and paprika for 1 minute.",
+      "uses": [
+        2,
+        6,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "text": "Add the drained beans and 3 tbsp water. Simmer for 5 minutes, mashing a few beans to thicken. Season well.",
+      "uses": [
+        1,
+        11
+      ]
+    },
+    {
+      "text": "Stir the soured cream with the lime zest, half the lime juice and a pinch of salt to make the crema.",
+      "uses": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "text": "Split the potatoes open and fluff the insides with a fork. Spoon in the beans, drizzle with crema and top with sliced spring onions, coriander and a squeeze of lime.",
+      "uses": [
+        0,
+        1,
+        7,
+        10,
+        9,
+        8
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic loaded sweet potato with black beans; cross-checked with RecipeTin Eats and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 580,
+    "protein_g": 19,
+    "carbs_g": 90,
+    "fat_g": 14,
+    "fiber_g": 19
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}

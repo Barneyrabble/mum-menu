@@ -1,0 +1,177 @@
+{
+  "id": "green-shakshuka",
+  "title": "Green shakshuka with leeks, spinach and herby feta",
+  "subtitle": "Eggs baked in a garlicky green skillet, finished with feta and dill",
+  "time_min": 30,
+  "difficulty": "easy",
+  "servings": 2,
+  "tags": [
+    "fibre",
+    "vegetarian",
+    "inspiration"
+  ],
+  "image": {
+    "src": "images/placeholder.svg",
+    "credit": null,
+    "license": null,
+    "source_url": null
+  },
+  "ingredients": [
+    {
+      "name": "Leek",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "праз",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Baby spinach",
+      "qty": 200,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "спанак бейби",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Frozen peas",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "грах замразен",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Garlic",
+      "qty": 2,
+      "unit": "clove",
+      "pantry": false,
+      "ebag_query": "чесън",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Green chilli",
+      "qty": 1,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "люта чушка",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Ground cumin",
+      "qty": 1,
+      "unit": "tsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Olive oil",
+      "qty": 2,
+      "unit": "tbsp",
+      "pantry": true,
+      "ebag_product_url": null
+    },
+    {
+      "name": "Eggs",
+      "qty": 4,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "яйца",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Feta",
+      "qty": 80,
+      "unit": "g",
+      "pantry": false,
+      "ebag_query": "сирене фета",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Fresh dill or coriander",
+      "qty": 0.5,
+      "unit": "bunch",
+      "pantry": false,
+      "ebag_query": "копър",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Lemons",
+      "qty": 0.5,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "лимон",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Crusty bread",
+      "qty": 2,
+      "unit": "pc",
+      "pantry": false,
+      "ebag_query": "хляб",
+      "ebag_product_url": null
+    },
+    {
+      "name": "Salt and black pepper",
+      "qty": null,
+      "unit": "to taste",
+      "pantry": true,
+      "ebag_product_url": null
+    }
+  ],
+  "steps": [
+    {
+      "text": "Slice the leek into thin rounds and wash well. Soften in the oil in a wide frying pan with a lid for 6 to 7 minutes until sweet.",
+      "uses": [
+        0,
+        6
+      ]
+    },
+    {
+      "text": "Add the garlic, sliced chilli and cumin for 1 minute. Stir in the peas and spinach with a splash of water and cook for 3 minutes until wilted.",
+      "uses": [
+        3,
+        4,
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "text": "Season with salt, pepper and a squeeze of lemon. Make 4 hollows in the greens.",
+      "uses": [
+        10,
+        12
+      ]
+    },
+    {
+      "text": "Crack an egg into each hollow, cover and cook over a low heat for 5 to 6 minutes until the whites are set and the yolks are still soft.",
+      "uses": [
+        7
+      ]
+    },
+    {
+      "text": "Crumble the feta over the top, scatter with dill and serve straight from the pan with the bread for dipping.",
+      "uses": [
+        8,
+        9,
+        11
+      ]
+    }
+  ],
+  "ebag_list_url": null,
+  "source": {
+    "type": "adapted",
+    "ref": "Classic green shakshuka; cross-checked with Ottolenghi and BBC Good Food"
+  },
+  "nutrition_estimate": {
+    "kcal": 520,
+    "protein_g": 28,
+    "carbs_g": 32,
+    "fat_g": 30,
+    "fiber_g": 9
+  },
+  "status": "live",
+  "added_by": "claude",
+  "created": "2026-12-24"
+}
